@@ -1,6 +1,6 @@
 # Front-Door
-
-Front-Door analyses recorded GP surgery telephone calls to help practices predict incoming demand and identify opportunities to signpost patients. Transcription and model inference run on the practice computer. Recordings, transcripts and call-level results stay on that computer or a locally attached drive.
+![Front-Door](./images/frontdoorlogo.png)
+**Front-Door** analyses recorded GP surgery telephone calls to help practices predict incoming demand and identify opportunities to signpost patients. Transcription and model inference run on the practice computer. Recordings, transcripts and call-level results stay on that computer or a locally attached drive.
 
 ## What the practice wants to learn
 
