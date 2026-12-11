@@ -1,0 +1,83 @@
+{
+  "text": " Paging. All sound but reception please. All sound but reception. Thank you.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.56,
+      "text": " Paging.",
+      "tokens": [
+        50365,
+        430,
+        3568,
+        13,
+        50393
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5936853335453913,
+      "compression_ratio": 1.25,
+      "no_speech_prob": 4.759774865914501e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.0,
+      "end": 4.18,
+      "text": " All sound but reception please.",
+      "tokens": [
+        50515,
+        1057,
+        1626,
+        457,
+        21682,
+        1767,
+        13,
+        50574
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5936853335453913,
+      "compression_ratio": 1.25,
+      "no_speech_prob": 4.759774865914501e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 4.26,
+      "end": 5.08,
+      "text": " All sound but reception.",
+      "tokens": [
+        50578,
+        1057,
+        1626,
+        457,
+        21682,
+        13,
+        50619
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5936853335453913,
+      "compression_ratio": 1.25,
+      "no_speech_prob": 4.759774865914501e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 5.22,
+      "end": 5.62,
+      "text": " Thank you.",
+      "tokens": [
+        50626,
+        1044,
+        291,
+        13,
+        50646
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5936853335453913,
+      "compression_ratio": 1.25,
+      "no_speech_prob": 4.759774865914501e-11
+    }
+  ],
+  "language": "en"
+}

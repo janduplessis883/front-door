@@ -1,0 +1,409 @@
+{
+  "text": " Good afternoon, Stanley. Yes, please. Good afternoon. I do my date of birth, 28th of September, 1957. And your name? Gerard Walsh. How can I help? I have to repeat prescriptions due. I'm out of the other cell, amlodipine, and finesse. Perfect. That's what has been requested for you. It will be available for you to collect after 2.30 tomorrow. Thank you very much. Thank you. No problem. Bye-bye. Bye-bye. Thank you. Bye-bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.82,
+      "text": " Good afternoon, Stanley.",
+      "tokens": [
+        50365,
+        2205,
+        6499,
+        11,
+        28329,
+        13,
+        50456
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5621769483699355,
+      "compression_ratio": 1.3072625698324023,
+      "no_speech_prob": 1.3158222775255801e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.0,
+      "end": 2.5,
+      "text": " Yes, please.",
+      "tokens": [
+        50465,
+        1079,
+        11,
+        1767,
+        13,
+        50490
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5621769483699355,
+      "compression_ratio": 1.3072625698324023,
+      "no_speech_prob": 1.3158222775255801e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 3.54,
+      "end": 4.58,
+      "text": " Good afternoon.",
+      "tokens": [
+        50542,
+        2205,
+        6499,
+        13,
+        50594
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5621769483699355,
+      "compression_ratio": 1.3072625698324023,
+      "no_speech_prob": 1.3158222775255801e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 6.44,
+      "end": 10.14,
+      "text": " I do my date of birth, 28th of September, 1957.",
+      "tokens": [
+        50687,
+        286,
+        360,
+        452,
+        4002,
+        295,
+        3965,
+        11,
+        7562,
+        392,
+        295,
+        7216,
+        11,
+        46256,
+        13,
+        50872
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5621769483699355,
+      "compression_ratio": 1.3072625698324023,
+      "no_speech_prob": 1.3158222775255801e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 13.96,
+      "end": 15.0,
+      "text": " And your name?",
+      "tokens": [
+        51063,
+        400,
+        428,
+        1315,
+        30,
+        51115
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5621769483699355,
+      "compression_ratio": 1.3072625698324023,
+      "no_speech_prob": 1.3158222775255801e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 15.84,
+      "end": 16.96,
+      "text": " Gerard Walsh.",
+      "tokens": [
+        51157,
+        9409,
+        515,
+        343,
+        1124,
+        71,
+        13,
+        51213
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5621769483699355,
+      "compression_ratio": 1.3072625698324023,
+      "no_speech_prob": 1.3158222775255801e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 18.1,
+      "end": 18.96,
+      "text": " How can I help?",
+      "tokens": [
+        51270,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        51313
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5621769483699355,
+      "compression_ratio": 1.3072625698324023,
+      "no_speech_prob": 1.3158222775255801e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 19.82,
+      "end": 22.34,
+      "text": " I have to repeat prescriptions due.",
+      "tokens": [
+        51356,
+        286,
+        362,
+        281,
+        7149,
+        1183,
+        34173,
+        3462,
+        13,
+        51482
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5621769483699355,
+      "compression_ratio": 1.3072625698324023,
+      "no_speech_prob": 1.3158222775255801e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 22.34,
+      "end": 29.26,
+      "text": " I'm out of the other cell, amlodipine, and finesse.",
+      "tokens": [
+        51482,
+        286,
+        478,
+        484,
+        295,
+        264,
+        661,
+        2815,
+        11,
+        669,
+        75,
+        378,
+        647,
+        533,
+        11,
+        293,
+        962,
+        7357,
+        13,
+        51828
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5621769483699355,
+      "compression_ratio": 1.3072625698324023,
+      "no_speech_prob": 1.3158222775255801e-11
+    },
+    {
+      "id": 9,
+      "seek": 3000,
+      "start": 30.0,
+      "end": 30.4,
+      "text": " Perfect.",
+      "tokens": [
+        50365,
+        10246,
+        13,
+        50385
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3794068495432536,
+      "compression_ratio": 1.4253731343283582,
+      "no_speech_prob": 8.617338613514658e-12
+    },
+    {
+      "id": 10,
+      "seek": 3000,
+      "start": 31.08,
+      "end": 32.58,
+      "text": " That's what has been requested for you.",
+      "tokens": [
+        50419,
+        663,
+        311,
+        437,
+        575,
+        668,
+        16436,
+        337,
+        291,
+        13,
+        50494
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3794068495432536,
+      "compression_ratio": 1.4253731343283582,
+      "no_speech_prob": 8.617338613514658e-12
+    },
+    {
+      "id": 11,
+      "seek": 3000,
+      "start": 32.72,
+      "end": 35.18,
+      "text": " It will be available for you to collect after 2.30 tomorrow.",
+      "tokens": [
+        50501,
+        467,
+        486,
+        312,
+        2435,
+        337,
+        291,
+        281,
+        2500,
+        934,
+        568,
+        13,
+        3446,
+        4153,
+        13,
+        50624
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3794068495432536,
+      "compression_ratio": 1.4253731343283582,
+      "no_speech_prob": 8.617338613514658e-12
+    },
+    {
+      "id": 12,
+      "seek": 3000,
+      "start": 35.94,
+      "end": 36.76,
+      "text": " Thank you very much.",
+      "tokens": [
+        50662,
+        1044,
+        291,
+        588,
+        709,
+        13,
+        50703
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3794068495432536,
+      "compression_ratio": 1.4253731343283582,
+      "no_speech_prob": 8.617338613514658e-12
+    },
+    {
+      "id": 13,
+      "seek": 3000,
+      "start": 36.86,
+      "end": 37.22,
+      "text": " Thank you.",
+      "tokens": [
+        50708,
+        1044,
+        291,
+        13,
+        50726
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3794068495432536,
+      "compression_ratio": 1.4253731343283582,
+      "no_speech_prob": 8.617338613514658e-12
+    },
+    {
+      "id": 14,
+      "seek": 3000,
+      "start": 37.22,
+      "end": 37.66,
+      "text": " No problem.",
+      "tokens": [
+        50726,
+        883,
+        1154,
+        13,
+        50748
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3794068495432536,
+      "compression_ratio": 1.4253731343283582,
+      "no_speech_prob": 8.617338613514658e-12
+    },
+    {
+      "id": 15,
+      "seek": 3000,
+      "start": 37.88,
+      "end": 38.24,
+      "text": " Bye-bye.",
+      "tokens": [
+        50759,
+        4621,
+        12,
+        6650,
+        13,
+        50777
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3794068495432536,
+      "compression_ratio": 1.4253731343283582,
+      "no_speech_prob": 8.617338613514658e-12
+    },
+    {
+      "id": 16,
+      "seek": 3000,
+      "start": 38.36,
+      "end": 38.82,
+      "text": " Bye-bye.",
+      "tokens": [
+        50783,
+        4621,
+        12,
+        6650,
+        13,
+        50806
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3794068495432536,
+      "compression_ratio": 1.4253731343283582,
+      "no_speech_prob": 8.617338613514658e-12
+    },
+    {
+      "id": 17,
+      "seek": 3000,
+      "start": 39.0,
+      "end": 39.480000000000004,
+      "text": " Thank you.",
+      "tokens": [
+        50815,
+        1044,
+        291,
+        13,
+        50839
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3794068495432536,
+      "compression_ratio": 1.4253731343283582,
+      "no_speech_prob": 8.617338613514658e-12
+    },
+    {
+      "id": 18,
+      "seek": 3000,
+      "start": 39.54,
+      "end": 39.76,
+      "text": " Bye-bye.",
+      "tokens": [
+        50842,
+        4621,
+        12,
+        6650,
+        13,
+        50853
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3794068495432536,
+      "compression_ratio": 1.4253731343283582,
+      "no_speech_prob": 8.617338613514658e-12
+    }
+  ],
+  "language": "en"
+}

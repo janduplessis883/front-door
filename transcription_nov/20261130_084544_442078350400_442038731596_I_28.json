@@ -1,0 +1,138 @@
+{
+  "text": " For being connected to a patient, please hold. The system is connecting the call. Please wait a moment. The system is connecting the call. Please wait after the tone. After you've finished your message...",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.5,
+      "text": " For being connected to a patient, please hold.",
+      "tokens": [
+        50365,
+        1171,
+        885,
+        4582,
+        281,
+        257,
+        4537,
+        11,
+        1767,
+        1797,
+        13,
+        50490
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34432335388966095,
+      "compression_ratio": 1.5,
+      "no_speech_prob": 2.9655266957362425e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 23.2,
+      "end": 25.38,
+      "text": " The system is connecting the call.",
+      "tokens": [
+        51525,
+        440,
+        1185,
+        307,
+        11015,
+        264,
+        818,
+        13,
+        51634
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34432335388966095,
+      "compression_ratio": 1.5,
+      "no_speech_prob": 2.9655266957362425e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 25.94,
+      "end": 27.0,
+      "text": " Please wait a moment.",
+      "tokens": [
+        51662,
+        2555,
+        1699,
+        257,
+        1623,
+        13,
+        51715
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34432335388966095,
+      "compression_ratio": 1.5,
+      "no_speech_prob": 2.9655266957362425e-12
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 27.0,
+      "end": 29.080000000000002,
+      "text": " The system is connecting the call.",
+      "tokens": [
+        51715,
+        440,
+        1185,
+        307,
+        11015,
+        264,
+        818,
+        13,
+        51819
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34432335388966095,
+      "compression_ratio": 1.5,
+      "no_speech_prob": 2.9655266957362425e-12
+    },
+    {
+      "id": 4,
+      "seek": 2908,
+      "start": 29.08,
+      "end": 30.799999999999997,
+      "text": " Please wait after the tone.",
+      "tokens": [
+        50365,
+        2555,
+        1699,
+        934,
+        264,
+        8027,
+        13,
+        50451
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3847435845269097,
+      "compression_ratio": 0.9701492537313433,
+      "no_speech_prob": 4.529441492012731e-12
+    },
+    {
+      "id": 5,
+      "seek": 2908,
+      "start": 31.619999999999997,
+      "end": 33.08,
+      "text": " After you've finished your message...",
+      "tokens": [
+        50492,
+        2381,
+        291,
+        600,
+        4335,
+        428,
+        3636,
+        485,
+        50565
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3847435845269097,
+      "compression_ratio": 0.9701492537313433,
+      "no_speech_prob": 4.529441492012731e-12
+    }
+  ],
+  "language": "en"
+}

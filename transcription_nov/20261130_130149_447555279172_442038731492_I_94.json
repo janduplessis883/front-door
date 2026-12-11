@@ -1,0 +1,78 @@
+{
+  "text": " Santa Maria speaking. Hello? Hello? No? Okay.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.86,
+      "text": " Santa Maria speaking.",
+      "tokens": [
+        50365,
+        9933,
+        12734,
+        4124,
+        13,
+        50408
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5146055675688244,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 8.155211228544346e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.86,
+      "end": 3.42,
+      "text": " Hello?",
+      "tokens": [
+        50508,
+        2425,
+        30,
+        50536
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5146055675688244,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 8.155211228544346e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 5.42,
+      "end": 5.9,
+      "text": " Hello?",
+      "tokens": [
+        50636,
+        2425,
+        30,
+        50660
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5146055675688244,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 8.155211228544346e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 7.7,
+      "end": 8.98,
+      "text": " No? Okay.",
+      "tokens": [
+        50750,
+        883,
+        30,
+        1033,
+        13,
+        50814
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5146055675688244,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 8.155211228544346e-11
+    }
+  ],
+  "language": "en"
+}

@@ -1,0 +1,68 @@
+{
+  "text": " The person you're calling... Diana Pavlova. ...is on another line.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.12,
+      "text": " The person you're calling...",
+      "tokens": [
+        50365,
+        440,
+        954,
+        291,
+        434,
+        5141,
+        485,
+        50471
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3871649106343587,
+      "compression_ratio": 0.9295774647887324,
+      "no_speech_prob": 4.909869733005223e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.12,
+      "end": 3.16,
+      "text": " Diana Pavlova.",
+      "tokens": [
+        50471,
+        21470,
+        39062,
+        752,
+        2757,
+        13,
+        50523
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3871649106343587,
+      "compression_ratio": 0.9295774647887324,
+      "no_speech_prob": 4.909869733005223e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 4.14,
+      "end": 5.58,
+      "text": " ...is on another line.",
+      "tokens": [
+        50572,
+        1097,
+        271,
+        322,
+        1071,
+        1622,
+        13,
+        50644
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3871649106343587,
+      "compression_ratio": 0.9295774647887324,
+      "no_speech_prob": 4.909869733005223e-11
+    }
+  ],
+  "language": "en"
+}

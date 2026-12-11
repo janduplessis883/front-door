@@ -1,0 +1,80 @@
+{
+  "text": " Phone voicemail service for 07788-992-307. Please leave a message after the tone. When you finish recording...",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 7.04,
+      "text": " Phone voicemail service for 07788-992-307.",
+      "tokens": [
+        50365,
+        30713,
+        1650,
+        46343,
+        864,
+        2643,
+        337,
+        1958,
+        17512,
+        16919,
+        12,
+        8494,
+        17,
+        12,
+        3446,
+        22,
+        13,
+        50717
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2801269160376655,
+      "compression_ratio": 1.0784313725490196,
+      "no_speech_prob": 1.0545287733310094e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 7.32,
+      "end": 9.5,
+      "text": " Please leave a message after the tone.",
+      "tokens": [
+        50731,
+        2555,
+        1856,
+        257,
+        3636,
+        934,
+        264,
+        8027,
+        13,
+        50840
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2801269160376655,
+      "compression_ratio": 1.0784313725490196,
+      "no_speech_prob": 1.0545287733310094e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 10.1,
+      "end": 11.5,
+      "text": " When you finish recording...",
+      "tokens": [
+        50870,
+        1133,
+        291,
+        2413,
+        6613,
+        485,
+        50940
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2801269160376655,
+      "compression_ratio": 1.0784313725490196,
+      "no_speech_prob": 1.0545287733310094e-11
+    }
+  ],
+  "language": "en"
+}

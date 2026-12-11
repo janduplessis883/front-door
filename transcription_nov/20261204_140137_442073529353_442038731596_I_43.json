@@ -1,0 +1,24 @@
+{
+  "text": " Good afternoon.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.48,
+      "text": " Good afternoon.",
+      "tokens": [
+        50365,
+        2205,
+        6499,
+        13,
+        50389
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2290745178858439,
+      "compression_ratio": 0.6521739130434783,
+      "no_speech_prob": 1.1591942683519818e-10
+    }
+  ],
+  "language": "en"
+}

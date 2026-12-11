@@ -1,0 +1,66 @@
+{
+  "text": " Hello? Hello? Hello? It's not clear the line, actually.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.12,
+      "text": " Hello? Hello?",
+      "tokens": [
+        50365,
+        2425,
+        30,
+        2425,
+        30,
+        50521
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.7662652622569691,
+      "compression_ratio": 1.0784313725490196,
+      "no_speech_prob": 1.882126052232813e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.12,
+      "end": 3.3200000000000003,
+      "text": " Hello?",
+      "tokens": [
+        50521,
+        2425,
+        30,
+        50531
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.7662652622569691,
+      "compression_ratio": 1.0784313725490196,
+      "no_speech_prob": 1.882126052232813e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 5.28,
+      "end": 12.48,
+      "text": " It's not clear the line, actually.",
+      "tokens": [
+        50629,
+        467,
+        311,
+        406,
+        1850,
+        264,
+        1622,
+        11,
+        767,
+        13,
+        50989
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.7662652622569691,
+      "compression_ratio": 1.0784313725490196,
+      "no_speech_prob": 1.882126052232813e-11
+    }
+  ],
+  "language": "en"
+}

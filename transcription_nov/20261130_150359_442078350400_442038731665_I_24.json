@@ -1,0 +1,136 @@
+{
+  "text": " For being connected to a patient, please hold. The system is connecting the call. Please wait a moment. The system is connecting the call. Please record your message. When you have finished recording...",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.52,
+      "text": " For being connected to a patient, please hold.",
+      "tokens": [
+        50365,
+        1171,
+        885,
+        4582,
+        281,
+        257,
+        4537,
+        11,
+        1767,
+        1797,
+        13,
+        50491
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3475920843041461,
+      "compression_ratio": 1.5660377358490567,
+      "no_speech_prob": 5.3337677156928276e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 21.0,
+      "end": 23.14,
+      "text": " The system is connecting the call.",
+      "tokens": [
+        51415,
+        440,
+        1185,
+        307,
+        11015,
+        264,
+        818,
+        13,
+        51522
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3475920843041461,
+      "compression_ratio": 1.5660377358490567,
+      "no_speech_prob": 5.3337677156928276e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 23.7,
+      "end": 24.76,
+      "text": " Please wait a moment.",
+      "tokens": [
+        51550,
+        2555,
+        1699,
+        257,
+        1623,
+        13,
+        51603
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3475920843041461,
+      "compression_ratio": 1.5660377358490567,
+      "no_speech_prob": 5.3337677156928276e-12
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 25.18,
+      "end": 26.82,
+      "text": " The system is connecting the call.",
+      "tokens": [
+        51624,
+        440,
+        1185,
+        307,
+        11015,
+        264,
+        818,
+        13,
+        51706
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3475920843041461,
+      "compression_ratio": 1.5660377358490567,
+      "no_speech_prob": 5.3337677156928276e-12
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 27.52,
+      "end": 28.5,
+      "text": " Please record your message.",
+      "tokens": [
+        51741,
+        2555,
+        2136,
+        428,
+        3636,
+        13,
+        51790
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3475920843041461,
+      "compression_ratio": 1.5660377358490567,
+      "no_speech_prob": 5.3337677156928276e-12
+    },
+    {
+      "id": 5,
+      "seek": 2850,
+      "start": 28.5,
+      "end": 30.5,
+      "text": " When you have finished recording...",
+      "tokens": [
+        50365,
+        1133,
+        291,
+        362,
+        4335,
+        6613,
+        485,
+        50465
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30425983005099827,
+      "compression_ratio": 0.813953488372093,
+      "no_speech_prob": 2.5809081434513548e-12
+    }
+  ],
+  "language": "en"
+}

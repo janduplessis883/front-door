@@ -1,0 +1,458 @@
+{
+  "text": " Good morning. Stahub Joanna speaking. How can I help? Yes, hi. I'd like a repeat prescription. My date of birth is 25 05, 1963. My name is Zaina Penderton. I flat 3 Enflocodraton Gardens, SW109RL. Thank you. And which medication do you need, please? Can I have my Citalopram, please? Citalopram? Yes. Anything else? No, nothing else. Okay. I will go to Boots for collection tomorrow. Thank you. Thank you. Bye. Bye. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.34,
+      "text": " Good morning.",
+      "tokens": [
+        50365,
+        2205,
+        2446,
+        13,
+        50382
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43969307571160987,
+      "compression_ratio": 1.3695652173913044,
+      "no_speech_prob": 1.7696190649993393e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 0.42,
+      "end": 1.18,
+      "text": " Stahub Joanna speaking.",
+      "tokens": [
+        50386,
+        745,
+        545,
+        836,
+        49314,
+        4124,
+        13,
+        50424
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43969307571160987,
+      "compression_ratio": 1.3695652173913044,
+      "no_speech_prob": 1.7696190649993393e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 1.3,
+      "end": 1.86,
+      "text": " How can I help?",
+      "tokens": [
+        50430,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        50458
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43969307571160987,
+      "compression_ratio": 1.3695652173913044,
+      "no_speech_prob": 1.7696190649993393e-12
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 2.46,
+      "end": 2.96,
+      "text": " Yes, hi.",
+      "tokens": [
+        50488,
+        1079,
+        11,
+        4879,
+        13,
+        50513
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43969307571160987,
+      "compression_ratio": 1.3695652173913044,
+      "no_speech_prob": 1.7696190649993393e-12
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 3.04,
+      "end": 4.64,
+      "text": " I'd like a repeat prescription.",
+      "tokens": [
+        50517,
+        286,
+        1116,
+        411,
+        257,
+        7149,
+        22456,
+        13,
+        50597
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43969307571160987,
+      "compression_ratio": 1.3695652173913044,
+      "no_speech_prob": 1.7696190649993393e-12
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 5.54,
+      "end": 9.120000000000001,
+      "text": " My date of birth is 25 05, 1963.",
+      "tokens": [
+        50642,
+        1222,
+        4002,
+        295,
+        3965,
+        307,
+        3552,
+        1958,
+        20,
+        11,
+        38698,
+        13,
+        50821
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43969307571160987,
+      "compression_ratio": 1.3695652173913044,
+      "no_speech_prob": 1.7696190649993393e-12
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 10.06,
+      "end": 11.86,
+      "text": " My name is Zaina Penderton.",
+      "tokens": [
+        50868,
+        1222,
+        1315,
+        307,
+        1176,
+        43054,
+        38048,
+        42112,
+        13,
+        50958
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43969307571160987,
+      "compression_ratio": 1.3695652173913044,
+      "no_speech_prob": 1.7696190649993393e-12
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 12.700000000000001,
+      "end": 19.28,
+      "text": " I flat 3 Enflocodraton Gardens, SW109RL.",
+      "tokens": [
+        51000,
+        286,
+        4962,
+        805,
+        2193,
+        3423,
+        905,
+        378,
+        4481,
+        266,
+        45268,
+        11,
+        20346,
+        3279,
+        24,
+        10740,
+        13,
+        51329
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43969307571160987,
+      "compression_ratio": 1.3695652173913044,
+      "no_speech_prob": 1.7696190649993393e-12
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 19.86,
+      "end": 20.64,
+      "text": " Thank you.",
+      "tokens": [
+        51358,
+        1044,
+        291,
+        13,
+        51397
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43969307571160987,
+      "compression_ratio": 1.3695652173913044,
+      "no_speech_prob": 1.7696190649993393e-12
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 20.72,
+      "end": 22.2,
+      "text": " And which medication do you need, please?",
+      "tokens": [
+        51401,
+        400,
+        597,
+        13851,
+        360,
+        291,
+        643,
+        11,
+        1767,
+        30,
+        51475
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43969307571160987,
+      "compression_ratio": 1.3695652173913044,
+      "no_speech_prob": 1.7696190649993393e-12
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 22.88,
+      "end": 26.64,
+      "text": " Can I have my Citalopram, please?",
+      "tokens": [
+        51509,
+        1664,
+        286,
+        362,
+        452,
+        383,
+        1686,
+        404,
+        2356,
+        11,
+        1767,
+        30,
+        51697
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43969307571160987,
+      "compression_ratio": 1.3695652173913044,
+      "no_speech_prob": 1.7696190649993393e-12
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 27.28,
+      "end": 27.88,
+      "text": " Citalopram?",
+      "tokens": [
+        51729,
+        383,
+        1686,
+        404,
+        2356,
+        30,
+        51759
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43969307571160987,
+      "compression_ratio": 1.3695652173913044,
+      "no_speech_prob": 1.7696190649993393e-12
+    },
+    {
+      "id": 12,
+      "seek": 0,
+      "start": 28.44,
+      "end": 28.8,
+      "text": " Yes.",
+      "tokens": [
+        51787,
+        1079,
+        13,
+        51805
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43969307571160987,
+      "compression_ratio": 1.3695652173913044,
+      "no_speech_prob": 1.7696190649993393e-12
+    },
+    {
+      "id": 13,
+      "seek": 0,
+      "start": 28.92,
+      "end": 29.560000000000002,
+      "text": " Anything else?",
+      "tokens": [
+        51811,
+        11998,
+        1646,
+        30,
+        51843
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43969307571160987,
+      "compression_ratio": 1.3695652173913044,
+      "no_speech_prob": 1.7696190649993393e-12
+    },
+    {
+      "id": 14,
+      "seek": 3000,
+      "start": 30.24,
+      "end": 31.1,
+      "text": " No, nothing else.",
+      "tokens": [
+        50377,
+        883,
+        11,
+        1825,
+        1646,
+        13,
+        50420
+      ],
+      "temperature": 0.4,
+      "avg_logprob": -0.5336278832477072,
+      "compression_ratio": 1.1954022988505748,
+      "no_speech_prob": 6.389648359028666e-12
+    },
+    {
+      "id": 15,
+      "seek": 3000,
+      "start": 31.36,
+      "end": 31.72,
+      "text": " Okay.",
+      "tokens": [
+        50433,
+        1033,
+        13,
+        50451
+      ],
+      "temperature": 0.4,
+      "avg_logprob": -0.5336278832477072,
+      "compression_ratio": 1.1954022988505748,
+      "no_speech_prob": 6.389648359028666e-12
+    },
+    {
+      "id": 16,
+      "seek": 3000,
+      "start": 31.86,
+      "end": 33.44,
+      "text": " I will go to Boots for collection tomorrow.",
+      "tokens": [
+        50458,
+        286,
+        486,
+        352,
+        281,
+        3286,
+        1971,
+        337,
+        5765,
+        4153,
+        13,
+        50537
+      ],
+      "temperature": 0.4,
+      "avg_logprob": -0.5336278832477072,
+      "compression_ratio": 1.1954022988505748,
+      "no_speech_prob": 6.389648359028666e-12
+    },
+    {
+      "id": 17,
+      "seek": 3000,
+      "start": 34.0,
+      "end": 34.82,
+      "text": " Thank you.",
+      "tokens": [
+        50565,
+        1044,
+        291,
+        13,
+        50606
+      ],
+      "temperature": 0.4,
+      "avg_logprob": -0.5336278832477072,
+      "compression_ratio": 1.1954022988505748,
+      "no_speech_prob": 6.389648359028666e-12
+    },
+    {
+      "id": 18,
+      "seek": 3000,
+      "start": 35.08,
+      "end": 35.52,
+      "text": " Thank you.",
+      "tokens": [
+        50619,
+        1044,
+        291,
+        13,
+        50641
+      ],
+      "temperature": 0.4,
+      "avg_logprob": -0.5336278832477072,
+      "compression_ratio": 1.1954022988505748,
+      "no_speech_prob": 6.389648359028666e-12
+    },
+    {
+      "id": 19,
+      "seek": 3000,
+      "start": 35.58,
+      "end": 35.76,
+      "text": " Bye.",
+      "tokens": [
+        50644,
+        4621,
+        13,
+        50653
+      ],
+      "temperature": 0.4,
+      "avg_logprob": -0.5336278832477072,
+      "compression_ratio": 1.1954022988505748,
+      "no_speech_prob": 6.389648359028666e-12
+    },
+    {
+      "id": 20,
+      "seek": 3000,
+      "start": 36.08,
+      "end": 36.56,
+      "text": " Bye.",
+      "tokens": [
+        50669,
+        4621,
+        13,
+        50693
+      ],
+      "temperature": 0.4,
+      "avg_logprob": -0.5336278832477072,
+      "compression_ratio": 1.1954022988505748,
+      "no_speech_prob": 6.389648359028666e-12
+    },
+    {
+      "id": 21,
+      "seek": 3000,
+      "start": 36.56,
+      "end": 36.62,
+      "text": " Bye.",
+      "tokens": [
+        50693,
+        4621,
+        13,
+        50696
+      ],
+      "temperature": 0.4,
+      "avg_logprob": -0.5336278832477072,
+      "compression_ratio": 1.1954022988505748,
+      "no_speech_prob": 6.389648359028666e-12
+    }
+  ],
+  "language": "en"
+}

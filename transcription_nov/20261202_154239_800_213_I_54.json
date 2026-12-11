@@ -1,0 +1,35 @@
+{
+  "text": " paging. All samples to reception please. All samples to reception.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 7.0,
+      "text": " paging. All samples to reception please. All samples to reception.",
+      "tokens": [
+        50365,
+        280,
+        3568,
+        13,
+        1057,
+        10938,
+        281,
+        21682,
+        1767,
+        13,
+        1057,
+        10938,
+        281,
+        21682,
+        13,
+        50715
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.42530472138348746,
+      "compression_ratio": 1.346938775510204,
+      "no_speech_prob": 8.546028468225941e-12
+    }
+  ],
+  "language": "en"
+}

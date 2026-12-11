@@ -1,0 +1,22 @@
+{
+  "text": " .",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.42,
+      "text": " .",
+      "tokens": [
+        50365,
+        2411,
+        50386
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.9613799452781677,
+      "compression_ratio": 0.1111111111111111,
+      "no_speech_prob": 1.1089031776156943e-10
+    }
+  ],
+  "language": "en"
+}

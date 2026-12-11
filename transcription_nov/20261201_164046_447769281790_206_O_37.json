@@ -1,0 +1,230 @@
+{
+  "text": " Hello? Hello? Am I even doing this? Oh, God. The line is cracking. Hello? I'm not able to hear you. Sorry, can you say that again? I don't know. The line is cracking. Hello? I'm going to give you a call back again. Yes, please. Thank you. Maybe we'll fix up this.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.0,
+      "text": " Hello?",
+      "tokens": [
+        50365,
+        2425,
+        30,
+        50515
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34541662115799754,
+      "compression_ratio": 1.5470588235294118,
+      "no_speech_prob": 8.661491662786958e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.0,
+      "end": 4.0,
+      "text": " Hello?",
+      "tokens": [
+        50515,
+        2425,
+        30,
+        50565
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34541662115799754,
+      "compression_ratio": 1.5470588235294118,
+      "no_speech_prob": 8.661491662786958e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 4.0,
+      "end": 6.0,
+      "text": " Am I even doing this?",
+      "tokens": [
+        50565,
+        2012,
+        286,
+        754,
+        884,
+        341,
+        30,
+        50665
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34541662115799754,
+      "compression_ratio": 1.5470588235294118,
+      "no_speech_prob": 8.661491662786958e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 6.0,
+      "end": 9.0,
+      "text": " Oh, God. The line is cracking.",
+      "tokens": [
+        50665,
+        876,
+        11,
+        1265,
+        13,
+        440,
+        1622,
+        307,
+        25229,
+        13,
+        50815
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34541662115799754,
+      "compression_ratio": 1.5470588235294118,
+      "no_speech_prob": 8.661491662786958e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 9.0,
+      "end": 10.0,
+      "text": " Hello?",
+      "tokens": [
+        50815,
+        2425,
+        30,
+        50865
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34541662115799754,
+      "compression_ratio": 1.5470588235294118,
+      "no_speech_prob": 8.661491662786958e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 10.0,
+      "end": 13.0,
+      "text": " I'm not able to hear you.",
+      "tokens": [
+        50865,
+        286,
+        478,
+        406,
+        1075,
+        281,
+        1568,
+        291,
+        13,
+        51015
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34541662115799754,
+      "compression_ratio": 1.5470588235294118,
+      "no_speech_prob": 8.661491662786958e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 13.0,
+      "end": 18.0,
+      "text": " Sorry, can you say that again? I don't know. The line is cracking.",
+      "tokens": [
+        51015,
+        4919,
+        11,
+        393,
+        291,
+        584,
+        300,
+        797,
+        30,
+        286,
+        500,
+        380,
+        458,
+        13,
+        440,
+        1622,
+        307,
+        25229,
+        13,
+        51265
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34541662115799754,
+      "compression_ratio": 1.5470588235294118,
+      "no_speech_prob": 8.661491662786958e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 18.0,
+      "end": 19.0,
+      "text": " Hello?",
+      "tokens": [
+        51265,
+        2425,
+        30,
+        51315
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34541662115799754,
+      "compression_ratio": 1.5470588235294118,
+      "no_speech_prob": 8.661491662786958e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 19.0,
+      "end": 21.0,
+      "text": " I'm going to give you a call back again.",
+      "tokens": [
+        51315,
+        286,
+        478,
+        516,
+        281,
+        976,
+        291,
+        257,
+        818,
+        646,
+        797,
+        13,
+        51415
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34541662115799754,
+      "compression_ratio": 1.5470588235294118,
+      "no_speech_prob": 8.661491662786958e-11
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 21.0,
+      "end": 25.0,
+      "text": " Yes, please. Thank you. Maybe we'll fix up this.",
+      "tokens": [
+        51415,
+        1079,
+        11,
+        1767,
+        13,
+        1044,
+        291,
+        13,
+        2704,
+        321,
+        603,
+        3191,
+        493,
+        341,
+        13,
+        51615
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34541662115799754,
+      "compression_ratio": 1.5470588235294118,
+      "no_speech_prob": 8.661491662786958e-11
+    }
+  ],
+  "language": "en"
+}

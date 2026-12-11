@@ -1,0 +1,69 @@
+{
+  "text": " Record your name and reason for calling. I'll see if this person is available. Hello, my name is Sal. I'm calling you from Stanhope GP.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.6,
+      "text": " Record your name and reason for calling. I'll see if this person is available.",
+      "tokens": [
+        50365,
+        27401,
+        428,
+        1315,
+        293,
+        1778,
+        337,
+        5141,
+        13,
+        286,
+        603,
+        536,
+        498,
+        341,
+        954,
+        307,
+        2435,
+        13,
+        50545
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.17123661543193616,
+      "compression_ratio": 1.2053571428571428,
+      "no_speech_prob": 3.3103079305485394e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 5.18,
+      "end": 8.620000000000001,
+      "text": " Hello, my name is Sal. I'm calling you from Stanhope GP.",
+      "tokens": [
+        50624,
+        2425,
+        11,
+        452,
+        1315,
+        307,
+        5996,
+        13,
+        286,
+        478,
+        5141,
+        291,
+        490,
+        10061,
+        47485,
+        26039,
+        13,
+        50796
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.17123661543193616,
+      "compression_ratio": 1.2053571428571428,
+      "no_speech_prob": 3.3103079305485394e-11
+    }
+  ],
+  "language": "en"
+}

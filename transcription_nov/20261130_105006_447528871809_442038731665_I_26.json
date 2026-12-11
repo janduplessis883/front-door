@@ -1,0 +1,268 @@
+{
+  "text": " Good morning, Stan. How can I help? I'm saying, can I book an appointment with the pharmacist? Yeah, what's your date of birth? 26th April, 91. Hey. Angela? Yes. Okay, they'll give you a call tomorrow morning. Can they do today at all or not? They can't, tomorrow morning. Okay, thank you. No worries, bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.4,
+      "text": " Good morning, Stan. How can I help?",
+      "tokens": [
+        50365,
+        2205,
+        2446,
+        11,
+        10061,
+        13,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        50485
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3312062058493356,
+      "compression_ratio": 1.4502369668246446,
+      "no_speech_prob": 2.8467813176225043e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.72,
+      "end": 5.62,
+      "text": " I'm saying, can I book an appointment with the pharmacist?",
+      "tokens": [
+        50501,
+        286,
+        478,
+        1566,
+        11,
+        393,
+        286,
+        1446,
+        364,
+        13653,
+        365,
+        264,
+        31818,
+        468,
+        30,
+        50646
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3312062058493356,
+      "compression_ratio": 1.4502369668246446,
+      "no_speech_prob": 2.8467813176225043e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 6.5,
+      "end": 7.8,
+      "text": " Yeah, what's your date of birth?",
+      "tokens": [
+        50690,
+        865,
+        11,
+        437,
+        311,
+        428,
+        4002,
+        295,
+        3965,
+        30,
+        50755
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3312062058493356,
+      "compression_ratio": 1.4502369668246446,
+      "no_speech_prob": 2.8467813176225043e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 8.22,
+      "end": 9.700000000000001,
+      "text": " 26th April, 91.",
+      "tokens": [
+        50776,
+        7551,
+        392,
+        6929,
+        11,
+        31064,
+        13,
+        50850
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3312062058493356,
+      "compression_ratio": 1.4502369668246446,
+      "no_speech_prob": 2.8467813176225043e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 11.92,
+      "end": 12.36,
+      "text": " Hey.",
+      "tokens": [
+        50961,
+        1911,
+        13,
+        50983
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3312062058493356,
+      "compression_ratio": 1.4502369668246446,
+      "no_speech_prob": 2.8467813176225043e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 14.64,
+      "end": 15.08,
+      "text": " Angela?",
+      "tokens": [
+        51097,
+        20848,
+        30,
+        51119
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3312062058493356,
+      "compression_ratio": 1.4502369668246446,
+      "no_speech_prob": 2.8467813176225043e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 15.84,
+      "end": 16.14,
+      "text": " Yes.",
+      "tokens": [
+        51157,
+        1079,
+        13,
+        51172
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3312062058493356,
+      "compression_ratio": 1.4502369668246446,
+      "no_speech_prob": 2.8467813176225043e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 16.7,
+      "end": 18.54,
+      "text": " Okay, they'll give you a call tomorrow morning.",
+      "tokens": [
+        51200,
+        1033,
+        11,
+        436,
+        603,
+        976,
+        291,
+        257,
+        818,
+        4153,
+        2446,
+        13,
+        51292
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3312062058493356,
+      "compression_ratio": 1.4502369668246446,
+      "no_speech_prob": 2.8467813176225043e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 19.82,
+      "end": 21.6,
+      "text": " Can they do today at all or not?",
+      "tokens": [
+        51356,
+        1664,
+        436,
+        360,
+        965,
+        412,
+        439,
+        420,
+        406,
+        30,
+        51445
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3312062058493356,
+      "compression_ratio": 1.4502369668246446,
+      "no_speech_prob": 2.8467813176225043e-11
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 21.62,
+      "end": 22.76,
+      "text": " They can't, tomorrow morning.",
+      "tokens": [
+        51446,
+        814,
+        393,
+        380,
+        11,
+        4153,
+        2446,
+        13,
+        51503
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3312062058493356,
+      "compression_ratio": 1.4502369668246446,
+      "no_speech_prob": 2.8467813176225043e-11
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 23.48,
+      "end": 24.580000000000002,
+      "text": " Okay, thank you.",
+      "tokens": [
+        51539,
+        1033,
+        11,
+        1309,
+        291,
+        13,
+        51594
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3312062058493356,
+      "compression_ratio": 1.4502369668246446,
+      "no_speech_prob": 2.8467813176225043e-11
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 24.82,
+      "end": 25.46,
+      "text": " No worries, bye.",
+      "tokens": [
+        51606,
+        883,
+        16340,
+        11,
+        6543,
+        13,
+        51638
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3312062058493356,
+      "compression_ratio": 1.4502369668246446,
+      "no_speech_prob": 2.8467813176225043e-11
+    }
+  ],
+  "language": "en"
+}

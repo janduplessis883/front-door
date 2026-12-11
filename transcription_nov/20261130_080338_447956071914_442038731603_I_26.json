@@ -1,0 +1,130 @@
+{
+  "text": " Morning, surgery. Helen speaking. How can I help? Hi. I'm wanting to see if I can get an urgent appointment today. You need to call us at 830, please. Okay. All right. Thank you. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.46,
+      "text": " Morning, surgery. Helen speaking. How can I help?",
+      "tokens": [
+        50365,
+        17967,
+        11,
+        7930,
+        13,
+        26294,
+        4124,
+        13,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        50488
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21693352063496907,
+      "compression_ratio": 1.2448979591836735,
+      "no_speech_prob": 2.1125143735006846e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.36,
+      "end": 7.62,
+      "text": " Hi. I'm wanting to see if I can get an urgent appointment today.",
+      "tokens": [
+        50533,
+        2421,
+        13,
+        286,
+        478,
+        7935,
+        281,
+        536,
+        498,
+        286,
+        393,
+        483,
+        364,
+        19022,
+        13653,
+        965,
+        13,
+        50746
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21693352063496907,
+      "compression_ratio": 1.2448979591836735,
+      "no_speech_prob": 2.1125143735006846e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 8.02,
+      "end": 10.06,
+      "text": " You need to call us at 830, please.",
+      "tokens": [
+        50766,
+        509,
+        643,
+        281,
+        818,
+        505,
+        412,
+        1649,
+        3446,
+        11,
+        1767,
+        13,
+        50868
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21693352063496907,
+      "compression_ratio": 1.2448979591836735,
+      "no_speech_prob": 2.1125143735006846e-12
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 10.66,
+      "end": 11.040000000000001,
+      "text": " Okay.",
+      "tokens": [
+        50898,
+        1033,
+        13,
+        50917
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21693352063496907,
+      "compression_ratio": 1.2448979591836735,
+      "no_speech_prob": 2.1125143735006846e-12
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 11.44,
+      "end": 12.780000000000001,
+      "text": " All right. Thank you. Bye.",
+      "tokens": [
+        50937,
+        1057,
+        558,
+        13,
+        1044,
+        291,
+        13,
+        4621,
+        13,
+        51004
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21693352063496907,
+      "compression_ratio": 1.2448979591836735,
+      "no_speech_prob": 2.1125143735006846e-12
+    }
+  ],
+  "language": "en"
+}

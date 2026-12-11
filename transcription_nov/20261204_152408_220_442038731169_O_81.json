@@ -1,0 +1,404 @@
+{
+  "text": " Hello, John. Oh, hi, Jan. It's Jenny. Hi. Hi. Are you on system one at the moment? Yes, I am. Okay. So myself, Matt and Hannah are going to join Urgence for a bit. Okay. Could the cap be extended by 10 initially? Okay, cool. Is that all right? Yeah, no problem. Thank you. Do that and then we'll see where we go. Okay. Fantastic. Thank you. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.42,
+      "text": " Hello, John.",
+      "tokens": [
+        50365,
+        2425,
+        11,
+        2619,
+        13,
+        50386
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.16,
+      "end": 1.86,
+      "text": " Oh, hi, Jan.",
+      "tokens": [
+        50423,
+        876,
+        11,
+        4879,
+        11,
+        4956,
+        13,
+        50458
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 1.8800000000000001,
+      "end": 2.3000000000000003,
+      "text": " It's Jenny.",
+      "tokens": [
+        50459,
+        467,
+        311,
+        20580,
+        13,
+        50480
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 2.74,
+      "end": 3.04,
+      "text": " Hi.",
+      "tokens": [
+        50502,
+        2421,
+        13,
+        50517
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 3.5,
+      "end": 3.7800000000000002,
+      "text": " Hi.",
+      "tokens": [
+        50540,
+        2421,
+        13,
+        50554
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 4.0200000000000005,
+      "end": 5.5,
+      "text": " Are you on system one at the moment?",
+      "tokens": [
+        50566,
+        2014,
+        291,
+        322,
+        1185,
+        472,
+        412,
+        264,
+        1623,
+        30,
+        50640
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 5.8,
+      "end": 6.32,
+      "text": " Yes, I am.",
+      "tokens": [
+        50655,
+        1079,
+        11,
+        286,
+        669,
+        13,
+        50681
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 6.7,
+      "end": 7.0200000000000005,
+      "text": " Okay.",
+      "tokens": [
+        50700,
+        1033,
+        13,
+        50716
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 7.640000000000001,
+      "end": 13.280000000000001,
+      "text": " So myself, Matt and Hannah are going to join Urgence for a bit.",
+      "tokens": [
+        50747,
+        407,
+        2059,
+        11,
+        7397,
+        293,
+        21754,
+        366,
+        516,
+        281,
+        3917,
+        9533,
+        15260,
+        337,
+        257,
+        857,
+        13,
+        51029
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 13.52,
+      "end": 13.82,
+      "text": " Okay.",
+      "tokens": [
+        51041,
+        1033,
+        13,
+        51056
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 14.3,
+      "end": 18.66,
+      "text": " Could the cap be extended by 10 initially?",
+      "tokens": [
+        51080,
+        7497,
+        264,
+        1410,
+        312,
+        10913,
+        538,
+        1266,
+        9105,
+        30,
+        51298
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 19.14,
+      "end": 19.68,
+      "text": " Okay, cool.",
+      "tokens": [
+        51322,
+        1033,
+        11,
+        1627,
+        13,
+        51349
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 12,
+      "seek": 0,
+      "start": 20.22,
+      "end": 20.92,
+      "text": " Is that all right?",
+      "tokens": [
+        51376,
+        1119,
+        300,
+        439,
+        558,
+        30,
+        51411
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 13,
+      "seek": 0,
+      "start": 21.18,
+      "end": 21.78,
+      "text": " Yeah, no problem.",
+      "tokens": [
+        51424,
+        865,
+        11,
+        572,
+        1154,
+        13,
+        51454
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 14,
+      "seek": 0,
+      "start": 22.06,
+      "end": 22.400000000000002,
+      "text": " Thank you.",
+      "tokens": [
+        51468,
+        1044,
+        291,
+        13,
+        51485
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 15,
+      "seek": 0,
+      "start": 22.42,
+      "end": 23.62,
+      "text": " Do that and then we'll see where we go.",
+      "tokens": [
+        51486,
+        1144,
+        300,
+        293,
+        550,
+        321,
+        603,
+        536,
+        689,
+        321,
+        352,
+        13,
+        51546
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 16,
+      "seek": 0,
+      "start": 23.8,
+      "end": 23.96,
+      "text": " Okay.",
+      "tokens": [
+        51555,
+        1033,
+        13,
+        51563
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 17,
+      "seek": 0,
+      "start": 23.96,
+      "end": 24.44,
+      "text": " Fantastic.",
+      "tokens": [
+        51563,
+        21320,
+        13,
+        51587
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 18,
+      "seek": 0,
+      "start": 24.62,
+      "end": 24.94,
+      "text": " Thank you.",
+      "tokens": [
+        51596,
+        1044,
+        291,
+        13,
+        51612
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    },
+    {
+      "id": 19,
+      "seek": 0,
+      "start": 25.02,
+      "end": 25.14,
+      "text": " Bye.",
+      "tokens": [
+        51616,
+        4621,
+        13,
+        51622
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30175704407177384,
+      "compression_ratio": 1.4743589743589745,
+      "no_speech_prob": 1.7427635940273078e-12
+    }
+  ],
+  "language": "en"
+}

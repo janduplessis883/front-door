@@ -1,0 +1,27 @@
+{
+  "text": " of code is not available.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.06,
+      "text": " of code is not available.",
+      "tokens": [
+        50365,
+        295,
+        3089,
+        307,
+        406,
+        2435,
+        13,
+        50418
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3886079258388943,
+      "compression_ratio": 0.7575757575757576,
+      "no_speech_prob": 9.720194094064993e-11
+    }
+  ],
+  "language": "en"
+}

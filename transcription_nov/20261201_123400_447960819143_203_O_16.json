@@ -1,0 +1,137 @@
+{
+  "text": " There he is. Hello, is that this? Is this? Can't take your call right now. Just leave your message after the tone. When you're done, press hash or just hang up.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.64,
+      "text": " There he is.",
+      "tokens": [
+        50365,
+        821,
+        415,
+        307,
+        13,
+        50397
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5038085160432039,
+      "compression_ratio": 1.2598425196850394,
+      "no_speech_prob": 6.93390553307971e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.96,
+      "end": 3.22,
+      "text": " Hello, is that this?",
+      "tokens": [
+        50463,
+        2425,
+        11,
+        307,
+        300,
+        341,
+        30,
+        50526
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5038085160432039,
+      "compression_ratio": 1.2598425196850394,
+      "no_speech_prob": 6.93390553307971e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 3.38,
+      "end": 3.62,
+      "text": " Is this?",
+      "tokens": [
+        50534,
+        1119,
+        341,
+        30,
+        50546
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5038085160432039,
+      "compression_ratio": 1.2598425196850394,
+      "no_speech_prob": 6.93390553307971e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 3.62,
+      "end": 3.98,
+      "text": " Can't take your call right now.",
+      "tokens": [
+        50546,
+        1664,
+        380,
+        747,
+        428,
+        818,
+        558,
+        586,
+        13,
+        50564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5038085160432039,
+      "compression_ratio": 1.2598425196850394,
+      "no_speech_prob": 6.93390553307971e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 4.44,
+      "end": 6.0,
+      "text": " Just leave your message after the tone.",
+      "tokens": [
+        50587,
+        1449,
+        1856,
+        428,
+        3636,
+        934,
+        264,
+        8027,
+        13,
+        50665
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5038085160432039,
+      "compression_ratio": 1.2598425196850394,
+      "no_speech_prob": 6.93390553307971e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 6.72,
+      "end": 9.06,
+      "text": " When you're done, press hash or just hang up.",
+      "tokens": [
+        50701,
+        1133,
+        291,
+        434,
+        1096,
+        11,
+        1886,
+        22019,
+        420,
+        445,
+        3967,
+        493,
+        13,
+        50818
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5038085160432039,
+      "compression_ratio": 1.2598425196850394,
+      "no_speech_prob": 6.93390553307971e-11
+    }
+  ],
+  "language": "en"
+}

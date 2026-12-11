@@ -1,0 +1,417 @@
+{
+  "text": " Good afternoon, sir. Yes, good afternoon. I'm calling on behalf of Barbara Nation. Okay. And she was born on the 5th of November 1939. 39. 39. How can I help? Well, can we have a refill for the liquid called Ensure, please? Of course. Yes. So, what would that be? It should be available for you to connect after 2.30 tomorrow. Thank you very much. You're very welcome. Have a good evening. Bye-bye. Thank you. Take care. Goodbye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.02,
+      "text": " Good afternoon, sir.",
+      "tokens": [
+        50365,
+        2205,
+        6499,
+        11,
+        4735,
+        13,
+        50466
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4329609698559864,
+      "compression_ratio": 1.3604651162790697,
+      "no_speech_prob": 3.76895632758778e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.16,
+      "end": 4.54,
+      "text": " Yes, good afternoon.",
+      "tokens": [
+        50473,
+        1079,
+        11,
+        665,
+        6499,
+        13,
+        50592
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4329609698559864,
+      "compression_ratio": 1.3604651162790697,
+      "no_speech_prob": 3.76895632758778e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 4.94,
+      "end": 8.64,
+      "text": " I'm calling on behalf of Barbara Nation.",
+      "tokens": [
+        50612,
+        286,
+        478,
+        5141,
+        322,
+        9490,
+        295,
+        19214,
+        17095,
+        13,
+        50797
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4329609698559864,
+      "compression_ratio": 1.3604651162790697,
+      "no_speech_prob": 3.76895632758778e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 9.38,
+      "end": 9.94,
+      "text": " Okay.",
+      "tokens": [
+        50834,
+        1033,
+        13,
+        50862
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4329609698559864,
+      "compression_ratio": 1.3604651162790697,
+      "no_speech_prob": 3.76895632758778e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 10.68,
+      "end": 15.96,
+      "text": " And she was born on the 5th of November 1939.",
+      "tokens": [
+        50899,
+        400,
+        750,
+        390,
+        4232,
+        322,
+        264,
+        1025,
+        392,
+        295,
+        7674,
+        37785,
+        13,
+        51163
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4329609698559864,
+      "compression_ratio": 1.3604651162790697,
+      "no_speech_prob": 3.76895632758778e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 16.36,
+      "end": 16.78,
+      "text": " 39.",
+      "tokens": [
+        51183,
+        15238,
+        13,
+        51204
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4329609698559864,
+      "compression_ratio": 1.3604651162790697,
+      "no_speech_prob": 3.76895632758778e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 17.26,
+      "end": 17.78,
+      "text": " 39.",
+      "tokens": [
+        51228,
+        15238,
+        13,
+        51254
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4329609698559864,
+      "compression_ratio": 1.3604651162790697,
+      "no_speech_prob": 3.76895632758778e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 18.54,
+      "end": 19.42,
+      "text": " How can I help?",
+      "tokens": [
+        51292,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        51336
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4329609698559864,
+      "compression_ratio": 1.3604651162790697,
+      "no_speech_prob": 3.76895632758778e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 20.04,
+      "end": 25.22,
+      "text": " Well, can we have a refill for the liquid called Ensure, please?",
+      "tokens": [
+        51367,
+        1042,
+        11,
+        393,
+        321,
+        362,
+        257,
+        42533,
+        337,
+        264,
+        6553,
+        1219,
+        25979,
+        540,
+        11,
+        1767,
+        30,
+        51626
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4329609698559864,
+      "compression_ratio": 1.3604651162790697,
+      "no_speech_prob": 3.76895632758778e-11
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 25.38,
+      "end": 26.0,
+      "text": " Of course.",
+      "tokens": [
+        51634,
+        2720,
+        1164,
+        13,
+        51665
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4329609698559864,
+      "compression_ratio": 1.3604651162790697,
+      "no_speech_prob": 3.76895632758778e-11
+    },
+    {
+      "id": 10,
+      "seek": 2600,
+      "start": 26.0,
+      "end": 26.1,
+      "text": " Yes.",
+      "tokens": [
+        50365,
+        1079,
+        13,
+        50370
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34108468176613393,
+      "compression_ratio": 1.3020134228187918,
+      "no_speech_prob": 6.447350466010082e-12
+    },
+    {
+      "id": 11,
+      "seek": 2600,
+      "start": 28.66,
+      "end": 30.060000000000002,
+      "text": " So, what would that be?",
+      "tokens": [
+        50498,
+        407,
+        11,
+        437,
+        576,
+        300,
+        312,
+        30,
+        50568
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34108468176613393,
+      "compression_ratio": 1.3020134228187918,
+      "no_speech_prob": 6.447350466010082e-12
+    },
+    {
+      "id": 12,
+      "seek": 2600,
+      "start": 30.52,
+      "end": 33.88,
+      "text": " It should be available for you to connect after 2.30 tomorrow.",
+      "tokens": [
+        50591,
+        467,
+        820,
+        312,
+        2435,
+        337,
+        291,
+        281,
+        1745,
+        934,
+        568,
+        13,
+        3446,
+        4153,
+        13,
+        50759
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34108468176613393,
+      "compression_ratio": 1.3020134228187918,
+      "no_speech_prob": 6.447350466010082e-12
+    },
+    {
+      "id": 13,
+      "seek": 2600,
+      "start": 34.38,
+      "end": 35.64,
+      "text": " Thank you very much.",
+      "tokens": [
+        50784,
+        1044,
+        291,
+        588,
+        709,
+        13,
+        50847
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34108468176613393,
+      "compression_ratio": 1.3020134228187918,
+      "no_speech_prob": 6.447350466010082e-12
+    },
+    {
+      "id": 14,
+      "seek": 2600,
+      "start": 35.72,
+      "end": 36.36,
+      "text": " You're very welcome.",
+      "tokens": [
+        50851,
+        509,
+        434,
+        588,
+        2928,
+        13,
+        50883
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34108468176613393,
+      "compression_ratio": 1.3020134228187918,
+      "no_speech_prob": 6.447350466010082e-12
+    },
+    {
+      "id": 15,
+      "seek": 2600,
+      "start": 36.38,
+      "end": 37.22,
+      "text": " Have a good evening.",
+      "tokens": [
+        50884,
+        3560,
+        257,
+        665,
+        5634,
+        13,
+        50926
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34108468176613393,
+      "compression_ratio": 1.3020134228187918,
+      "no_speech_prob": 6.447350466010082e-12
+    },
+    {
+      "id": 16,
+      "seek": 2600,
+      "start": 37.36,
+      "end": 37.7,
+      "text": " Bye-bye.",
+      "tokens": [
+        50933,
+        4621,
+        12,
+        6650,
+        13,
+        50950
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34108468176613393,
+      "compression_ratio": 1.3020134228187918,
+      "no_speech_prob": 6.447350466010082e-12
+    },
+    {
+      "id": 17,
+      "seek": 2600,
+      "start": 37.82,
+      "end": 37.96,
+      "text": " Thank you.",
+      "tokens": [
+        50956,
+        1044,
+        291,
+        13,
+        50963
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34108468176613393,
+      "compression_ratio": 1.3020134228187918,
+      "no_speech_prob": 6.447350466010082e-12
+    },
+    {
+      "id": 18,
+      "seek": 2600,
+      "start": 38.04,
+      "end": 38.620000000000005,
+      "text": " Take care.",
+      "tokens": [
+        50967,
+        3664,
+        1127,
+        13,
+        50996
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34108468176613393,
+      "compression_ratio": 1.3020134228187918,
+      "no_speech_prob": 6.447350466010082e-12
+    },
+    {
+      "id": 19,
+      "seek": 2600,
+      "start": 39.9,
+      "end": 40.38,
+      "text": " Goodbye.",
+      "tokens": [
+        51060,
+        15528,
+        13,
+        51084
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34108468176613393,
+      "compression_ratio": 1.3020134228187918,
+      "no_speech_prob": 6.447350466010082e-12
+    }
+  ],
+  "language": "en"
+}

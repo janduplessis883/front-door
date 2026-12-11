@@ -1,0 +1,646 @@
+{
+  "text": " Onyxana, I hope Joanna's speaking. How can I help? Oh, hello. Good morning. I'd like to order some medicine, please. Okay. What's the date of birth, please? 849. And the name? Maria Rosario, Pedro Caita. Thank you. And which medication do you need, please? I need some esomaprozol. Yes. Respiridormin. Yes. Eltorvastatil. Yes. And Fluxotin. And Fluxotin. Yes. And my shampoo, the medication's shampoo. Yes. Got that one. Thank you very much. Okay. That will go to Goodfall Collection tomorrow afternoon. Thank you very much. Bye. Thank you. Bye. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.16,
+      "text": " Onyxana, I hope Joanna's speaking.",
+      "tokens": [
+        50365,
+        1282,
+        88,
+        87,
+        2095,
+        11,
+        286,
+        1454,
+        49314,
+        311,
+        4124,
+        13,
+        50423
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5010598705660912,
+      "compression_ratio": 1.4366197183098592,
+      "no_speech_prob": 1.287616627904109e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.26,
+      "end": 1.8,
+      "text": " How can I help?",
+      "tokens": [
+        50428,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        50455
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5010598705660912,
+      "compression_ratio": 1.4366197183098592,
+      "no_speech_prob": 1.287616627904109e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 2.48,
+      "end": 2.98,
+      "text": " Oh, hello.",
+      "tokens": [
+        50489,
+        876,
+        11,
+        7751,
+        13,
+        50514
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5010598705660912,
+      "compression_ratio": 1.4366197183098592,
+      "no_speech_prob": 1.287616627904109e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 3.08,
+      "end": 3.68,
+      "text": " Good morning.",
+      "tokens": [
+        50519,
+        2205,
+        2446,
+        13,
+        50549
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5010598705660912,
+      "compression_ratio": 1.4366197183098592,
+      "no_speech_prob": 1.287616627904109e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 3.8200000000000003,
+      "end": 7.84,
+      "text": " I'd like to order some medicine, please.",
+      "tokens": [
+        50556,
+        286,
+        1116,
+        411,
+        281,
+        1668,
+        512,
+        7195,
+        11,
+        1767,
+        13,
+        50757
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5010598705660912,
+      "compression_ratio": 1.4366197183098592,
+      "no_speech_prob": 1.287616627904109e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 8.14,
+      "end": 8.52,
+      "text": " Okay.",
+      "tokens": [
+        50772,
+        1033,
+        13,
+        50791
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5010598705660912,
+      "compression_ratio": 1.4366197183098592,
+      "no_speech_prob": 1.287616627904109e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 8.64,
+      "end": 9.66,
+      "text": " What's the date of birth, please?",
+      "tokens": [
+        50797,
+        708,
+        311,
+        264,
+        4002,
+        295,
+        3965,
+        11,
+        1767,
+        30,
+        50848
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5010598705660912,
+      "compression_ratio": 1.4366197183098592,
+      "no_speech_prob": 1.287616627904109e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 11.34,
+      "end": 11.74,
+      "text": " 849.",
+      "tokens": [
+        50932,
+        1649,
+        14938,
+        13,
+        50952
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5010598705660912,
+      "compression_ratio": 1.4366197183098592,
+      "no_speech_prob": 1.287616627904109e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 12.74,
+      "end": 13.38,
+      "text": " And the name?",
+      "tokens": [
+        51002,
+        400,
+        264,
+        1315,
+        30,
+        51034
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5010598705660912,
+      "compression_ratio": 1.4366197183098592,
+      "no_speech_prob": 1.287616627904109e-11
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 14.38,
+      "end": 17.080000000000002,
+      "text": " Maria Rosario, Pedro Caita.",
+      "tokens": [
+        51084,
+        12734,
+        11144,
+        4912,
+        11,
+        26662,
+        383,
+        1001,
+        64,
+        13,
+        51219
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5010598705660912,
+      "compression_ratio": 1.4366197183098592,
+      "no_speech_prob": 1.287616627904109e-11
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 17.7,
+      "end": 18.38,
+      "text": " Thank you.",
+      "tokens": [
+        51250,
+        1044,
+        291,
+        13,
+        51284
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5010598705660912,
+      "compression_ratio": 1.4366197183098592,
+      "no_speech_prob": 1.287616627904109e-11
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 18.48,
+      "end": 19.98,
+      "text": " And which medication do you need, please?",
+      "tokens": [
+        51289,
+        400,
+        597,
+        13851,
+        360,
+        291,
+        643,
+        11,
+        1767,
+        30,
+        51364
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5010598705660912,
+      "compression_ratio": 1.4366197183098592,
+      "no_speech_prob": 1.287616627904109e-11
+    },
+    {
+      "id": 12,
+      "seek": 0,
+      "start": 19.98,
+      "end": 22.98,
+      "text": " I need some esomaprozol.",
+      "tokens": [
+        51364,
+        286,
+        643,
+        512,
+        785,
+        298,
+        569,
+        27857,
+        401,
+        13,
+        51514
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5010598705660912,
+      "compression_ratio": 1.4366197183098592,
+      "no_speech_prob": 1.287616627904109e-11
+    },
+    {
+      "id": 13,
+      "seek": 0,
+      "start": 23.82,
+      "end": 24.3,
+      "text": " Yes.",
+      "tokens": [
+        51556,
+        1079,
+        13,
+        51580
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5010598705660912,
+      "compression_ratio": 1.4366197183098592,
+      "no_speech_prob": 1.287616627904109e-11
+    },
+    {
+      "id": 14,
+      "seek": 0,
+      "start": 25.66,
+      "end": 27.14,
+      "text": " Respiridormin.",
+      "tokens": [
+        51648,
+        5015,
+        9501,
+        327,
+        687,
+        259,
+        13,
+        51722
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5010598705660912,
+      "compression_ratio": 1.4366197183098592,
+      "no_speech_prob": 1.287616627904109e-11
+    },
+    {
+      "id": 15,
+      "seek": 0,
+      "start": 27.62,
+      "end": 28.14,
+      "text": " Yes.",
+      "tokens": [
+        51746,
+        1079,
+        13,
+        51772
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5010598705660912,
+      "compression_ratio": 1.4366197183098592,
+      "no_speech_prob": 1.287616627904109e-11
+    },
+    {
+      "id": 16,
+      "seek": 3000,
+      "start": 30.0,
+      "end": 33.56,
+      "text": " Eltorvastatil.",
+      "tokens": [
+        50365,
+        2699,
+        21151,
+        85,
+        525,
+        267,
+        388,
+        13,
+        50543
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5491261949726179,
+      "compression_ratio": 1.609271523178808,
+      "no_speech_prob": 4.544955124058392e-12
+    },
+    {
+      "id": 17,
+      "seek": 3000,
+      "start": 34.08,
+      "end": 34.54,
+      "text": " Yes.",
+      "tokens": [
+        50569,
+        1079,
+        13,
+        50592
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5491261949726179,
+      "compression_ratio": 1.609271523178808,
+      "no_speech_prob": 4.544955124058392e-12
+    },
+    {
+      "id": 18,
+      "seek": 3000,
+      "start": 35.1,
+      "end": 36.3,
+      "text": " And Fluxotin.",
+      "tokens": [
+        50620,
+        400,
+        3235,
+        2449,
+        310,
+        259,
+        13,
+        50680
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5491261949726179,
+      "compression_ratio": 1.609271523178808,
+      "no_speech_prob": 4.544955124058392e-12
+    },
+    {
+      "id": 19,
+      "seek": 3000,
+      "start": 36.980000000000004,
+      "end": 38.4,
+      "text": " And Fluxotin.",
+      "tokens": [
+        50714,
+        400,
+        3235,
+        2449,
+        310,
+        259,
+        13,
+        50785
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5491261949726179,
+      "compression_ratio": 1.609271523178808,
+      "no_speech_prob": 4.544955124058392e-12
+    },
+    {
+      "id": 20,
+      "seek": 3000,
+      "start": 38.519999999999996,
+      "end": 38.82,
+      "text": " Yes.",
+      "tokens": [
+        50791,
+        1079,
+        13,
+        50806
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5491261949726179,
+      "compression_ratio": 1.609271523178808,
+      "no_speech_prob": 4.544955124058392e-12
+    },
+    {
+      "id": 21,
+      "seek": 3000,
+      "start": 39.54,
+      "end": 42.44,
+      "text": " And my shampoo, the medication's shampoo.",
+      "tokens": [
+        50842,
+        400,
+        452,
+        27484,
+        11,
+        264,
+        13851,
+        311,
+        27484,
+        13,
+        50987
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5491261949726179,
+      "compression_ratio": 1.609271523178808,
+      "no_speech_prob": 4.544955124058392e-12
+    },
+    {
+      "id": 22,
+      "seek": 3000,
+      "start": 44.04,
+      "end": 44.8,
+      "text": " Yes.",
+      "tokens": [
+        51067,
+        1079,
+        13,
+        51105
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5491261949726179,
+      "compression_ratio": 1.609271523178808,
+      "no_speech_prob": 4.544955124058392e-12
+    },
+    {
+      "id": 23,
+      "seek": 3000,
+      "start": 45.0,
+      "end": 45.519999999999996,
+      "text": " Got that one.",
+      "tokens": [
+        51115,
+        5803,
+        300,
+        472,
+        13,
+        51141
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5491261949726179,
+      "compression_ratio": 1.609271523178808,
+      "no_speech_prob": 4.544955124058392e-12
+    },
+    {
+      "id": 24,
+      "seek": 3000,
+      "start": 46.120000000000005,
+      "end": 47.74,
+      "text": " Thank you very much.",
+      "tokens": [
+        51171,
+        1044,
+        291,
+        588,
+        709,
+        13,
+        51252
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5491261949726179,
+      "compression_ratio": 1.609271523178808,
+      "no_speech_prob": 4.544955124058392e-12
+    },
+    {
+      "id": 25,
+      "seek": 3000,
+      "start": 47.74,
+      "end": 48.18,
+      "text": " Okay.",
+      "tokens": [
+        51252,
+        1033,
+        13,
+        51274
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5491261949726179,
+      "compression_ratio": 1.609271523178808,
+      "no_speech_prob": 4.544955124058392e-12
+    },
+    {
+      "id": 26,
+      "seek": 3000,
+      "start": 48.34,
+      "end": 50.32,
+      "text": " That will go to Goodfall Collection tomorrow afternoon.",
+      "tokens": [
+        51282,
+        663,
+        486,
+        352,
+        281,
+        2205,
+        6691,
+        30981,
+        4153,
+        6499,
+        13,
+        51381
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5491261949726179,
+      "compression_ratio": 1.609271523178808,
+      "no_speech_prob": 4.544955124058392e-12
+    },
+    {
+      "id": 27,
+      "seek": 3000,
+      "start": 50.92,
+      "end": 51.96,
+      "text": " Thank you very much.",
+      "tokens": [
+        51411,
+        1044,
+        291,
+        588,
+        709,
+        13,
+        51463
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5491261949726179,
+      "compression_ratio": 1.609271523178808,
+      "no_speech_prob": 4.544955124058392e-12
+    },
+    {
+      "id": 28,
+      "seek": 3000,
+      "start": 52.06,
+      "end": 52.22,
+      "text": " Bye.",
+      "tokens": [
+        51468,
+        4621,
+        13,
+        51476
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5491261949726179,
+      "compression_ratio": 1.609271523178808,
+      "no_speech_prob": 4.544955124058392e-12
+    },
+    {
+      "id": 29,
+      "seek": 3000,
+      "start": 52.22,
+      "end": 52.620000000000005,
+      "text": " Thank you.",
+      "tokens": [
+        51476,
+        1044,
+        291,
+        13,
+        51496
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5491261949726179,
+      "compression_ratio": 1.609271523178808,
+      "no_speech_prob": 4.544955124058392e-12
+    },
+    {
+      "id": 30,
+      "seek": 3000,
+      "start": 52.74,
+      "end": 52.96,
+      "text": " Bye.",
+      "tokens": [
+        51502,
+        4621,
+        13,
+        51513
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5491261949726179,
+      "compression_ratio": 1.609271523178808,
+      "no_speech_prob": 4.544955124058392e-12
+    },
+    {
+      "id": 31,
+      "seek": 3000,
+      "start": 53.1,
+      "end": 53.42,
+      "text": " Bye.",
+      "tokens": [
+        51520,
+        4621,
+        13,
+        51536
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5491261949726179,
+      "compression_ratio": 1.609271523178808,
+      "no_speech_prob": 4.544955124058392e-12
+    }
+  ],
+  "language": "en"
+}

@@ -1,0 +1,257 @@
+{
+  "text": " Being connected to a patient, please hold. The system is connecting the call. Please wait a moment. The system is connecting the call. Please. I hope Joanna speaking, how can I help? What do you want? Hello? Are you hearing me? How can I help? It's not the call. I don't know if it's...",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.38,
+      "text": " Being connected to a patient, please hold.",
+      "tokens": [
+        50365,
+        8891,
+        4582,
+        281,
+        257,
+        4537,
+        11,
+        1767,
+        1797,
+        13,
+        50484
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4732500712076823,
+      "compression_ratio": 1.6758620689655173,
+      "no_speech_prob": 1.0200121997039346e-10
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 11.28,
+      "end": 13.4,
+      "text": " The system is connecting the call.",
+      "tokens": [
+        50929,
+        440,
+        1185,
+        307,
+        11015,
+        264,
+        818,
+        13,
+        51035
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4732500712076823,
+      "compression_ratio": 1.6758620689655173,
+      "no_speech_prob": 1.0200121997039346e-10
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 14.040000000000001,
+      "end": 15.02,
+      "text": " Please wait a moment.",
+      "tokens": [
+        51067,
+        2555,
+        1699,
+        257,
+        1623,
+        13,
+        51116
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4732500712076823,
+      "compression_ratio": 1.6758620689655173,
+      "no_speech_prob": 1.0200121997039346e-10
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 15.44,
+      "end": 17.1,
+      "text": " The system is connecting the call.",
+      "tokens": [
+        51137,
+        440,
+        1185,
+        307,
+        11015,
+        264,
+        818,
+        13,
+        51220
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4732500712076823,
+      "compression_ratio": 1.6758620689655173,
+      "no_speech_prob": 1.0200121997039346e-10
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 17.8,
+      "end": 17.96,
+      "text": " Please.",
+      "tokens": [
+        51255,
+        2555,
+        13,
+        51263
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4732500712076823,
+      "compression_ratio": 1.6758620689655173,
+      "no_speech_prob": 1.0200121997039346e-10
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 18.5,
+      "end": 20.36,
+      "text": " I hope Joanna speaking, how can I help?",
+      "tokens": [
+        51290,
+        286,
+        1454,
+        49314,
+        4124,
+        11,
+        577,
+        393,
+        286,
+        854,
+        30,
+        51383
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4732500712076823,
+      "compression_ratio": 1.6758620689655173,
+      "no_speech_prob": 1.0200121997039346e-10
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 22.18,
+      "end": 23.080000000000002,
+      "text": " What do you want?",
+      "tokens": [
+        51474,
+        708,
+        360,
+        291,
+        528,
+        30,
+        51519
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4732500712076823,
+      "compression_ratio": 1.6758620689655173,
+      "no_speech_prob": 1.0200121997039346e-10
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 24.28,
+      "end": 24.5,
+      "text": " Hello?",
+      "tokens": [
+        51579,
+        2425,
+        30,
+        51590
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4732500712076823,
+      "compression_ratio": 1.6758620689655173,
+      "no_speech_prob": 1.0200121997039346e-10
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 25.5,
+      "end": 26.2,
+      "text": " Are you hearing me?",
+      "tokens": [
+        51640,
+        2014,
+        291,
+        4763,
+        385,
+        30,
+        51675
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4732500712076823,
+      "compression_ratio": 1.6758620689655173,
+      "no_speech_prob": 1.0200121997039346e-10
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 27.48,
+      "end": 28.38,
+      "text": " How can I help?",
+      "tokens": [
+        51739,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        51784
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4732500712076823,
+      "compression_ratio": 1.6758620689655173,
+      "no_speech_prob": 1.0200121997039346e-10
+    },
+    {
+      "id": 10,
+      "seek": 3000,
+      "start": 30.0,
+      "end": 31.42,
+      "text": " It's not the call.",
+      "tokens": [
+        50365,
+        467,
+        311,
+        406,
+        264,
+        818,
+        13,
+        50436
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4742054688303094,
+      "compression_ratio": 0.8571428571428571,
+      "no_speech_prob": 4.933674996321358e-12
+    },
+    {
+      "id": 11,
+      "seek": 3000,
+      "start": 31.54,
+      "end": 32.0,
+      "text": " I don't know if it's...",
+      "tokens": [
+        50442,
+        286,
+        500,
+        380,
+        458,
+        498,
+        309,
+        311,
+        485,
+        50465
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4742054688303094,
+      "compression_ratio": 0.8571428571428571,
+      "no_speech_prob": 4.933674996321358e-12
+    }
+  ],
+  "language": "en"
+}

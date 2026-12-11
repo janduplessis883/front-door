@@ -1,0 +1,63 @@
+{
+  "text": " Good morning. How can I help? Hello? Hello?",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.0,
+      "text": " Good morning. How can I help?",
+      "tokens": [
+        50365,
+        2205,
+        2446,
+        13,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        50465
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.677041254545513,
+      "compression_ratio": 0.9772727272727273,
+      "no_speech_prob": 1.4800281226273748e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.5,
+      "end": 5.5,
+      "text": " Hello?",
+      "tokens": [
+        50590,
+        2425,
+        30,
+        50640
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.677041254545513,
+      "compression_ratio": 0.9772727272727273,
+      "no_speech_prob": 1.4800281226273748e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 7.5,
+      "end": 8.5,
+      "text": " Hello?",
+      "tokens": [
+        50740,
+        2425,
+        30,
+        50790
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.677041254545513,
+      "compression_ratio": 0.9772727272727273,
+      "no_speech_prob": 1.4800281226273748e-12
+    }
+  ],
+  "language": "en"
+}

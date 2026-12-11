@@ -1,0 +1,370 @@
+{
+  "text": " Good afternoon, Stan. How can I help? I would like to postpone an appointment. Date of birth? It's 4 April 89. And the name? Alexandra Fichera. Face-to-face or telephone? Face-to-face. Least available face-to-face is next Monday at 10. Next Monday at 10. That's fine. That's booked, OK? OK. Thanks so much. No worries. Bye. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.72,
+      "text": " Good afternoon, Stan.",
+      "tokens": [
+        50365,
+        2205,
+        6499,
+        11,
+        10061,
+        13,
+        50401
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3863635754767265,
+      "compression_ratio": 1.4774774774774775,
+      "no_speech_prob": 7.981645205878962e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 0.86,
+      "end": 1.44,
+      "text": " How can I help?",
+      "tokens": [
+        50408,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        50437
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3863635754767265,
+      "compression_ratio": 1.4774774774774775,
+      "no_speech_prob": 7.981645205878962e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 2.06,
+      "end": 4.82,
+      "text": " I would like to postpone an appointment.",
+      "tokens": [
+        50468,
+        286,
+        576,
+        411,
+        281,
+        28973,
+        546,
+        364,
+        13653,
+        13,
+        50606
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3863635754767265,
+      "compression_ratio": 1.4774774774774775,
+      "no_speech_prob": 7.981645205878962e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 5.6000000000000005,
+      "end": 6.16,
+      "text": " Date of birth?",
+      "tokens": [
+        50645,
+        31805,
+        295,
+        3965,
+        30,
+        50673
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3863635754767265,
+      "compression_ratio": 1.4774774774774775,
+      "no_speech_prob": 7.981645205878962e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 7.0200000000000005,
+      "end": 9.040000000000001,
+      "text": " It's 4 April 89.",
+      "tokens": [
+        50716,
+        467,
+        311,
+        1017,
+        6929,
+        31877,
+        13,
+        50817
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3863635754767265,
+      "compression_ratio": 1.4774774774774775,
+      "no_speech_prob": 7.981645205878962e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 9.86,
+      "end": 10.4,
+      "text": " And the name?",
+      "tokens": [
+        50858,
+        400,
+        264,
+        1315,
+        30,
+        50885
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3863635754767265,
+      "compression_ratio": 1.4774774774774775,
+      "no_speech_prob": 7.981645205878962e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 11.16,
+      "end": 12.14,
+      "text": " Alexandra Fichera.",
+      "tokens": [
+        50923,
+        45546,
+        479,
+        480,
+        1663,
+        13,
+        50972
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3863635754767265,
+      "compression_ratio": 1.4774774774774775,
+      "no_speech_prob": 7.981645205878962e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 12.780000000000001,
+      "end": 13.82,
+      "text": " Face-to-face or telephone?",
+      "tokens": [
+        51004,
+        4047,
+        12,
+        1353,
+        12,
+        2868,
+        420,
+        19800,
+        30,
+        51056
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3863635754767265,
+      "compression_ratio": 1.4774774774774775,
+      "no_speech_prob": 7.981645205878962e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 14.58,
+      "end": 15.52,
+      "text": " Face-to-face.",
+      "tokens": [
+        51094,
+        4047,
+        12,
+        1353,
+        12,
+        2868,
+        13,
+        51141
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3863635754767265,
+      "compression_ratio": 1.4774774774774775,
+      "no_speech_prob": 7.981645205878962e-11
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 16.14,
+      "end": 18.82,
+      "text": " Least available face-to-face is next Monday at 10.",
+      "tokens": [
+        51172,
+        1456,
+        525,
+        2435,
+        1851,
+        12,
+        1353,
+        12,
+        2868,
+        307,
+        958,
+        8138,
+        412,
+        1266,
+        13,
+        51306
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3863635754767265,
+      "compression_ratio": 1.4774774774774775,
+      "no_speech_prob": 7.981645205878962e-11
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 19.76,
+      "end": 21.740000000000002,
+      "text": " Next Monday at 10.",
+      "tokens": [
+        51353,
+        3087,
+        8138,
+        412,
+        1266,
+        13,
+        51452
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3863635754767265,
+      "compression_ratio": 1.4774774774774775,
+      "no_speech_prob": 7.981645205878962e-11
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 21.86,
+      "end": 22.48,
+      "text": " That's fine.",
+      "tokens": [
+        51458,
+        663,
+        311,
+        2489,
+        13,
+        51489
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3863635754767265,
+      "compression_ratio": 1.4774774774774775,
+      "no_speech_prob": 7.981645205878962e-11
+    },
+    {
+      "id": 12,
+      "seek": 0,
+      "start": 22.98,
+      "end": 23.740000000000002,
+      "text": " That's booked, OK?",
+      "tokens": [
+        51514,
+        663,
+        311,
+        26735,
+        11,
+        2264,
+        30,
+        51552
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3863635754767265,
+      "compression_ratio": 1.4774774774774775,
+      "no_speech_prob": 7.981645205878962e-11
+    },
+    {
+      "id": 13,
+      "seek": 0,
+      "start": 24.36,
+      "end": 24.68,
+      "text": " OK.",
+      "tokens": [
+        51583,
+        2264,
+        13,
+        51599
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3863635754767265,
+      "compression_ratio": 1.4774774774774775,
+      "no_speech_prob": 7.981645205878962e-11
+    },
+    {
+      "id": 14,
+      "seek": 0,
+      "start": 24.86,
+      "end": 25.54,
+      "text": " Thanks so much.",
+      "tokens": [
+        51608,
+        2561,
+        370,
+        709,
+        13,
+        51642
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3863635754767265,
+      "compression_ratio": 1.4774774774774775,
+      "no_speech_prob": 7.981645205878962e-11
+    },
+    {
+      "id": 15,
+      "seek": 0,
+      "start": 25.64,
+      "end": 26.0,
+      "text": " No worries.",
+      "tokens": [
+        51647,
+        883,
+        16340,
+        13,
+        51665
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3863635754767265,
+      "compression_ratio": 1.4774774774774775,
+      "no_speech_prob": 7.981645205878962e-11
+    },
+    {
+      "id": 16,
+      "seek": 0,
+      "start": 26.0,
+      "end": 26.18,
+      "text": " Bye.",
+      "tokens": [
+        51665,
+        4621,
+        13,
+        51674
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3863635754767265,
+      "compression_ratio": 1.4774774774774775,
+      "no_speech_prob": 7.981645205878962e-11
+    },
+    {
+      "id": 17,
+      "seek": 0,
+      "start": 26.52,
+      "end": 26.740000000000002,
+      "text": " Bye.",
+      "tokens": [
+        51691,
+        4621,
+        13,
+        51702
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3863635754767265,
+      "compression_ratio": 1.4774774774774775,
+      "no_speech_prob": 7.981645205878962e-11
+    }
+  ],
+  "language": "en"
+}

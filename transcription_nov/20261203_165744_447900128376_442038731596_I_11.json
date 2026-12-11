@@ -1,0 +1,415 @@
+{
+  "text": " Good afternoon, Stanhope News West Surgery. Joy's speaking. How can I help? Oh, good afternoon. Could I order a repeat prescription, please? Sure. Date of birth? 22-10-1961. Name? Daria Bert. Okay, and what's the prescription for? Zopi clone. Okay, one moment. Zopi clone, just that? Yes, just that, thank you. Ready tomorrow after 2.30. Thanks very much. Bye-bye. Thank you, bye. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.2,
+      "text": " Good afternoon, Stanhope News West Surgery.",
+      "tokens": [
+        50365,
+        2205,
+        6499,
+        11,
+        10061,
+        47485,
+        7987,
+        4055,
+        6732,
+        7337,
+        13,
+        50475
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37333252470372086,
+      "compression_ratio": 1.4285714285714286,
+      "no_speech_prob": 1.6214983999604526e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.3000000000000003,
+      "end": 2.9,
+      "text": " Joy's speaking.",
+      "tokens": [
+        50480,
+        15571,
+        311,
+        4124,
+        13,
+        50510
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37333252470372086,
+      "compression_ratio": 1.4285714285714286,
+      "no_speech_prob": 1.6214983999604526e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 3.06,
+      "end": 3.66,
+      "text": " How can I help?",
+      "tokens": [
+        50518,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        50548
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37333252470372086,
+      "compression_ratio": 1.4285714285714286,
+      "no_speech_prob": 1.6214983999604526e-12
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 4.18,
+      "end": 4.88,
+      "text": " Oh, good afternoon.",
+      "tokens": [
+        50574,
+        876,
+        11,
+        665,
+        6499,
+        13,
+        50609
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37333252470372086,
+      "compression_ratio": 1.4285714285714286,
+      "no_speech_prob": 1.6214983999604526e-12
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 5.0200000000000005,
+      "end": 7.2,
+      "text": " Could I order a repeat prescription, please?",
+      "tokens": [
+        50616,
+        7497,
+        286,
+        1668,
+        257,
+        7149,
+        22456,
+        11,
+        1767,
+        30,
+        50725
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37333252470372086,
+      "compression_ratio": 1.4285714285714286,
+      "no_speech_prob": 1.6214983999604526e-12
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 7.22,
+      "end": 7.48,
+      "text": " Sure.",
+      "tokens": [
+        50726,
+        4894,
+        13,
+        50739
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37333252470372086,
+      "compression_ratio": 1.4285714285714286,
+      "no_speech_prob": 1.6214983999604526e-12
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 7.640000000000001,
+      "end": 8.38,
+      "text": " Date of birth?",
+      "tokens": [
+        50747,
+        31805,
+        295,
+        3965,
+        30,
+        50784
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37333252470372086,
+      "compression_ratio": 1.4285714285714286,
+      "no_speech_prob": 1.6214983999604526e-12
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 8.82,
+      "end": 10.540000000000001,
+      "text": " 22-10-1961.",
+      "tokens": [
+        50806,
+        5853,
+        12,
+        3279,
+        12,
+        3405,
+        31537,
+        13,
+        50892
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37333252470372086,
+      "compression_ratio": 1.4285714285714286,
+      "no_speech_prob": 1.6214983999604526e-12
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 12.0,
+      "end": 12.46,
+      "text": " Name?",
+      "tokens": [
+        50965,
+        13866,
+        30,
+        50988
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37333252470372086,
+      "compression_ratio": 1.4285714285714286,
+      "no_speech_prob": 1.6214983999604526e-12
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 13.14,
+      "end": 14.0,
+      "text": " Daria Bert.",
+      "tokens": [
+        51022,
+        7803,
+        654,
+        29594,
+        13,
+        51065
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37333252470372086,
+      "compression_ratio": 1.4285714285714286,
+      "no_speech_prob": 1.6214983999604526e-12
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 14.76,
+      "end": 16.34,
+      "text": " Okay, and what's the prescription for?",
+      "tokens": [
+        51103,
+        1033,
+        11,
+        293,
+        437,
+        311,
+        264,
+        22456,
+        337,
+        30,
+        51182
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37333252470372086,
+      "compression_ratio": 1.4285714285714286,
+      "no_speech_prob": 1.6214983999604526e-12
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 16.740000000000002,
+      "end": 17.5,
+      "text": " Zopi clone.",
+      "tokens": [
+        51202,
+        1176,
+        404,
+        72,
+        26506,
+        13,
+        51240
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37333252470372086,
+      "compression_ratio": 1.4285714285714286,
+      "no_speech_prob": 1.6214983999604526e-12
+    },
+    {
+      "id": 12,
+      "seek": 0,
+      "start": 18.64,
+      "end": 19.740000000000002,
+      "text": " Okay, one moment.",
+      "tokens": [
+        51297,
+        1033,
+        11,
+        472,
+        1623,
+        13,
+        51352
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37333252470372086,
+      "compression_ratio": 1.4285714285714286,
+      "no_speech_prob": 1.6214983999604526e-12
+    },
+    {
+      "id": 13,
+      "seek": 0,
+      "start": 27.2,
+      "end": 28.560000000000002,
+      "text": " Zopi clone, just that?",
+      "tokens": [
+        51725,
+        1176,
+        404,
+        72,
+        26506,
+        11,
+        445,
+        300,
+        30,
+        51793
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37333252470372086,
+      "compression_ratio": 1.4285714285714286,
+      "no_speech_prob": 1.6214983999604526e-12
+    },
+    {
+      "id": 14,
+      "seek": 0,
+      "start": 28.64,
+      "end": 29.94,
+      "text": " Yes, just that, thank you.",
+      "tokens": [
+        51797,
+        1079,
+        11,
+        445,
+        300,
+        11,
+        1309,
+        291,
+        13,
+        51862
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37333252470372086,
+      "compression_ratio": 1.4285714285714286,
+      "no_speech_prob": 1.6214983999604526e-12
+    },
+    {
+      "id": 15,
+      "seek": 3000,
+      "start": 30.0,
+      "end": 31.28,
+      "text": " Ready tomorrow after 2.30.",
+      "tokens": [
+        50365,
+        9944,
+        4153,
+        934,
+        568,
+        13,
+        3446,
+        13,
+        50429
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31989600441672583,
+      "compression_ratio": 1.0277777777777777,
+      "no_speech_prob": 3.829780676617434e-12
+    },
+    {
+      "id": 16,
+      "seek": 3000,
+      "start": 31.56,
+      "end": 32.36,
+      "text": " Thanks very much.",
+      "tokens": [
+        50443,
+        2561,
+        588,
+        709,
+        13,
+        50483
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31989600441672583,
+      "compression_ratio": 1.0277777777777777,
+      "no_speech_prob": 3.829780676617434e-12
+    },
+    {
+      "id": 17,
+      "seek": 3000,
+      "start": 32.44,
+      "end": 32.72,
+      "text": " Bye-bye.",
+      "tokens": [
+        50487,
+        4621,
+        12,
+        6650,
+        13,
+        50501
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31989600441672583,
+      "compression_ratio": 1.0277777777777777,
+      "no_speech_prob": 3.829780676617434e-12
+    },
+    {
+      "id": 18,
+      "seek": 3000,
+      "start": 32.82,
+      "end": 33.36,
+      "text": " Thank you, bye.",
+      "tokens": [
+        50506,
+        1044,
+        291,
+        11,
+        6543,
+        13,
+        50533
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31989600441672583,
+      "compression_ratio": 1.0277777777777777,
+      "no_speech_prob": 3.829780676617434e-12
+    },
+    {
+      "id": 19,
+      "seek": 3000,
+      "start": 33.58,
+      "end": 33.84,
+      "text": " Bye.",
+      "tokens": [
+        50544,
+        4621,
+        13,
+        50557
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31989600441672583,
+      "compression_ratio": 1.0277777777777777,
+      "no_speech_prob": 3.829780676617434e-12
+    }
+  ],
+  "language": "en"
+}

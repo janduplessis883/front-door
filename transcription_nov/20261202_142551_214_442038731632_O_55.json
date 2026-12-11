@@ -1,0 +1,150 @@
+{
+  "text": " Hi, Rowena. I've got Veronica Berg back on the line about the shingles. Oh, okay. Gillian Berg, yeah? Gillian, yeah. Sorry, can I pause for it? Yes, please. Okay, thanks. Thank you.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.34,
+      "text": " Hi, Rowena. I've got Veronica Berg back on the line about the shingles.",
+      "tokens": [
+        50365,
+        2421,
+        11,
+        20309,
+        4118,
+        13,
+        286,
+        600,
+        658,
+        43498,
+        27511,
+        646,
+        322,
+        264,
+        1622,
+        466,
+        264,
+        402,
+        278,
+        904,
+        13,
+        50582
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23512280876956768,
+      "compression_ratio": 1.2657342657342658,
+      "no_speech_prob": 3.6182888282776382e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.78,
+      "end": 6.7,
+      "text": " Oh, okay. Gillian Berg, yeah?",
+      "tokens": [
+        50604,
+        876,
+        11,
+        1392,
+        13,
+        27709,
+        952,
+        27511,
+        11,
+        1338,
+        30,
+        50700
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23512280876956768,
+      "compression_ratio": 1.2657342657342658,
+      "no_speech_prob": 3.6182888282776382e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 6.8,
+      "end": 8.620000000000001,
+      "text": " Gillian, yeah. Sorry, can I pause for it?",
+      "tokens": [
+        50705,
+        27709,
+        952,
+        11,
+        1338,
+        13,
+        4919,
+        11,
+        393,
+        286,
+        10465,
+        337,
+        309,
+        30,
+        50796
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23512280876956768,
+      "compression_ratio": 1.2657342657342658,
+      "no_speech_prob": 3.6182888282776382e-12
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 8.98,
+      "end": 9.66,
+      "text": " Yes, please.",
+      "tokens": [
+        50814,
+        1079,
+        11,
+        1767,
+        13,
+        50848
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23512280876956768,
+      "compression_ratio": 1.2657342657342658,
+      "no_speech_prob": 3.6182888282776382e-12
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 9.74,
+      "end": 10.4,
+      "text": " Okay, thanks.",
+      "tokens": [
+        50852,
+        1033,
+        11,
+        3231,
+        13,
+        50885
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23512280876956768,
+      "compression_ratio": 1.2657342657342658,
+      "no_speech_prob": 3.6182888282776382e-12
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 10.76,
+      "end": 11.3,
+      "text": " Thank you.",
+      "tokens": [
+        50903,
+        1044,
+        291,
+        13,
+        50930
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23512280876956768,
+      "compression_ratio": 1.2657342657342658,
+      "no_speech_prob": 3.6182888282776382e-12
+    }
+  ],
+  "language": "en"
+}

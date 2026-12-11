@@ -1,0 +1,49 @@
+{
+  "text": " Paging. O samples to reception, o samples to reception.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.72,
+      "text": " Paging.",
+      "tokens": [
+        50365,
+        430,
+        3568,
+        13,
+        50401
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5078147252400717,
+      "compression_ratio": 1.25,
+      "no_speech_prob": 1.2620569866950149e-10
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.0,
+      "end": 4.0200000000000005,
+      "text": " O samples to reception, o samples to reception.",
+      "tokens": [
+        50465,
+        422,
+        10938,
+        281,
+        21682,
+        11,
+        277,
+        10938,
+        281,
+        21682,
+        13,
+        50566
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5078147252400717,
+      "compression_ratio": 1.25,
+      "no_speech_prob": 1.2620569866950149e-10
+    }
+  ],
+  "language": "en"
+}

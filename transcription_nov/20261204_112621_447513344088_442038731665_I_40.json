@@ -1,0 +1,441 @@
+{
+  "text": " Good morning, Stan. Maria, can you come? Hello, hi. This is Diana. I received two missed calls from you today. So I don't know. Is it obvious? Is it able to check who called? Can I have your date of birth? The 19th of May, 1987. It may have been our practice manager. Nope, nope, nope. Don't listen to that. Don't listen to that. Let me see. Hmm. Actually, it doesn't say. No, the person who called you didn't leave a message. Hello? Hello? Hello?",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.62,
+      "text": " Good morning, Stan.",
+      "tokens": [
+        50365,
+        2205,
+        2446,
+        11,
+        10061,
+        13,
+        50396
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.39657016027541386,
+      "compression_ratio": 1.302857142857143,
+      "no_speech_prob": 2.8233160167395743e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 0.78,
+      "end": 1.46,
+      "text": " Maria, can you come?",
+      "tokens": [
+        50404,
+        12734,
+        11,
+        393,
+        291,
+        808,
+        30,
+        50438
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.39657016027541386,
+      "compression_ratio": 1.302857142857143,
+      "no_speech_prob": 2.8233160167395743e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 2.2800000000000002,
+      "end": 3.0,
+      "text": " Hello, hi.",
+      "tokens": [
+        50479,
+        2425,
+        11,
+        4879,
+        13,
+        50515
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.39657016027541386,
+      "compression_ratio": 1.302857142857143,
+      "no_speech_prob": 2.8233160167395743e-12
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 3.1,
+      "end": 3.7800000000000002,
+      "text": " This is Diana.",
+      "tokens": [
+        50520,
+        639,
+        307,
+        21470,
+        13,
+        50554
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.39657016027541386,
+      "compression_ratio": 1.302857142857143,
+      "no_speech_prob": 2.8233160167395743e-12
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 3.98,
+      "end": 7.78,
+      "text": " I received two missed calls from you today.",
+      "tokens": [
+        50564,
+        286,
+        4613,
+        732,
+        6721,
+        5498,
+        490,
+        291,
+        965,
+        13,
+        50754
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.39657016027541386,
+      "compression_ratio": 1.302857142857143,
+      "no_speech_prob": 2.8233160167395743e-12
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 8.0,
+      "end": 9.16,
+      "text": " So I don't know.",
+      "tokens": [
+        50765,
+        407,
+        286,
+        500,
+        380,
+        458,
+        13,
+        50823
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.39657016027541386,
+      "compression_ratio": 1.302857142857143,
+      "no_speech_prob": 2.8233160167395743e-12
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 9.24,
+      "end": 10.06,
+      "text": " Is it obvious?",
+      "tokens": [
+        50827,
+        1119,
+        309,
+        6322,
+        30,
+        50868
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.39657016027541386,
+      "compression_ratio": 1.302857142857143,
+      "no_speech_prob": 2.8233160167395743e-12
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 10.36,
+      "end": 12.48,
+      "text": " Is it able to check who called?",
+      "tokens": [
+        50883,
+        1119,
+        309,
+        1075,
+        281,
+        1520,
+        567,
+        1219,
+        30,
+        50989
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.39657016027541386,
+      "compression_ratio": 1.302857142857143,
+      "no_speech_prob": 2.8233160167395743e-12
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 12.74,
+      "end": 13.72,
+      "text": " Can I have your date of birth?",
+      "tokens": [
+        51002,
+        1664,
+        286,
+        362,
+        428,
+        4002,
+        295,
+        3965,
+        30,
+        51051
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.39657016027541386,
+      "compression_ratio": 1.302857142857143,
+      "no_speech_prob": 2.8233160167395743e-12
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 14.32,
+      "end": 16.78,
+      "text": " The 19th of May, 1987.",
+      "tokens": [
+        51081,
+        440,
+        1294,
+        392,
+        295,
+        1891,
+        11,
+        29008,
+        13,
+        51204
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.39657016027541386,
+      "compression_ratio": 1.302857142857143,
+      "no_speech_prob": 2.8233160167395743e-12
+    },
+    {
+      "id": 10,
+      "seek": 1678,
+      "start": 16.78,
+      "end": 40.84,
+      "text": " It may have been our practice manager.",
+      "tokens": [
+        50365,
+        467,
+        815,
+        362,
+        668,
+        527,
+        3124,
+        6598,
+        13,
+        51568
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22389958245413644,
+      "compression_ratio": 1.2987012987012987,
+      "no_speech_prob": 9.120427937187037e-13
+    },
+    {
+      "id": 11,
+      "seek": 1678,
+      "start": 41.5,
+      "end": 42.400000000000006,
+      "text": " Nope, nope, nope.",
+      "tokens": [
+        51601,
+        12172,
+        11,
+        23444,
+        11,
+        23444,
+        13,
+        51646
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22389958245413644,
+      "compression_ratio": 1.2987012987012987,
+      "no_speech_prob": 9.120427937187037e-13
+    },
+    {
+      "id": 12,
+      "seek": 1678,
+      "start": 42.480000000000004,
+      "end": 43.08,
+      "text": " Don't listen to that.",
+      "tokens": [
+        51650,
+        1468,
+        380,
+        2140,
+        281,
+        300,
+        13,
+        51680
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22389958245413644,
+      "compression_ratio": 1.2987012987012987,
+      "no_speech_prob": 9.120427937187037e-13
+    },
+    {
+      "id": 13,
+      "seek": 1678,
+      "start": 43.2,
+      "end": 43.8,
+      "text": " Don't listen to that.",
+      "tokens": [
+        51686,
+        1468,
+        380,
+        2140,
+        281,
+        300,
+        13,
+        51716
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22389958245413644,
+      "compression_ratio": 1.2987012987012987,
+      "no_speech_prob": 9.120427937187037e-13
+    },
+    {
+      "id": 14,
+      "seek": 4678,
+      "start": 46.78,
+      "end": 49.42,
+      "text": " Let me see.",
+      "tokens": [
+        50365,
+        961,
+        385,
+        536,
+        13,
+        50497
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4015655762110001,
+      "compression_ratio": 1.10752688172043,
+      "no_speech_prob": 4.369099700085588e-12
+    },
+    {
+      "id": 15,
+      "seek": 4678,
+      "start": 61.28,
+      "end": 61.84,
+      "text": " Hmm.",
+      "tokens": [
+        51090,
+        8239,
+        13,
+        51118
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4015655762110001,
+      "compression_ratio": 1.10752688172043,
+      "no_speech_prob": 4.369099700085588e-12
+    },
+    {
+      "id": 16,
+      "seek": 4678,
+      "start": 67.5,
+      "end": 68.82,
+      "text": " Actually, it doesn't say.",
+      "tokens": [
+        51401,
+        5135,
+        11,
+        309,
+        1177,
+        380,
+        584,
+        13,
+        51467
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4015655762110001,
+      "compression_ratio": 1.10752688172043,
+      "no_speech_prob": 4.369099700085588e-12
+    },
+    {
+      "id": 17,
+      "seek": 4678,
+      "start": 70.12,
+      "end": 72.7,
+      "text": " No, the person who called you didn't leave a message.",
+      "tokens": [
+        51532,
+        883,
+        11,
+        264,
+        954,
+        567,
+        1219,
+        291,
+        994,
+        380,
+        1856,
+        257,
+        3636,
+        13,
+        51661
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4015655762110001,
+      "compression_ratio": 1.10752688172043,
+      "no_speech_prob": 4.369099700085588e-12
+    },
+    {
+      "id": 18,
+      "seek": 4678,
+      "start": 75.38,
+      "end": 75.9,
+      "text": " Hello?",
+      "tokens": [
+        51795,
+        2425,
+        30,
+        51821
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4015655762110001,
+      "compression_ratio": 1.10752688172043,
+      "no_speech_prob": 4.369099700085588e-12
+    },
+    {
+      "id": 19,
+      "seek": 7678,
+      "start": 76.78,
+      "end": 78.22,
+      "text": " Hello?",
+      "tokens": [
+        50365,
+        2425,
+        30,
+        50437
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.8972356584337022,
+      "compression_ratio": 0.7647058823529411,
+      "no_speech_prob": 1.0224280623527537e-11
+    },
+    {
+      "id": 20,
+      "seek": 7678,
+      "start": 79.18,
+      "end": 80.86,
+      "text": " Hello?",
+      "tokens": [
+        50485,
+        2425,
+        30,
+        50569
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.8972356584337022,
+      "compression_ratio": 0.7647058823529411,
+      "no_speech_prob": 1.0224280623527537e-11
+    }
+  ],
+  "language": "en"
+}

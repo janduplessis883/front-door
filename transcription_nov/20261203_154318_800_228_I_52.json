@@ -1,0 +1,101 @@
+{
+  "text": " Paging. All samples to reception, please. All samples to reception. Thank you. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.56,
+      "text": " Paging.",
+      "tokens": [
+        50365,
+        430,
+        3568,
+        13,
+        50393
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.40177296053978706,
+      "compression_ratio": 1.2575757575757576,
+      "no_speech_prob": 5.223226018369331e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.64,
+      "end": 4.98,
+      "text": " All samples to reception, please.",
+      "tokens": [
+        50497,
+        1057,
+        10938,
+        281,
+        21682,
+        11,
+        1767,
+        13,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.40177296053978706,
+      "compression_ratio": 1.2575757575757576,
+      "no_speech_prob": 5.223226018369331e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 5.04,
+      "end": 6.42,
+      "text": " All samples to reception.",
+      "tokens": [
+        50617,
+        1057,
+        10938,
+        281,
+        21682,
+        13,
+        50686
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.40177296053978706,
+      "compression_ratio": 1.2575757575757576,
+      "no_speech_prob": 5.223226018369331e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 6.640000000000001,
+      "end": 7.3,
+      "text": " Thank you.",
+      "tokens": [
+        50697,
+        1044,
+        291,
+        13,
+        50730
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.40177296053978706,
+      "compression_ratio": 1.2575757575757576,
+      "no_speech_prob": 5.223226018369331e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 8.0,
+      "end": 8.58,
+      "text": " Bye.",
+      "tokens": [
+        50765,
+        4621,
+        13,
+        50794
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.40177296053978706,
+      "compression_ratio": 1.2575757575757576,
+      "no_speech_prob": 5.223226018369331e-11
+    }
+  ],
+  "language": "en"
+}

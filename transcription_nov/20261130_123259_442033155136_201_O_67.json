@@ -1,0 +1,473 @@
+{
+  "text": " Hello? Hello? Hello. Hi. Yes. It's Dr. Cantley here. I'm one of the GPs from Stanhope practice. Yes. I just wondered whether I might be able to refer a patient on the DBT pathway. Okay. So, I'm sorry. So, you need to contact our consultant, if that's okay. Can I give you the mobile number? Yes, of course. Of course. So, it's 0799? Yes. Sorry, 0799 014 6417. Okay. Thank you very much. No worries. Bye. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.44,
+      "text": " Hello?",
+      "tokens": [
+        50365,
+        2425,
+        30,
+        50387
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35956923641375643,
+      "compression_ratio": 1.4977777777777779,
+      "no_speech_prob": 4.392607371589419e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.22,
+      "end": 1.58,
+      "text": " Hello?",
+      "tokens": [
+        50426,
+        2425,
+        30,
+        50444
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35956923641375643,
+      "compression_ratio": 1.4977777777777779,
+      "no_speech_prob": 4.392607371589419e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 3.74,
+      "end": 4.18,
+      "text": " Hello.",
+      "tokens": [
+        50552,
+        2425,
+        13,
+        50574
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35956923641375643,
+      "compression_ratio": 1.4977777777777779,
+      "no_speech_prob": 4.392607371589419e-12
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 4.58,
+      "end": 4.8,
+      "text": " Hi.",
+      "tokens": [
+        50594,
+        2421,
+        13,
+        50605
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35956923641375643,
+      "compression_ratio": 1.4977777777777779,
+      "no_speech_prob": 4.392607371589419e-12
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 4.8,
+      "end": 5.0600000000000005,
+      "text": " Yes.",
+      "tokens": [
+        50605,
+        1079,
+        13,
+        50618
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35956923641375643,
+      "compression_ratio": 1.4977777777777779,
+      "no_speech_prob": 4.392607371589419e-12
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 6.140000000000001,
+      "end": 7.36,
+      "text": " It's Dr. Cantley here.",
+      "tokens": [
+        50672,
+        467,
+        311,
+        2491,
+        13,
+        26697,
+        3420,
+        510,
+        13,
+        50733
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35956923641375643,
+      "compression_ratio": 1.4977777777777779,
+      "no_speech_prob": 4.392607371589419e-12
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 7.42,
+      "end": 10.02,
+      "text": " I'm one of the GPs from Stanhope practice.",
+      "tokens": [
+        50736,
+        286,
+        478,
+        472,
+        295,
+        264,
+        460,
+        23043,
+        490,
+        10061,
+        47485,
+        3124,
+        13,
+        50866
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35956923641375643,
+      "compression_ratio": 1.4977777777777779,
+      "no_speech_prob": 4.392607371589419e-12
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 10.28,
+      "end": 10.5,
+      "text": " Yes.",
+      "tokens": [
+        50879,
+        1079,
+        13,
+        50890
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35956923641375643,
+      "compression_ratio": 1.4977777777777779,
+      "no_speech_prob": 4.392607371589419e-12
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 10.6,
+      "end": 14.200000000000001,
+      "text": " I just wondered whether I might be able to refer a patient on the DBT pathway.",
+      "tokens": [
+        50895,
+        286,
+        445,
+        17055,
+        1968,
+        286,
+        1062,
+        312,
+        1075,
+        281,
+        2864,
+        257,
+        4537,
+        322,
+        264,
+        26754,
+        51,
+        18590,
+        13,
+        51075
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35956923641375643,
+      "compression_ratio": 1.4977777777777779,
+      "no_speech_prob": 4.392607371589419e-12
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 14.66,
+      "end": 14.96,
+      "text": " Okay.",
+      "tokens": [
+        51098,
+        1033,
+        13,
+        51113
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35956923641375643,
+      "compression_ratio": 1.4977777777777779,
+      "no_speech_prob": 4.392607371589419e-12
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 15.18,
+      "end": 16.3,
+      "text": " So, I'm sorry.",
+      "tokens": [
+        51124,
+        407,
+        11,
+        286,
+        478,
+        2597,
+        13,
+        51180
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35956923641375643,
+      "compression_ratio": 1.4977777777777779,
+      "no_speech_prob": 4.392607371589419e-12
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 16.6,
+      "end": 19.68,
+      "text": " So, you need to contact our consultant, if that's okay.",
+      "tokens": [
+        51195,
+        407,
+        11,
+        291,
+        643,
+        281,
+        3385,
+        527,
+        24676,
+        11,
+        498,
+        300,
+        311,
+        1392,
+        13,
+        51349
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35956923641375643,
+      "compression_ratio": 1.4977777777777779,
+      "no_speech_prob": 4.392607371589419e-12
+    },
+    {
+      "id": 12,
+      "seek": 0,
+      "start": 19.76,
+      "end": 21.28,
+      "text": " Can I give you the mobile number?",
+      "tokens": [
+        51353,
+        1664,
+        286,
+        976,
+        291,
+        264,
+        6013,
+        1230,
+        30,
+        51429
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35956923641375643,
+      "compression_ratio": 1.4977777777777779,
+      "no_speech_prob": 4.392607371589419e-12
+    },
+    {
+      "id": 13,
+      "seek": 0,
+      "start": 21.6,
+      "end": 22.2,
+      "text": " Yes, of course.",
+      "tokens": [
+        51445,
+        1079,
+        11,
+        295,
+        1164,
+        13,
+        51475
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35956923641375643,
+      "compression_ratio": 1.4977777777777779,
+      "no_speech_prob": 4.392607371589419e-12
+    },
+    {
+      "id": 14,
+      "seek": 0,
+      "start": 22.56,
+      "end": 22.900000000000002,
+      "text": " Of course.",
+      "tokens": [
+        51493,
+        2720,
+        1164,
+        13,
+        51510
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35956923641375643,
+      "compression_ratio": 1.4977777777777779,
+      "no_speech_prob": 4.392607371589419e-12
+    },
+    {
+      "id": 15,
+      "seek": 0,
+      "start": 22.900000000000002,
+      "end": 24.52,
+      "text": " So, it's 0799?",
+      "tokens": [
+        51510,
+        407,
+        11,
+        309,
+        311,
+        1958,
+        22,
+        8494,
+        30,
+        51591
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35956923641375643,
+      "compression_ratio": 1.4977777777777779,
+      "no_speech_prob": 4.392607371589419e-12
+    },
+    {
+      "id": 16,
+      "seek": 0,
+      "start": 25.580000000000002,
+      "end": 25.900000000000002,
+      "text": " Yes.",
+      "tokens": [
+        51644,
+        1079,
+        13,
+        51660
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35956923641375643,
+      "compression_ratio": 1.4977777777777779,
+      "no_speech_prob": 4.392607371589419e-12
+    },
+    {
+      "id": 17,
+      "seek": 2590,
+      "start": 25.9,
+      "end": 33.66,
+      "text": " Sorry, 0799 014 6417.",
+      "tokens": [
+        50365,
+        4919,
+        11,
+        1958,
+        22,
+        8494,
+        1958,
+        7271,
+        12145,
+        7773,
+        13,
+        50753
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.47254990242622996,
+      "compression_ratio": 0.9722222222222222,
+      "no_speech_prob": 2.4273690696352546e-12
+    },
+    {
+      "id": 18,
+      "seek": 2590,
+      "start": 34.66,
+      "end": 35.08,
+      "text": " Okay.",
+      "tokens": [
+        50803,
+        1033,
+        13,
+        50824
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.47254990242622996,
+      "compression_ratio": 0.9722222222222222,
+      "no_speech_prob": 2.4273690696352546e-12
+    },
+    {
+      "id": 19,
+      "seek": 2590,
+      "start": 35.16,
+      "end": 35.98,
+      "text": " Thank you very much.",
+      "tokens": [
+        50828,
+        1044,
+        291,
+        588,
+        709,
+        13,
+        50869
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.47254990242622996,
+      "compression_ratio": 0.9722222222222222,
+      "no_speech_prob": 2.4273690696352546e-12
+    },
+    {
+      "id": 20,
+      "seek": 2590,
+      "start": 36.44,
+      "end": 37.019999999999996,
+      "text": " No worries.",
+      "tokens": [
+        50892,
+        883,
+        16340,
+        13,
+        50921
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.47254990242622996,
+      "compression_ratio": 0.9722222222222222,
+      "no_speech_prob": 2.4273690696352546e-12
+    },
+    {
+      "id": 21,
+      "seek": 2590,
+      "start": 37.44,
+      "end": 37.68,
+      "text": " Bye.",
+      "tokens": [
+        50942,
+        4621,
+        13,
+        50954
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.47254990242622996,
+      "compression_ratio": 0.9722222222222222,
+      "no_speech_prob": 2.4273690696352546e-12
+    },
+    {
+      "id": 22,
+      "seek": 2590,
+      "start": 37.839999999999996,
+      "end": 38.14,
+      "text": " Bye.",
+      "tokens": [
+        50962,
+        4621,
+        13,
+        50977
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.47254990242622996,
+      "compression_ratio": 0.9722222222222222,
+      "no_speech_prob": 2.4273690696352546e-12
+    }
+  ],
+  "language": "en"
+}

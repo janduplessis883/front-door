@@ -1,0 +1,28 @@
+{
+  "text": " To a patient, please hold.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.5,
+      "text": " To a patient, please hold.",
+      "tokens": [
+        50365,
+        1407,
+        257,
+        4537,
+        11,
+        1767,
+        1797,
+        13,
+        50440
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.13571361303329468,
+      "compression_ratio": 0.7647058823529411,
+      "no_speech_prob": 3.567848100294313e-11
+    }
+  ],
+  "language": "en"
+}

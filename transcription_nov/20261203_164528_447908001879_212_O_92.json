@@ -1,0 +1,256 @@
+{
+  "text": " Hello. Hello. Dr. Standaline calling. Hello. Hello. Hello. Is that the surgery? Sorry, I'm struggling to hear. The signal's not good. The signal is not good. Let me try calling. I should do it. Thank you.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.4,
+      "text": " Hello.",
+      "tokens": [
+        50365,
+        2425,
+        13,
+        50385
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6757190865530095,
+      "compression_ratio": 1.4873949579831933,
+      "no_speech_prob": 3.732152087376761e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.2,
+      "end": 1.58,
+      "text": " Hello.",
+      "tokens": [
+        50425,
+        2425,
+        13,
+        50444
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6757190865530095,
+      "compression_ratio": 1.4873949579831933,
+      "no_speech_prob": 3.732152087376761e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 1.82,
+      "end": 2.92,
+      "text": " Dr. Standaline calling.",
+      "tokens": [
+        50456,
+        2491,
+        13,
+        9133,
+        304,
+        533,
+        5141,
+        13,
+        50511
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6757190865530095,
+      "compression_ratio": 1.4873949579831933,
+      "no_speech_prob": 3.732152087376761e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 3.22,
+      "end": 3.58,
+      "text": " Hello.",
+      "tokens": [
+        50526,
+        2425,
+        13,
+        50544
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6757190865530095,
+      "compression_ratio": 1.4873949579831933,
+      "no_speech_prob": 3.732152087376761e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 3.58,
+      "end": 3.7600000000000002,
+      "text": " Hello.",
+      "tokens": [
+        50544,
+        2425,
+        13,
+        50553
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6757190865530095,
+      "compression_ratio": 1.4873949579831933,
+      "no_speech_prob": 3.732152087376761e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 6.5600000000000005,
+      "end": 7.2,
+      "text": " Hello.",
+      "tokens": [
+        50693,
+        2425,
+        13,
+        50725
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6757190865530095,
+      "compression_ratio": 1.4873949579831933,
+      "no_speech_prob": 3.732152087376761e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 11.120000000000001,
+      "end": 12.52,
+      "text": " Is that the surgery?",
+      "tokens": [
+        50921,
+        1119,
+        300,
+        264,
+        7930,
+        30,
+        50991
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6757190865530095,
+      "compression_ratio": 1.4873949579831933,
+      "no_speech_prob": 3.732152087376761e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 14.620000000000001,
+      "end": 15.8,
+      "text": " Sorry, I'm struggling to hear.",
+      "tokens": [
+        51096,
+        4919,
+        11,
+        286,
+        478,
+        9314,
+        281,
+        1568,
+        13,
+        51155
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6757190865530095,
+      "compression_ratio": 1.4873949579831933,
+      "no_speech_prob": 3.732152087376761e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 16.26,
+      "end": 17.22,
+      "text": " The signal's not good.",
+      "tokens": [
+        51178,
+        440,
+        6358,
+        311,
+        406,
+        665,
+        13,
+        51226
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6757190865530095,
+      "compression_ratio": 1.4873949579831933,
+      "no_speech_prob": 3.732152087376761e-11
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 18.12,
+      "end": 19.740000000000002,
+      "text": " The signal is not good.",
+      "tokens": [
+        51271,
+        440,
+        6358,
+        307,
+        406,
+        665,
+        13,
+        51352
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6757190865530095,
+      "compression_ratio": 1.4873949579831933,
+      "no_speech_prob": 3.732152087376761e-11
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 22.72,
+      "end": 23.88,
+      "text": " Let me try calling.",
+      "tokens": [
+        51501,
+        961,
+        385,
+        853,
+        5141,
+        13,
+        51559
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6757190865530095,
+      "compression_ratio": 1.4873949579831933,
+      "no_speech_prob": 3.732152087376761e-11
+    },
+    {
+      "id": 11,
+      "seek": 2388,
+      "start": 23.88,
+      "end": 25.2,
+      "text": " I should do it.",
+      "tokens": [
+        50365,
+        286,
+        820,
+        360,
+        309,
+        13,
+        50431
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8169139715341421,
+      "compression_ratio": 0.7647058823529411,
+      "no_speech_prob": 2.662117488255733e-12
+    },
+    {
+      "id": 12,
+      "seek": 2388,
+      "start": 25.2,
+      "end": 26.2,
+      "text": " Thank you.",
+      "tokens": [
+        50431,
+        1044,
+        291,
+        13,
+        50481
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8169139715341421,
+      "compression_ratio": 0.7647058823529411,
+      "no_speech_prob": 2.662117488255733e-12
+    }
+  ],
+  "language": "en"
+}

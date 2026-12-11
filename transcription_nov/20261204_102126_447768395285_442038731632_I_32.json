@@ -1,0 +1,1008 @@
+{
+  "text": " On this stand note, this is Red Surgery, George speaking, how's the help? Morning. Um, just chatting with my doctor has sent a letter for referrals. My name's Christian. Sorry? 11-08-73. 11-08-73. What's your name? Christian. Christian. Turner-Obson. Right, how can I help? Um, just checking that the referral letter has gone. Sir, I can't hear a word you're saying. I don't know if you're running or what, but it's not. The doctor, if you look at my notes, the doctor was meant to send a referral letter. Has it been sent, please? A referral letter to where? Professor Callum, rheumatologist. Um... Callum, sorry. Professor... The last phone call I made. Two days ago. No, I don't see any referrals done as yet. Could you remind her, please? Yeah, sure. Okay. All right. Take a second question. Thanks so much. Bye. Bye. Bye. Bye. Bye. Bye. Bye. Bye. Bye. Bye. Bye. Bye. Bye. Bye. Bye. Bye. Bye. Bye. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.84,
+      "text": " On this stand note, this is Red Surgery, George speaking, how's the help?",
+      "tokens": [
+        50365,
+        1282,
+        341,
+        1463,
+        3637,
+        11,
+        341,
+        307,
+        4477,
+        6732,
+        7337,
+        11,
+        7136,
+        4124,
+        11,
+        577,
+        311,
+        264,
+        854,
+        30,
+        50507
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6551438873889399,
+      "compression_ratio": 1.4145077720207253,
+      "no_speech_prob": 1.7230668281076333e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.16,
+      "end": 3.56,
+      "text": " Morning.",
+      "tokens": [
+        50523,
+        17967,
+        13,
+        50543
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6551438873889399,
+      "compression_ratio": 1.4145077720207253,
+      "no_speech_prob": 1.7230668281076333e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 4.62,
+      "end": 9.42,
+      "text": " Um, just chatting with my doctor has sent a letter for referrals.",
+      "tokens": [
+        50596,
+        3301,
+        11,
+        445,
+        24654,
+        365,
+        452,
+        4631,
+        575,
+        2279,
+        257,
+        5063,
+        337,
+        47444,
+        13,
+        50836
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6551438873889399,
+      "compression_ratio": 1.4145077720207253,
+      "no_speech_prob": 1.7230668281076333e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 10.3,
+      "end": 11.78,
+      "text": " My name's Christian.",
+      "tokens": [
+        50880,
+        1222,
+        1315,
+        311,
+        5778,
+        13,
+        50954
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6551438873889399,
+      "compression_ratio": 1.4145077720207253,
+      "no_speech_prob": 1.7230668281076333e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 11.8,
+      "end": 11.82,
+      "text": " Sorry?",
+      "tokens": [
+        50955,
+        4919,
+        30,
+        50956
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6551438873889399,
+      "compression_ratio": 1.4145077720207253,
+      "no_speech_prob": 1.7230668281076333e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 13.66,
+      "end": 15.5,
+      "text": " 11-08-73.",
+      "tokens": [
+        51048,
+        2975,
+        12,
+        16133,
+        12,
+        33396,
+        13,
+        51140
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6551438873889399,
+      "compression_ratio": 1.4145077720207253,
+      "no_speech_prob": 1.7230668281076333e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 16.14,
+      "end": 19.5,
+      "text": " 11-08-73.",
+      "tokens": [
+        51172,
+        2975,
+        12,
+        16133,
+        12,
+        33396,
+        13,
+        51340
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6551438873889399,
+      "compression_ratio": 1.4145077720207253,
+      "no_speech_prob": 1.7230668281076333e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 20.18,
+      "end": 21.62,
+      "text": " What's your name?",
+      "tokens": [
+        51374,
+        708,
+        311,
+        428,
+        1315,
+        30,
+        51446
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6551438873889399,
+      "compression_ratio": 1.4145077720207253,
+      "no_speech_prob": 1.7230668281076333e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 22.3,
+      "end": 22.740000000000002,
+      "text": " Christian.",
+      "tokens": [
+        51480,
+        5778,
+        13,
+        51502
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6551438873889399,
+      "compression_ratio": 1.4145077720207253,
+      "no_speech_prob": 1.7230668281076333e-11
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 23.740000000000002,
+      "end": 24.54,
+      "text": " Christian.",
+      "tokens": [
+        51552,
+        5778,
+        13,
+        51592
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6551438873889399,
+      "compression_ratio": 1.4145077720207253,
+      "no_speech_prob": 1.7230668281076333e-11
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 25.54,
+      "end": 26.62,
+      "text": " Turner-Obson.",
+      "tokens": [
+        51642,
+        28950,
+        12,
+        46,
+        929,
+        266,
+        13,
+        51696
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6551438873889399,
+      "compression_ratio": 1.4145077720207253,
+      "no_speech_prob": 1.7230668281076333e-11
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 27.02,
+      "end": 28.0,
+      "text": " Right, how can I help?",
+      "tokens": [
+        51716,
+        1779,
+        11,
+        577,
+        393,
+        286,
+        854,
+        30,
+        51765
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6551438873889399,
+      "compression_ratio": 1.4145077720207253,
+      "no_speech_prob": 1.7230668281076333e-11
+    },
+    {
+      "id": 12,
+      "seek": 2800,
+      "start": 28.0,
+      "end": 32.22,
+      "text": " Um, just checking that the referral letter has gone.",
+      "tokens": [
+        50365,
+        3301,
+        11,
+        445,
+        8568,
+        300,
+        264,
+        33494,
+        5063,
+        575,
+        2780,
+        13,
+        50576
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.29474003480212524,
+      "compression_ratio": 1.5402843601895735,
+      "no_speech_prob": 2.853069776959094e-12
+    },
+    {
+      "id": 13,
+      "seek": 2800,
+      "start": 38.44,
+      "end": 40.980000000000004,
+      "text": " Sir, I can't hear a word you're saying.",
+      "tokens": [
+        50887,
+        6144,
+        11,
+        286,
+        393,
+        380,
+        1568,
+        257,
+        1349,
+        291,
+        434,
+        1566,
+        13,
+        51014
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.29474003480212524,
+      "compression_ratio": 1.5402843601895735,
+      "no_speech_prob": 2.853069776959094e-12
+    },
+    {
+      "id": 14,
+      "seek": 2800,
+      "start": 41.18,
+      "end": 43.78,
+      "text": " I don't know if you're running or what, but it's not.",
+      "tokens": [
+        51024,
+        286,
+        500,
+        380,
+        458,
+        498,
+        291,
+        434,
+        2614,
+        420,
+        437,
+        11,
+        457,
+        309,
+        311,
+        406,
+        13,
+        51154
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.29474003480212524,
+      "compression_ratio": 1.5402843601895735,
+      "no_speech_prob": 2.853069776959094e-12
+    },
+    {
+      "id": 15,
+      "seek": 2800,
+      "start": 44.3,
+      "end": 47.56,
+      "text": " The doctor, if you look at my notes, the doctor was meant to send a referral letter.",
+      "tokens": [
+        51180,
+        440,
+        4631,
+        11,
+        498,
+        291,
+        574,
+        412,
+        452,
+        5570,
+        11,
+        264,
+        4631,
+        390,
+        4140,
+        281,
+        2845,
+        257,
+        33494,
+        5063,
+        13,
+        51343
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.29474003480212524,
+      "compression_ratio": 1.5402843601895735,
+      "no_speech_prob": 2.853069776959094e-12
+    },
+    {
+      "id": 16,
+      "seek": 2800,
+      "start": 47.96,
+      "end": 48.980000000000004,
+      "text": " Has it been sent, please?",
+      "tokens": [
+        51363,
+        8646,
+        309,
+        668,
+        2279,
+        11,
+        1767,
+        30,
+        51414
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.29474003480212524,
+      "compression_ratio": 1.5402843601895735,
+      "no_speech_prob": 2.853069776959094e-12
+    },
+    {
+      "id": 17,
+      "seek": 2800,
+      "start": 49.480000000000004,
+      "end": 51.120000000000005,
+      "text": " A referral letter to where?",
+      "tokens": [
+        51439,
+        316,
+        33494,
+        5063,
+        281,
+        689,
+        30,
+        51521
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.29474003480212524,
+      "compression_ratio": 1.5402843601895735,
+      "no_speech_prob": 2.853069776959094e-12
+    },
+    {
+      "id": 18,
+      "seek": 2800,
+      "start": 52.34,
+      "end": 53.84,
+      "text": " Professor Callum, rheumatologist.",
+      "tokens": [
+        51582,
+        8419,
+        7807,
+        449,
+        11,
+        50100,
+        449,
+        267,
+        9201,
+        13,
+        51657
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.29474003480212524,
+      "compression_ratio": 1.5402843601895735,
+      "no_speech_prob": 2.853069776959094e-12
+    },
+    {
+      "id": 19,
+      "seek": 2800,
+      "start": 55.120000000000005,
+      "end": 55.64,
+      "text": " Um...",
+      "tokens": [
+        51721,
+        3301,
+        485,
+        51747
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.29474003480212524,
+      "compression_ratio": 1.5402843601895735,
+      "no_speech_prob": 2.853069776959094e-12
+    },
+    {
+      "id": 20,
+      "seek": 5564,
+      "start": 55.64,
+      "end": 58.02,
+      "text": " Callum, sorry.",
+      "tokens": [
+        50365,
+        7807,
+        449,
+        11,
+        2597,
+        13,
+        50484
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5710264387584868,
+      "compression_ratio": 1.1313131313131313,
+      "no_speech_prob": 4.435911273720228e-12
+    },
+    {
+      "id": 21,
+      "seek": 5564,
+      "start": 60.32,
+      "end": 61.120000000000005,
+      "text": " Professor...",
+      "tokens": [
+        50599,
+        8419,
+        485,
+        50639
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5710264387584868,
+      "compression_ratio": 1.1313131313131313,
+      "no_speech_prob": 4.435911273720228e-12
+    },
+    {
+      "id": 22,
+      "seek": 5564,
+      "start": 61.120000000000005,
+      "end": 62.32,
+      "text": " The last phone call I made.",
+      "tokens": [
+        50639,
+        440,
+        1036,
+        2593,
+        818,
+        286,
+        1027,
+        13,
+        50699
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5710264387584868,
+      "compression_ratio": 1.1313131313131313,
+      "no_speech_prob": 4.435911273720228e-12
+    },
+    {
+      "id": 23,
+      "seek": 5564,
+      "start": 63.52,
+      "end": 64.46000000000001,
+      "text": " Two days ago.",
+      "tokens": [
+        50759,
+        4453,
+        1708,
+        2057,
+        13,
+        50806
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5710264387584868,
+      "compression_ratio": 1.1313131313131313,
+      "no_speech_prob": 4.435911273720228e-12
+    },
+    {
+      "id": 24,
+      "seek": 5564,
+      "start": 64.46000000000001,
+      "end": 80.24000000000001,
+      "text": " No, I don't see any referrals done as yet.",
+      "tokens": [
+        50806,
+        883,
+        11,
+        286,
+        500,
+        380,
+        536,
+        604,
+        47444,
+        1096,
+        382,
+        1939,
+        13,
+        51595
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5710264387584868,
+      "compression_ratio": 1.1313131313131313,
+      "no_speech_prob": 4.435911273720228e-12
+    },
+    {
+      "id": 25,
+      "seek": 8024,
+      "start": 81.24,
+      "end": 82.58,
+      "text": " Could you remind her, please?",
+      "tokens": [
+        50415,
+        7497,
+        291,
+        4160,
+        720,
+        11,
+        1767,
+        30,
+        50482
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 26,
+      "seek": 8024,
+      "start": 83.19999999999999,
+      "end": 83.75999999999999,
+      "text": " Yeah, sure.",
+      "tokens": [
+        50513,
+        865,
+        11,
+        988,
+        13,
+        50541
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 27,
+      "seek": 8024,
+      "start": 84.1,
+      "end": 84.36,
+      "text": " Okay.",
+      "tokens": [
+        50558,
+        1033,
+        13,
+        50571
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 28,
+      "seek": 8024,
+      "start": 85.03999999999999,
+      "end": 85.1,
+      "text": " All right.",
+      "tokens": [
+        50605,
+        1057,
+        558,
+        13,
+        50608
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 29,
+      "seek": 8024,
+      "start": 85.17999999999999,
+      "end": 85.38,
+      "text": " Take a second question.",
+      "tokens": [
+        50612,
+        3664,
+        257,
+        1150,
+        1168,
+        13,
+        50622
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 30,
+      "seek": 8024,
+      "start": 85.5,
+      "end": 86.0,
+      "text": " Thanks so much.",
+      "tokens": [
+        50628,
+        2561,
+        370,
+        709,
+        13,
+        50653
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 31,
+      "seek": 8024,
+      "start": 86.16,
+      "end": 86.19999999999999,
+      "text": " Bye.",
+      "tokens": [
+        50661,
+        4621,
+        13,
+        50663
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 32,
+      "seek": 8024,
+      "start": 86.41999999999999,
+      "end": 86.56,
+      "text": " Bye.",
+      "tokens": [
+        50674,
+        4621,
+        13,
+        50681
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 33,
+      "seek": 8024,
+      "start": 86.66,
+      "end": 87.08,
+      "text": " Bye.",
+      "tokens": [
+        50686,
+        4621,
+        13,
+        50707
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 34,
+      "seek": 8024,
+      "start": 87.11999999999999,
+      "end": 87.19999999999999,
+      "text": " Bye.",
+      "tokens": [
+        50709,
+        4621,
+        13,
+        50713
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 35,
+      "seek": 8024,
+      "start": 89.25999999999999,
+      "end": 89.97999999999999,
+      "text": " Bye.",
+      "tokens": [
+        50816,
+        4621,
+        13,
+        50852
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 36,
+      "seek": 8024,
+      "start": 90.06,
+      "end": 90.6,
+      "text": " Bye.",
+      "tokens": [
+        50856,
+        4621,
+        13,
+        50883
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 37,
+      "seek": 8024,
+      "start": 90.66,
+      "end": 90.67999999999999,
+      "text": " Bye.",
+      "tokens": [
+        50886,
+        4621,
+        13,
+        50887
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 38,
+      "seek": 8024,
+      "start": 90.67999999999999,
+      "end": 91.24,
+      "text": " Bye.",
+      "tokens": [
+        50887,
+        4621,
+        13,
+        50915
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 39,
+      "seek": 8024,
+      "start": 94.14,
+      "end": 95.1,
+      "text": " Bye.",
+      "tokens": [
+        51060,
+        4621,
+        13,
+        51108
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 40,
+      "seek": 8024,
+      "start": 96.16,
+      "end": 98.11999999999999,
+      "text": " Bye.",
+      "tokens": [
+        51161,
+        4621,
+        13,
+        51259
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 41,
+      "seek": 8024,
+      "start": 98.11999999999999,
+      "end": 98.19999999999999,
+      "text": " Bye.",
+      "tokens": [
+        51259,
+        4621,
+        13,
+        51263
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 42,
+      "seek": 8024,
+      "start": 98.52,
+      "end": 99.06,
+      "text": " Bye.",
+      "tokens": [
+        51279,
+        4621,
+        13,
+        51306
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 43,
+      "seek": 8024,
+      "start": 99.06,
+      "end": 100.06,
+      "text": " Bye.",
+      "tokens": [
+        51306,
+        4621,
+        13,
+        51356
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 44,
+      "seek": 8024,
+      "start": 100.16,
+      "end": 106.67999999999999,
+      "text": " Bye.",
+      "tokens": [
+        51361,
+        4621,
+        13,
+        51687
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 45,
+      "seek": 8024,
+      "start": 106.67999999999999,
+      "end": 108.17999999999999,
+      "text": " Bye.",
+      "tokens": [
+        51687,
+        4621,
+        13,
+        51762
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 46,
+      "seek": 8024,
+      "start": 108.17999999999999,
+      "end": 108.22,
+      "text": " Bye.",
+      "tokens": [
+        51762,
+        4621,
+        13,
+        51764
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 47,
+      "seek": 8024,
+      "start": 108.24,
+      "end": 108.36,
+      "text": " Bye.",
+      "tokens": [
+        51765,
+        4621,
+        13,
+        51771
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 48,
+      "seek": 8024,
+      "start": 108.67999999999999,
+      "end": 108.89999999999999,
+      "text": " Bye.",
+      "tokens": [
+        51787,
+        4621,
+        13,
+        51798
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    },
+    {
+      "id": 49,
+      "seek": 8024,
+      "start": 108.89999999999999,
+      "end": 109.96,
+      "text": " Bye.",
+      "tokens": [
+        51798,
+        4621,
+        13,
+        51851
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.7304078475288722,
+      "compression_ratio": 1.8737864077669903,
+      "no_speech_prob": 2.3039389840384672e-11
+    }
+  ],
+  "language": "en"
+}

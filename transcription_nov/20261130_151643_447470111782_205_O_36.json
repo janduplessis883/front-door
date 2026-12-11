@@ -1,0 +1,36 @@
+{
+  "text": " Vodafone voicemail service for 07470111.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.24,
+      "text": " Vodafone voicemail service for 07470111.",
+      "tokens": [
+        50365,
+        691,
+        378,
+        2792,
+        546,
+        1650,
+        46343,
+        864,
+        2643,
+        337,
+        1958,
+        34026,
+        5867,
+        5348,
+        16,
+        13,
+        50677
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31728898154364693,
+      "compression_ratio": 0.8695652173913043,
+      "no_speech_prob": 9.574165245329613e-12
+    }
+  ],
+  "language": "en"
+}

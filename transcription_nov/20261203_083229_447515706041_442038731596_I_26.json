@@ -1,0 +1,167 @@
+{
+  "text": " I'm going to help. Hi, good morning. I'd like to book an action page. Okay, what's the date of birthday? I can't hear you. Hello? Hello? Hello?",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.58,
+      "text": " I'm going to help.",
+      "tokens": [
+        50365,
+        286,
+        478,
+        516,
+        281,
+        854,
+        13,
+        50444
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8894896013983364,
+      "compression_ratio": 1.2327586206896552,
+      "no_speech_prob": 9.499438735627308e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.36,
+      "end": 3.98,
+      "text": " Hi, good morning.",
+      "tokens": [
+        50533,
+        2421,
+        11,
+        665,
+        2446,
+        13,
+        50564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8894896013983364,
+      "compression_ratio": 1.2327586206896552,
+      "no_speech_prob": 9.499438735627308e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 4.1,
+      "end": 5.36,
+      "text": " I'd like to book an action page.",
+      "tokens": [
+        50570,
+        286,
+        1116,
+        411,
+        281,
+        1446,
+        364,
+        3069,
+        3028,
+        13,
+        50633
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8894896013983364,
+      "compression_ratio": 1.2327586206896552,
+      "no_speech_prob": 9.499438735627308e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 7.44,
+      "end": 8.8,
+      "text": " Okay, what's the date of birthday?",
+      "tokens": [
+        50737,
+        1033,
+        11,
+        437,
+        311,
+        264,
+        4002,
+        295,
+        6154,
+        30,
+        50805
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8894896013983364,
+      "compression_ratio": 1.2327586206896552,
+      "no_speech_prob": 9.499438735627308e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 10.8,
+      "end": 14.24,
+      "text": " I can't hear you.",
+      "tokens": [
+        50905,
+        286,
+        393,
+        380,
+        1568,
+        291,
+        13,
+        51077
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8894896013983364,
+      "compression_ratio": 1.2327586206896552,
+      "no_speech_prob": 9.499438735627308e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 16.98,
+      "end": 17.54,
+      "text": " Hello?",
+      "tokens": [
+        51214,
+        2425,
+        30,
+        51242
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8894896013983364,
+      "compression_ratio": 1.2327586206896552,
+      "no_speech_prob": 9.499438735627308e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 17.54,
+      "end": 17.900000000000002,
+      "text": " Hello?",
+      "tokens": [
+        51242,
+        2425,
+        30,
+        51260
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8894896013983364,
+      "compression_ratio": 1.2327586206896552,
+      "no_speech_prob": 9.499438735627308e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 17.900000000000002,
+      "end": 18.82,
+      "text": " Hello?",
+      "tokens": [
+        51260,
+        2425,
+        30,
+        51306
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8894896013983364,
+      "compression_ratio": 1.2327586206896552,
+      "no_speech_prob": 9.499438735627308e-11
+    }
+  ],
+  "language": "en"
+}

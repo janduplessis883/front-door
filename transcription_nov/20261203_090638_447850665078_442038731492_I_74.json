@@ -1,0 +1,325 @@
+{
+  "text": " How can I help? Hi, does my name, George's date of birth? Yep. Is 20-02-2026. 19... No, 20. Yep. 02-2026. And the name? Athena Longfield-Halecton. How can I help? She revised very, very red, and I was hoping for the doctor who would call me back. GP will give a call shortly, okay? Okay. No worries, bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.7000000000000001,
+      "text": " How can I help?",
+      "tokens": [
+        50365,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        50400
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6491410182072566,
+      "compression_ratio": 1.3442622950819672,
+      "no_speech_prob": 7.290230918943763e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.58,
+      "end": 3.38,
+      "text": " Hi, does my name, George's date of birth?",
+      "tokens": [
+        50444,
+        2421,
+        11,
+        775,
+        452,
+        1315,
+        11,
+        7136,
+        311,
+        4002,
+        295,
+        3965,
+        30,
+        50534
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6491410182072566,
+      "compression_ratio": 1.3442622950819672,
+      "no_speech_prob": 7.290230918943763e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 3.8000000000000003,
+      "end": 4.14,
+      "text": " Yep.",
+      "tokens": [
+        50555,
+        7010,
+        13,
+        50572
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6491410182072566,
+      "compression_ratio": 1.3442622950819672,
+      "no_speech_prob": 7.290230918943763e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 4.98,
+      "end": 7.68,
+      "text": " Is 20-02-2026.",
+      "tokens": [
+        50614,
+        1119,
+        945,
+        12,
+        12756,
+        12,
+        2009,
+        10880,
+        13,
+        50749
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6491410182072566,
+      "compression_ratio": 1.3442622950819672,
+      "no_speech_prob": 7.290230918943763e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 9.98,
+      "end": 11.34,
+      "text": " 19...",
+      "tokens": [
+        50864,
+        1294,
+        485,
+        50932
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6491410182072566,
+      "compression_ratio": 1.3442622950819672,
+      "no_speech_prob": 7.290230918943763e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 11.34,
+      "end": 11.94,
+      "text": " No, 20.",
+      "tokens": [
+        50932,
+        883,
+        11,
+        945,
+        13,
+        50962
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6491410182072566,
+      "compression_ratio": 1.3442622950819672,
+      "no_speech_prob": 7.290230918943763e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 12.4,
+      "end": 12.72,
+      "text": " Yep.",
+      "tokens": [
+        50985,
+        7010,
+        13,
+        51001
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6491410182072566,
+      "compression_ratio": 1.3442622950819672,
+      "no_speech_prob": 7.290230918943763e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 13.38,
+      "end": 15.780000000000001,
+      "text": " 02-2026.",
+      "tokens": [
+        51034,
+        37202,
+        12,
+        2009,
+        10880,
+        13,
+        51154
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6491410182072566,
+      "compression_ratio": 1.3442622950819672,
+      "no_speech_prob": 7.290230918943763e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 16.080000000000002,
+      "end": 16.72,
+      "text": " And the name?",
+      "tokens": [
+        51169,
+        400,
+        264,
+        1315,
+        30,
+        51201
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6491410182072566,
+      "compression_ratio": 1.3442622950819672,
+      "no_speech_prob": 7.290230918943763e-11
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 17.42,
+      "end": 18.66,
+      "text": " Athena Longfield-Halecton.",
+      "tokens": [
+        51236,
+        36827,
+        8282,
+        7610,
+        12,
+        39,
+        1220,
+        349,
+        266,
+        13,
+        51298
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6491410182072566,
+      "compression_ratio": 1.3442622950819672,
+      "no_speech_prob": 7.290230918943763e-11
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 18.78,
+      "end": 19.44,
+      "text": " How can I help?",
+      "tokens": [
+        51304,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        51337
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6491410182072566,
+      "compression_ratio": 1.3442622950819672,
+      "no_speech_prob": 7.290230918943763e-11
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 20.88,
+      "end": 27.8,
+      "text": " She revised very, very red, and I was hoping for the doctor who would call me back.",
+      "tokens": [
+        51409,
+        1240,
+        35228,
+        588,
+        11,
+        588,
+        2182,
+        11,
+        293,
+        286,
+        390,
+        7159,
+        337,
+        264,
+        4631,
+        567,
+        576,
+        818,
+        385,
+        646,
+        13,
+        51755
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6491410182072566,
+      "compression_ratio": 1.3442622950819672,
+      "no_speech_prob": 7.290230918943763e-11
+    },
+    {
+      "id": 12,
+      "seek": 2780,
+      "start": 27.8,
+      "end": 30.0,
+      "text": " GP will give a call shortly, okay?",
+      "tokens": [
+        50365,
+        26039,
+        486,
+        976,
+        257,
+        818,
+        13392,
+        11,
+        1392,
+        30,
+        50475
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3774807142174762,
+      "compression_ratio": 0.9193548387096774,
+      "no_speech_prob": 4.269763795999859e-12
+    },
+    {
+      "id": 13,
+      "seek": 2780,
+      "start": 30.52,
+      "end": 30.880000000000003,
+      "text": " Okay.",
+      "tokens": [
+        50501,
+        1033,
+        13,
+        50519
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3774807142174762,
+      "compression_ratio": 0.9193548387096774,
+      "no_speech_prob": 4.269763795999859e-12
+    },
+    {
+      "id": 14,
+      "seek": 2780,
+      "start": 31.28,
+      "end": 32.160000000000004,
+      "text": " No worries, bye.",
+      "tokens": [
+        50539,
+        883,
+        16340,
+        11,
+        6543,
+        13,
+        50583
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3774807142174762,
+      "compression_ratio": 0.9193548387096774,
+      "no_speech_prob": 4.269763795999859e-12
+    }
+  ],
+  "language": "en"
+}

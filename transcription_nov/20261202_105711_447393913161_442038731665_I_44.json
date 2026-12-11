@@ -1,0 +1,593 @@
+{
+  "text": " Hello? Hello, morning. Please, order my medicine, please. Medicine. What's your date about, please? 21st of May. 25th of May. 1954. And did you say 25th of May? No, 21st. 21st. Yes. Okay, one second. And your name? Larissa. Okay. And which medication is it, Larissa? Amlodipine and Lusatam. Amlodipine and Lusatam. Okay. We'll be sent to pharmacy tomorrow after 2.30. Okay. Thank you. Thank you. Thank you. Bye-bye. Bye. Bye. Bye. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.2800000000000002,
+      "text": " Hello?",
+      "tokens": [
+        50365,
+        2425,
+        30,
+        50529
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5803985595703125,
+      "compression_ratio": 1.28,
+      "no_speech_prob": 4.7518634860299613e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.9,
+      "end": 5.14,
+      "text": " Hello, morning.",
+      "tokens": [
+        50560,
+        2425,
+        11,
+        2446,
+        13,
+        50622
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5803985595703125,
+      "compression_ratio": 1.28,
+      "no_speech_prob": 4.7518634860299613e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 6.46,
+      "end": 10.58,
+      "text": " Please, order my medicine, please.",
+      "tokens": [
+        50688,
+        2555,
+        11,
+        1668,
+        452,
+        7195,
+        11,
+        1767,
+        13,
+        50894
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5803985595703125,
+      "compression_ratio": 1.28,
+      "no_speech_prob": 4.7518634860299613e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 11.42,
+      "end": 11.78,
+      "text": " Medicine.",
+      "tokens": [
+        50936,
+        20338,
+        13,
+        50954
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5803985595703125,
+      "compression_ratio": 1.28,
+      "no_speech_prob": 4.7518634860299613e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 12.1,
+      "end": 13.66,
+      "text": " What's your date about, please?",
+      "tokens": [
+        50970,
+        708,
+        311,
+        428,
+        4002,
+        466,
+        11,
+        1767,
+        30,
+        51048
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5803985595703125,
+      "compression_ratio": 1.28,
+      "no_speech_prob": 4.7518634860299613e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 15.48,
+      "end": 17.04,
+      "text": " 21st of May.",
+      "tokens": [
+        51139,
+        5080,
+        372,
+        295,
+        1891,
+        13,
+        51217
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5803985595703125,
+      "compression_ratio": 1.28,
+      "no_speech_prob": 4.7518634860299613e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 17.5,
+      "end": 18.68,
+      "text": " 25th of May.",
+      "tokens": [
+        51240,
+        3552,
+        392,
+        295,
+        1891,
+        13,
+        51299
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5803985595703125,
+      "compression_ratio": 1.28,
+      "no_speech_prob": 4.7518634860299613e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 21.740000000000002,
+      "end": 22.5,
+      "text": " 1954.",
+      "tokens": [
+        51452,
+        46590,
+        13,
+        51490
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5803985595703125,
+      "compression_ratio": 1.28,
+      "no_speech_prob": 4.7518634860299613e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 23.44,
+      "end": 27.48,
+      "text": " And did you say 25th of May?",
+      "tokens": [
+        51537,
+        400,
+        630,
+        291,
+        584,
+        3552,
+        392,
+        295,
+        1891,
+        30,
+        51739
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5803985595703125,
+      "compression_ratio": 1.28,
+      "no_speech_prob": 4.7518634860299613e-11
+    },
+    {
+      "id": 9,
+      "seek": 2748,
+      "start": 27.48,
+      "end": 30.240000000000002,
+      "text": " No, 21st.",
+      "tokens": [
+        50365,
+        883,
+        11,
+        5080,
+        372,
+        13,
+        50503
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4476181176992563,
+      "compression_ratio": 1.457516339869281,
+      "no_speech_prob": 4.8811870344278585e-12
+    },
+    {
+      "id": 10,
+      "seek": 2748,
+      "start": 30.240000000000002,
+      "end": 30.48,
+      "text": " 21st.",
+      "tokens": [
+        50503,
+        5080,
+        372,
+        13,
+        50515
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4476181176992563,
+      "compression_ratio": 1.457516339869281,
+      "no_speech_prob": 4.8811870344278585e-12
+    },
+    {
+      "id": 11,
+      "seek": 2748,
+      "start": 31.18,
+      "end": 31.740000000000002,
+      "text": " Yes.",
+      "tokens": [
+        50550,
+        1079,
+        13,
+        50578
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4476181176992563,
+      "compression_ratio": 1.457516339869281,
+      "no_speech_prob": 4.8811870344278585e-12
+    },
+    {
+      "id": 12,
+      "seek": 2748,
+      "start": 32.38,
+      "end": 33.46,
+      "text": " Okay, one second.",
+      "tokens": [
+        50610,
+        1033,
+        11,
+        472,
+        1150,
+        13,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4476181176992563,
+      "compression_ratio": 1.457516339869281,
+      "no_speech_prob": 4.8811870344278585e-12
+    },
+    {
+      "id": 13,
+      "seek": 2748,
+      "start": 37.1,
+      "end": 38.46,
+      "text": " And your name?",
+      "tokens": [
+        50846,
+        400,
+        428,
+        1315,
+        30,
+        50914
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4476181176992563,
+      "compression_ratio": 1.457516339869281,
+      "no_speech_prob": 4.8811870344278585e-12
+    },
+    {
+      "id": 14,
+      "seek": 2748,
+      "start": 39.46,
+      "end": 40.120000000000005,
+      "text": " Larissa.",
+      "tokens": [
+        50964,
+        11569,
+        10138,
+        13,
+        50997
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4476181176992563,
+      "compression_ratio": 1.457516339869281,
+      "no_speech_prob": 4.8811870344278585e-12
+    },
+    {
+      "id": 15,
+      "seek": 2748,
+      "start": 41.52,
+      "end": 42.0,
+      "text": " Okay.",
+      "tokens": [
+        51067,
+        1033,
+        13,
+        51091
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4476181176992563,
+      "compression_ratio": 1.457516339869281,
+      "no_speech_prob": 4.8811870344278585e-12
+    },
+    {
+      "id": 16,
+      "seek": 2748,
+      "start": 43.74,
+      "end": 46.28,
+      "text": " And which medication is it, Larissa?",
+      "tokens": [
+        51178,
+        400,
+        597,
+        13851,
+        307,
+        309,
+        11,
+        11569,
+        10138,
+        30,
+        51305
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4476181176992563,
+      "compression_ratio": 1.457516339869281,
+      "no_speech_prob": 4.8811870344278585e-12
+    },
+    {
+      "id": 17,
+      "seek": 2748,
+      "start": 47.0,
+      "end": 49.56,
+      "text": " Amlodipine and Lusatam.",
+      "tokens": [
+        51341,
+        2012,
+        75,
+        378,
+        647,
+        533,
+        293,
+        441,
+        301,
+        267,
+        335,
+        13,
+        51469
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4476181176992563,
+      "compression_ratio": 1.457516339869281,
+      "no_speech_prob": 4.8811870344278585e-12
+    },
+    {
+      "id": 18,
+      "seek": 2748,
+      "start": 50.68,
+      "end": 52.480000000000004,
+      "text": " Amlodipine and Lusatam.",
+      "tokens": [
+        51525,
+        2012,
+        75,
+        378,
+        647,
+        533,
+        293,
+        441,
+        301,
+        267,
+        335,
+        13,
+        51615
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4476181176992563,
+      "compression_ratio": 1.457516339869281,
+      "no_speech_prob": 4.8811870344278585e-12
+    },
+    {
+      "id": 19,
+      "seek": 2748,
+      "start": 53.24,
+      "end": 53.5,
+      "text": " Okay.",
+      "tokens": [
+        51653,
+        1033,
+        13,
+        51666
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4476181176992563,
+      "compression_ratio": 1.457516339869281,
+      "no_speech_prob": 4.8811870344278585e-12
+    },
+    {
+      "id": 20,
+      "seek": 2748,
+      "start": 53.72,
+      "end": 56.08,
+      "text": " We'll be sent to pharmacy tomorrow after 2.30.",
+      "tokens": [
+        51677,
+        492,
+        603,
+        312,
+        2279,
+        281,
+        30639,
+        4153,
+        934,
+        568,
+        13,
+        3446,
+        13,
+        51795
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4476181176992563,
+      "compression_ratio": 1.457516339869281,
+      "no_speech_prob": 4.8811870344278585e-12
+    },
+    {
+      "id": 21,
+      "seek": 2748,
+      "start": 56.08,
+      "end": 56.519999999999996,
+      "text": " Okay.",
+      "tokens": [
+        51795,
+        1033,
+        13,
+        51817
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4476181176992563,
+      "compression_ratio": 1.457516339869281,
+      "no_speech_prob": 4.8811870344278585e-12
+    },
+    {
+      "id": 22,
+      "seek": 2748,
+      "start": 56.64,
+      "end": 57.1,
+      "text": " Thank you.",
+      "tokens": [
+        51823,
+        1044,
+        291,
+        13,
+        51846
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4476181176992563,
+      "compression_ratio": 1.457516339869281,
+      "no_speech_prob": 4.8811870344278585e-12
+    },
+    {
+      "id": 23,
+      "seek": 5710,
+      "start": 57.1,
+      "end": 57.78,
+      "text": " Thank you.",
+      "tokens": [
+        50365,
+        1044,
+        291,
+        13,
+        50399
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.6828729456121271,
+      "compression_ratio": 1.5625,
+      "no_speech_prob": 1.1066403869663954e-11
+    },
+    {
+      "id": 24,
+      "seek": 5710,
+      "start": 57.78,
+      "end": 58.18,
+      "text": " Thank you.",
+      "tokens": [
+        50399,
+        1044,
+        291,
+        13,
+        50419
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.6828729456121271,
+      "compression_ratio": 1.5625,
+      "no_speech_prob": 1.1066403869663954e-11
+    },
+    {
+      "id": 25,
+      "seek": 5710,
+      "start": 58.36,
+      "end": 58.9,
+      "text": " Bye-bye.",
+      "tokens": [
+        50428,
+        4621,
+        12,
+        6650,
+        13,
+        50455
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.6828729456121271,
+      "compression_ratio": 1.5625,
+      "no_speech_prob": 1.1066403869663954e-11
+    },
+    {
+      "id": 26,
+      "seek": 5710,
+      "start": 58.980000000000004,
+      "end": 59.2,
+      "text": " Bye.",
+      "tokens": [
+        50459,
+        4621,
+        13,
+        50470
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.6828729456121271,
+      "compression_ratio": 1.5625,
+      "no_speech_prob": 1.1066403869663954e-11
+    },
+    {
+      "id": 27,
+      "seek": 5710,
+      "start": 59.38,
+      "end": 59.6,
+      "text": " Bye.",
+      "tokens": [
+        50479,
+        4621,
+        13,
+        50490
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.6828729456121271,
+      "compression_ratio": 1.5625,
+      "no_speech_prob": 1.1066403869663954e-11
+    },
+    {
+      "id": 28,
+      "seek": 5710,
+      "start": 59.6,
+      "end": 59.660000000000004,
+      "text": " Bye.",
+      "tokens": [
+        50490,
+        4621,
+        13,
+        50493
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.6828729456121271,
+      "compression_ratio": 1.5625,
+      "no_speech_prob": 1.1066403869663954e-11
+    },
+    {
+      "id": 29,
+      "seek": 5710,
+      "start": 59.660000000000004,
+      "end": 59.74,
+      "text": " Bye.",
+      "tokens": [
+        50493,
+        4621,
+        13,
+        50497
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.6828729456121271,
+      "compression_ratio": 1.5625,
+      "no_speech_prob": 1.1066403869663954e-11
+    }
+  ],
+  "language": "en"
+}

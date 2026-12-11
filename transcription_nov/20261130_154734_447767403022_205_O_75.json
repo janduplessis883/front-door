@@ -1,0 +1,39 @@
+{
+  "text": " This is the Vodafone voicemail service for 07767403.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.16,
+      "text": " This is the Vodafone voicemail service for 07767403.",
+      "tokens": [
+        50365,
+        639,
+        307,
+        264,
+        691,
+        378,
+        2792,
+        546,
+        1650,
+        46343,
+        864,
+        2643,
+        337,
+        1958,
+        17512,
+        22452,
+        5254,
+        18,
+        13,
+        50673
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23060453505743117,
+      "compression_ratio": 0.9122807017543859,
+      "no_speech_prob": 1.0901946012609187e-11
+    }
+  ],
+  "language": "en"
+}

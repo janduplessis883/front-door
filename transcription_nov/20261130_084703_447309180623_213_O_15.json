@@ -1,0 +1,80 @@
+{
+  "text": " Can't take your call right now. Just leave your message after the tone. When you're done, press hash, or just hang up.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.3800000000000001,
+      "text": " Can't take your call right now.",
+      "tokens": [
+        50365,
+        1664,
+        380,
+        747,
+        428,
+        818,
+        558,
+        586,
+        13,
+        50434
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1615857548183865,
+      "compression_ratio": 1.1568627450980393,
+      "no_speech_prob": 4.699483423936668e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.84,
+      "end": 3.4,
+      "text": " Just leave your message after the tone.",
+      "tokens": [
+        50457,
+        1449,
+        1856,
+        428,
+        3636,
+        934,
+        264,
+        8027,
+        13,
+        50535
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1615857548183865,
+      "compression_ratio": 1.1568627450980393,
+      "no_speech_prob": 4.699483423936668e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 4.1,
+      "end": 6.38,
+      "text": " When you're done, press hash, or just hang up.",
+      "tokens": [
+        50570,
+        1133,
+        291,
+        434,
+        1096,
+        11,
+        1886,
+        22019,
+        11,
+        420,
+        445,
+        3967,
+        493,
+        13,
+        50684
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1615857548183865,
+      "compression_ratio": 1.1568627450980393,
+      "no_speech_prob": 4.699483423936668e-12
+    }
+  ],
+  "language": "en"
+}

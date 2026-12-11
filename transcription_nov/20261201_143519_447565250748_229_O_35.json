@@ -1,0 +1,37 @@
+{
+  "text": " Hello, this is Jane. Leave me a message and I'll get back.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.2800000000000002,
+      "text": " Hello, this is Jane. Leave me a message and I'll get back.",
+      "tokens": [
+        50365,
+        2425,
+        11,
+        341,
+        307,
+        13048,
+        13,
+        9825,
+        385,
+        257,
+        3636,
+        293,
+        286,
+        603,
+        483,
+        646,
+        13,
+        50529
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.152679957841572,
+      "compression_ratio": 0.9354838709677419,
+      "no_speech_prob": 3.2436421604220556e-11
+    }
+  ],
+  "language": "en"
+}

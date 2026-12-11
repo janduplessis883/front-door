@@ -1,0 +1,177 @@
+{
+  "text": " Hello? Hey, sorry, can you help me with my username and password, please? One second. I haven't even logged on yet. No, log on and I'll buzz you back. Bye. Thank you so much. Bye-bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.2,
+      "text": " Hello?",
+      "tokens": [
+        50365,
+        2425,
+        30,
+        50375
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3218678867115694,
+      "compression_ratio": 1.2797202797202798,
+      "no_speech_prob": 5.754061723622916e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 0.7000000000000001,
+      "end": 3.94,
+      "text": " Hey, sorry, can you help me with my username and password, please?",
+      "tokens": [
+        50400,
+        1911,
+        11,
+        2597,
+        11,
+        393,
+        291,
+        854,
+        385,
+        365,
+        452,
+        30351,
+        293,
+        11524,
+        11,
+        1767,
+        30,
+        50562
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3218678867115694,
+      "compression_ratio": 1.2797202797202798,
+      "no_speech_prob": 5.754061723622916e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 6.42,
+      "end": 7.16,
+      "text": " One second.",
+      "tokens": [
+        50686,
+        1485,
+        1150,
+        13,
+        50723
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3218678867115694,
+      "compression_ratio": 1.2797202797202798,
+      "no_speech_prob": 5.754061723622916e-12
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 7.38,
+      "end": 8.82,
+      "text": " I haven't even logged on yet.",
+      "tokens": [
+        50734,
+        286,
+        2378,
+        380,
+        754,
+        27231,
+        322,
+        1939,
+        13,
+        50806
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3218678867115694,
+      "compression_ratio": 1.2797202797202798,
+      "no_speech_prob": 5.754061723622916e-12
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 10.32,
+      "end": 13.0,
+      "text": " No, log on and I'll buzz you back.",
+      "tokens": [
+        50881,
+        883,
+        11,
+        3565,
+        322,
+        293,
+        286,
+        603,
+        13036,
+        291,
+        646,
+        13,
+        51015
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3218678867115694,
+      "compression_ratio": 1.2797202797202798,
+      "no_speech_prob": 5.754061723622916e-12
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 13.42,
+      "end": 13.700000000000001,
+      "text": " Bye.",
+      "tokens": [
+        51036,
+        4621,
+        13,
+        51050
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3218678867115694,
+      "compression_ratio": 1.2797202797202798,
+      "no_speech_prob": 5.754061723622916e-12
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 13.700000000000001,
+      "end": 14.06,
+      "text": " Thank you so much.",
+      "tokens": [
+        51050,
+        1044,
+        291,
+        370,
+        709,
+        13,
+        51068
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3218678867115694,
+      "compression_ratio": 1.2797202797202798,
+      "no_speech_prob": 5.754061723622916e-12
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 14.06,
+      "end": 14.5,
+      "text": " Bye-bye.",
+      "tokens": [
+        51068,
+        4621,
+        12,
+        6650,
+        13,
+        51090
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3218678867115694,
+      "compression_ratio": 1.2797202797202798,
+      "no_speech_prob": 5.754061723622916e-12
+    }
+  ],
+  "language": "en"
+}

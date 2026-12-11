@@ -1,0 +1,25 @@
+{
+  "text": " Easternера comet nano",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.5,
+      "end": 14.64,
+      "text": " Easternера comet nano",
+      "tokens": [
+        50390,
+        12901,
+        13126,
+        33696,
+        30129,
+        51097
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -7.145030975341797,
+      "compression_ratio": 0.75,
+      "no_speech_prob": 8.711977667053006e-11
+    }
+  ],
+  "language": "en"
+}

@@ -1,0 +1,55 @@
+{
+  "text": " Your call has been forwarded to voicemail. The person you're trying to get.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.84,
+      "text": " Your call has been forwarded to voicemail.",
+      "tokens": [
+        50365,
+        2260,
+        818,
+        575,
+        668,
+        2128,
+        292,
+        281,
+        1650,
+        46343,
+        864,
+        13,
+        50457
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4032870928446452,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 1.6956923712396765e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.12,
+      "end": 3.18,
+      "text": " The person you're trying to get.",
+      "tokens": [
+        50471,
+        440,
+        954,
+        291,
+        434,
+        1382,
+        281,
+        483,
+        13,
+        50524
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4032870928446452,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 1.6956923712396765e-11
+    }
+  ],
+  "language": "en"
+}

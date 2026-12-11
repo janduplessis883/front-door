@@ -1,0 +1,33 @@
+{
+  "text": " Nós vamos abrir uma camada que está doendo plantation,",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.76,
+      "text": " Nós vamos abrir uma camada que está doendo plantation,",
+      "tokens": [
+        50365,
+        27626,
+        5295,
+        27446,
+        2772,
+        1945,
+        1538,
+        631,
+        3192,
+        360,
+        3999,
+        45328,
+        11,
+        50603
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.34812593460083,
+      "compression_ratio": 0.875,
+      "no_speech_prob": 8.711977667053006e-11
+    }
+  ],
+  "language": "en"
+}

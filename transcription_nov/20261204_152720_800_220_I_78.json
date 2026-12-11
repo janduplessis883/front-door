@@ -1,0 +1,53 @@
+{
+  "text": " Paging. All sound but reception please, all sound but reception, thank you.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.72,
+      "text": " Paging.",
+      "tokens": [
+        50365,
+        430,
+        3568,
+        13,
+        50401
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4868006272749467,
+      "compression_ratio": 1.1904761904761905,
+      "no_speech_prob": 9.495278868731916e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.5,
+      "end": 5.0600000000000005,
+      "text": " All sound but reception please, all sound but reception, thank you.",
+      "tokens": [
+        50490,
+        1057,
+        1626,
+        457,
+        21682,
+        1767,
+        11,
+        439,
+        1626,
+        457,
+        21682,
+        11,
+        1309,
+        291,
+        13,
+        50618
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4868006272749467,
+      "compression_ratio": 1.1904761904761905,
+      "no_speech_prob": 9.495278868731916e-11
+    }
+  ],
+  "language": "en"
+}

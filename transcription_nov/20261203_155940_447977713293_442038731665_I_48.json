@@ -1,0 +1,256 @@
+{
+  "text": " Can I help? Oh, hi there. I'd like to speak to a doctor, if possible. My mother has a reoccurring UTI. Her date of birth? It's the 11th of the 10th, 1939. Her name? Barbara Houston. She will give a call shortly. Thank you. No worries. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.36,
+      "text": " Can I help?",
+      "tokens": [
+        50365,
+        1664,
+        286,
+        854,
+        30,
+        50383
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3643510115774054,
+      "compression_ratio": 1.2780748663101604,
+      "no_speech_prob": 1.2610648636446342e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.02,
+      "end": 1.78,
+      "text": " Oh, hi there.",
+      "tokens": [
+        50416,
+        876,
+        11,
+        4879,
+        456,
+        13,
+        50454
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3643510115774054,
+      "compression_ratio": 1.2780748663101604,
+      "no_speech_prob": 1.2610648636446342e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 1.96,
+      "end": 6.18,
+      "text": " I'd like to speak to a doctor, if possible.",
+      "tokens": [
+        50463,
+        286,
+        1116,
+        411,
+        281,
+        1710,
+        281,
+        257,
+        4631,
+        11,
+        498,
+        1944,
+        13,
+        50674
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3643510115774054,
+      "compression_ratio": 1.2780748663101604,
+      "no_speech_prob": 1.2610648636446342e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 6.42,
+      "end": 8.76,
+      "text": " My mother has a reoccurring UTI.",
+      "tokens": [
+        50686,
+        1222,
+        2895,
+        575,
+        257,
+        319,
+        905,
+        14112,
+        2937,
+        624,
+        5422,
+        13,
+        50803
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3643510115774054,
+      "compression_ratio": 1.2780748663101604,
+      "no_speech_prob": 1.2610648636446342e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 9.200000000000001,
+      "end": 10.040000000000001,
+      "text": " Her date of birth?",
+      "tokens": [
+        50825,
+        3204,
+        4002,
+        295,
+        3965,
+        30,
+        50867
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3643510115774054,
+      "compression_ratio": 1.2780748663101604,
+      "no_speech_prob": 1.2610648636446342e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 10.700000000000001,
+      "end": 13.56,
+      "text": " It's the 11th of the 10th, 1939.",
+      "tokens": [
+        50900,
+        467,
+        311,
+        264,
+        2975,
+        392,
+        295,
+        264,
+        1266,
+        392,
+        11,
+        37785,
+        13,
+        51043
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3643510115774054,
+      "compression_ratio": 1.2780748663101604,
+      "no_speech_prob": 1.2610648636446342e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 14.64,
+      "end": 15.36,
+      "text": " Her name?",
+      "tokens": [
+        51097,
+        3204,
+        1315,
+        30,
+        51133
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3643510115774054,
+      "compression_ratio": 1.2780748663101604,
+      "no_speech_prob": 1.2610648636446342e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 16.26,
+      "end": 17.3,
+      "text": " Barbara Houston.",
+      "tokens": [
+        51178,
+        19214,
+        18717,
+        13,
+        51230
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3643510115774054,
+      "compression_ratio": 1.2780748663101604,
+      "no_speech_prob": 1.2610648636446342e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 17.7,
+      "end": 18.88,
+      "text": " She will give a call shortly.",
+      "tokens": [
+        51250,
+        1240,
+        486,
+        976,
+        257,
+        818,
+        13392,
+        13,
+        51309
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3643510115774054,
+      "compression_ratio": 1.2780748663101604,
+      "no_speech_prob": 1.2610648636446342e-11
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 19.44,
+      "end": 20.14,
+      "text": " Thank you.",
+      "tokens": [
+        51337,
+        1044,
+        291,
+        13,
+        51372
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3643510115774054,
+      "compression_ratio": 1.2780748663101604,
+      "no_speech_prob": 1.2610648636446342e-11
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 20.28,
+      "end": 20.76,
+      "text": " No worries.",
+      "tokens": [
+        51379,
+        883,
+        16340,
+        13,
+        51403
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3643510115774054,
+      "compression_ratio": 1.2780748663101604,
+      "no_speech_prob": 1.2610648636446342e-11
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 20.76,
+      "end": 20.8,
+      "text": " Bye.",
+      "tokens": [
+        51403,
+        4621,
+        13,
+        51405
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3643510115774054,
+      "compression_ratio": 1.2780748663101604,
+      "no_speech_prob": 1.2610648636446342e-11
+    }
+  ],
+  "language": "en"
+}

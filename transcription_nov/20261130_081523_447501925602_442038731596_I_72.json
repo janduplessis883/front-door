@@ -1,0 +1,232 @@
+{
+  "text": " Good morning, Stanhope surgery. How can I help? Good morning. Am I too early to speak to the doctor? Yeah, you need to call at 8.30. 8.30, is it? I'm the doctor. I shouldn't have beat the queue. Sorry. All right, thanks. All right. Have a good day. You too. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.46,
+      "text": " Good morning, Stanhope surgery. How can I help?",
+      "tokens": [
+        50365,
+        2205,
+        2446,
+        11,
+        10061,
+        47485,
+        7930,
+        13,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        50488
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34521205154890866,
+      "compression_ratio": 1.4395604395604396,
+      "no_speech_prob": 1.0487004493964225e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.7,
+      "end": 4.32,
+      "text": " Good morning.",
+      "tokens": [
+        50550,
+        2205,
+        2446,
+        13,
+        50581
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34521205154890866,
+      "compression_ratio": 1.4395604395604396,
+      "no_speech_prob": 1.0487004493964225e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 5.48,
+      "end": 8.82,
+      "text": " Am I too early to speak to the doctor?",
+      "tokens": [
+        50639,
+        2012,
+        286,
+        886,
+        2440,
+        281,
+        1710,
+        281,
+        264,
+        4631,
+        30,
+        50806
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34521205154890866,
+      "compression_ratio": 1.4395604395604396,
+      "no_speech_prob": 1.0487004493964225e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 9.34,
+      "end": 11.64,
+      "text": " Yeah, you need to call at 8.30.",
+      "tokens": [
+        50832,
+        865,
+        11,
+        291,
+        643,
+        281,
+        818,
+        412,
+        1649,
+        13,
+        3446,
+        13,
+        50947
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34521205154890866,
+      "compression_ratio": 1.4395604395604396,
+      "no_speech_prob": 1.0487004493964225e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 11.88,
+      "end": 13.66,
+      "text": " 8.30, is it? I'm the doctor.",
+      "tokens": [
+        50959,
+        1649,
+        13,
+        3446,
+        11,
+        307,
+        309,
+        30,
+        286,
+        478,
+        264,
+        4631,
+        13,
+        51048
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34521205154890866,
+      "compression_ratio": 1.4395604395604396,
+      "no_speech_prob": 1.0487004493964225e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 14.040000000000001,
+      "end": 15.620000000000001,
+      "text": " I shouldn't have beat the queue. Sorry.",
+      "tokens": [
+        51067,
+        286,
+        4659,
+        380,
+        362,
+        4224,
+        264,
+        18639,
+        13,
+        4919,
+        13,
+        51146
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34521205154890866,
+      "compression_ratio": 1.4395604395604396,
+      "no_speech_prob": 1.0487004493964225e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 15.94,
+      "end": 16.740000000000002,
+      "text": " All right, thanks.",
+      "tokens": [
+        51162,
+        1057,
+        558,
+        11,
+        3231,
+        13,
+        51202
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34521205154890866,
+      "compression_ratio": 1.4395604395604396,
+      "no_speech_prob": 1.0487004493964225e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 17.0,
+      "end": 17.38,
+      "text": " All right.",
+      "tokens": [
+        51215,
+        1057,
+        558,
+        13,
+        51234
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34521205154890866,
+      "compression_ratio": 1.4395604395604396,
+      "no_speech_prob": 1.0487004493964225e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 17.44,
+      "end": 18.06,
+      "text": " Have a good day.",
+      "tokens": [
+        51237,
+        3560,
+        257,
+        665,
+        786,
+        13,
+        51268
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34521205154890866,
+      "compression_ratio": 1.4395604395604396,
+      "no_speech_prob": 1.0487004493964225e-11
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 18.06,
+      "end": 19.1,
+      "text": " You too. Bye.",
+      "tokens": [
+        51268,
+        509,
+        886,
+        13,
+        4621,
+        13,
+        51320
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34521205154890866,
+      "compression_ratio": 1.4395604395604396,
+      "no_speech_prob": 1.0487004493964225e-11
+    }
+  ],
+  "language": "en"
+}

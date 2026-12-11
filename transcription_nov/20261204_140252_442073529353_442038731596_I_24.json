@@ -1,0 +1,22 @@
+{
+  "text": "Ah",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.7000000000000001,
+      "text": "Ah",
+      "tokens": [
+        50365,
+        10844,
+        50400
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -3.9676742553710938,
+      "compression_ratio": 0.2,
+      "no_speech_prob": 2.582499214476286e-10
+    }
+  ],
+  "language": "en"
+}

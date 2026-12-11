@@ -1,0 +1,314 @@
+{
+  "text": " Hi, hello, good afternoon. I would like you a repeated prescription for my son, please. Okay. Is that a birth? It's the 6th of May 2019. No. Adam Khaled. And what's the prescription for? Let's see, though. That's ready tomorrow after 2.30. Okay, no problem. Thank you very much. Okay. Thank you. Bye-bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.68,
+      "text": " Hi, hello, good afternoon.",
+      "tokens": [
+        50365,
+        2421,
+        11,
+        7751,
+        11,
+        665,
+        6499,
+        13,
+        50599
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5101626951303055,
+      "compression_ratio": 1.282758620689655,
+      "no_speech_prob": 3.33488757442435e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.82,
+      "end": 7.5200000000000005,
+      "text": " I would like you a repeated prescription for my son, please.",
+      "tokens": [
+        50606,
+        286,
+        576,
+        411,
+        291,
+        257,
+        10477,
+        22456,
+        337,
+        452,
+        1872,
+        11,
+        1767,
+        13,
+        50741
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5101626951303055,
+      "compression_ratio": 1.282758620689655,
+      "no_speech_prob": 3.33488757442435e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 8.32,
+      "end": 8.84,
+      "text": " Okay.",
+      "tokens": [
+        50781,
+        1033,
+        13,
+        50807
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5101626951303055,
+      "compression_ratio": 1.282758620689655,
+      "no_speech_prob": 3.33488757442435e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 12.120000000000001,
+      "end": 13.16,
+      "text": " Is that a birth?",
+      "tokens": [
+        50971,
+        1119,
+        300,
+        257,
+        3965,
+        30,
+        51023
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5101626951303055,
+      "compression_ratio": 1.282758620689655,
+      "no_speech_prob": 3.33488757442435e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 13.88,
+      "end": 17.1,
+      "text": " It's the 6th of May 2019.",
+      "tokens": [
+        51059,
+        467,
+        311,
+        264,
+        1386,
+        392,
+        295,
+        1891,
+        6071,
+        13,
+        51220
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5101626951303055,
+      "compression_ratio": 1.282758620689655,
+      "no_speech_prob": 3.33488757442435e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 18.68,
+      "end": 19.240000000000002,
+      "text": " No.",
+      "tokens": [
+        51299,
+        883,
+        13,
+        51327
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5101626951303055,
+      "compression_ratio": 1.282758620689655,
+      "no_speech_prob": 3.33488757442435e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 19.86,
+      "end": 20.740000000000002,
+      "text": " Adam Khaled.",
+      "tokens": [
+        51358,
+        7938,
+        27724,
+        292,
+        13,
+        51402
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5101626951303055,
+      "compression_ratio": 1.282758620689655,
+      "no_speech_prob": 3.33488757442435e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 25.86,
+      "end": 28.28,
+      "text": " And what's the prescription for?",
+      "tokens": [
+        51658,
+        400,
+        437,
+        311,
+        264,
+        22456,
+        337,
+        30,
+        51779
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5101626951303055,
+      "compression_ratio": 1.282758620689655,
+      "no_speech_prob": 3.33488757442435e-11
+    },
+    {
+      "id": 8,
+      "seek": 2828,
+      "start": 28.28,
+      "end": 29.28,
+      "text": " Let's see, though.",
+      "tokens": [
+        50365,
+        961,
+        311,
+        536,
+        11,
+        1673,
+        13,
+        50415
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3103334076550542,
+      "compression_ratio": 1.1470588235294117,
+      "no_speech_prob": 3.8126663284843154e-12
+    },
+    {
+      "id": 9,
+      "seek": 2828,
+      "start": 29.36,
+      "end": 31.240000000000002,
+      "text": " That's ready tomorrow after 2.30.",
+      "tokens": [
+        50419,
+        663,
+        311,
+        1919,
+        4153,
+        934,
+        568,
+        13,
+        3446,
+        13,
+        50513
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3103334076550542,
+      "compression_ratio": 1.1470588235294117,
+      "no_speech_prob": 3.8126663284843154e-12
+    },
+    {
+      "id": 10,
+      "seek": 2828,
+      "start": 31.96,
+      "end": 32.74,
+      "text": " Okay, no problem.",
+      "tokens": [
+        50549,
+        1033,
+        11,
+        572,
+        1154,
+        13,
+        50588
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3103334076550542,
+      "compression_ratio": 1.1470588235294117,
+      "no_speech_prob": 3.8126663284843154e-12
+    },
+    {
+      "id": 11,
+      "seek": 2828,
+      "start": 32.88,
+      "end": 33.660000000000004,
+      "text": " Thank you very much.",
+      "tokens": [
+        50595,
+        1044,
+        291,
+        588,
+        709,
+        13,
+        50634
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3103334076550542,
+      "compression_ratio": 1.1470588235294117,
+      "no_speech_prob": 3.8126663284843154e-12
+    },
+    {
+      "id": 12,
+      "seek": 2828,
+      "start": 33.84,
+      "end": 34.18,
+      "text": " Okay.",
+      "tokens": [
+        50643,
+        1033,
+        13,
+        50660
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3103334076550542,
+      "compression_ratio": 1.1470588235294117,
+      "no_speech_prob": 3.8126663284843154e-12
+    },
+    {
+      "id": 13,
+      "seek": 2828,
+      "start": 34.52,
+      "end": 34.980000000000004,
+      "text": " Thank you.",
+      "tokens": [
+        50677,
+        1044,
+        291,
+        13,
+        50700
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3103334076550542,
+      "compression_ratio": 1.1470588235294117,
+      "no_speech_prob": 3.8126663284843154e-12
+    },
+    {
+      "id": 14,
+      "seek": 2828,
+      "start": 35.120000000000005,
+      "end": 35.68,
+      "text": " Bye-bye.",
+      "tokens": [
+        50707,
+        4621,
+        12,
+        6650,
+        13,
+        50735
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3103334076550542,
+      "compression_ratio": 1.1470588235294117,
+      "no_speech_prob": 3.8126663284843154e-12
+    }
+  ],
+  "language": "en"
+}

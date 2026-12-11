@@ -1,0 +1,27 @@
+{
+  "text": " Good afternoon, Span.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.98,
+      "text": " Good afternoon, Span.",
+      "tokens": [
+        50365,
+        2205,
+        6499,
+        11,
+        1738,
+        282,
+        13,
+        50414
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.645358509487576,
+      "compression_ratio": 0.7241379310344828,
+      "no_speech_prob": 4.461399652488929e-11
+    }
+  ],
+  "language": "en"
+}

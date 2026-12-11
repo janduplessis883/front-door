@@ -1,0 +1,66 @@
+{
+  "text": " Paging. Reception is closing shortly. Reception is closing shortly.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.56,
+      "text": " Paging.",
+      "tokens": [
+        50365,
+        430,
+        3568,
+        13,
+        50393
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35019464926286176,
+      "compression_ratio": 1.488888888888889,
+      "no_speech_prob": 3.449711002967426e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.92,
+      "end": 4.5,
+      "text": " Reception is closing shortly.",
+      "tokens": [
+        50511,
+        1300,
+        7311,
+        307,
+        10377,
+        13392,
+        13,
+        50590
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35019464926286176,
+      "compression_ratio": 1.488888888888889,
+      "no_speech_prob": 3.449711002967426e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 4.76,
+      "end": 6.3,
+      "text": " Reception is closing shortly.",
+      "tokens": [
+        50603,
+        1300,
+        7311,
+        307,
+        10377,
+        13392,
+        13,
+        50680
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35019464926286176,
+      "compression_ratio": 1.488888888888889,
+      "no_speech_prob": 3.449711002967426e-11
+    }
+  ],
+  "language": "en"
+}

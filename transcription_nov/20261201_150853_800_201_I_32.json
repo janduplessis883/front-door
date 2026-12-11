@@ -1,0 +1,87 @@
+{
+  "text": " Paging. Things should be then whatever. All samples to reception. All samples to reception, please.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.56,
+      "text": " Paging.",
+      "tokens": [
+        50365,
+        430,
+        3568,
+        13,
+        50393
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5636213938395183,
+      "compression_ratio": 1.2375,
+      "no_speech_prob": 9.897507292910834e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.2600000000000002,
+      "end": 3.48,
+      "text": " Things should be then whatever.",
+      "tokens": [
+        50478,
+        9514,
+        820,
+        312,
+        550,
+        2035,
+        13,
+        50539
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5636213938395183,
+      "compression_ratio": 1.2375,
+      "no_speech_prob": 9.897507292910834e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 5.22,
+      "end": 6.3,
+      "text": " All samples to reception.",
+      "tokens": [
+        50626,
+        1057,
+        10938,
+        281,
+        21682,
+        13,
+        50680
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5636213938395183,
+      "compression_ratio": 1.2375,
+      "no_speech_prob": 9.897507292910834e-12
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 6.62,
+      "end": 8.14,
+      "text": " All samples to reception, please.",
+      "tokens": [
+        50696,
+        1057,
+        10938,
+        281,
+        21682,
+        11,
+        1767,
+        13,
+        50772
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5636213938395183,
+      "compression_ratio": 1.2375,
+      "no_speech_prob": 9.897507292910834e-12
+    }
+  ],
+  "language": "en"
+}

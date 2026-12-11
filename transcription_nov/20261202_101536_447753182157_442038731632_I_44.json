@@ -1,0 +1,579 @@
+{
+  "text": " Good morning. Can I help Joanna speaking? How can I help? Good morning. I am Rebecca Turingan. Thank you. How can I help? Yeah, I would like to know if you have received the result of my imaging test last Thursday. What test was that? Imaging. What imaging? Imaging. Imaging. You know when they put you in the machine? No. Is it ultrasound? Is it CT scan? Yeah, yeah, yeah. Ultrasound. We haven't received anything yet. So when can you? Whenever the hospital will send it to us. At the moment, we haven't received any information. No letter. Okay, then I will try again. Sure, no problem. Thank you. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.3,
+      "text": " Good morning.",
+      "tokens": [
+        50365,
+        2205,
+        2446,
+        13,
+        50380
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38108962515126105,
+      "compression_ratio": 1.5555555555555556,
+      "no_speech_prob": 9.226463343336988e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 0.38,
+      "end": 1.1400000000000001,
+      "text": " Can I help Joanna speaking?",
+      "tokens": [
+        50384,
+        1664,
+        286,
+        854,
+        49314,
+        4124,
+        30,
+        50422
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38108962515126105,
+      "compression_ratio": 1.5555555555555556,
+      "no_speech_prob": 9.226463343336988e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 1.28,
+      "end": 1.74,
+      "text": " How can I help?",
+      "tokens": [
+        50429,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        50452
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38108962515126105,
+      "compression_ratio": 1.5555555555555556,
+      "no_speech_prob": 9.226463343336988e-12
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 2.2600000000000002,
+      "end": 3.72,
+      "text": " Good morning.",
+      "tokens": [
+        50478,
+        2205,
+        2446,
+        13,
+        50551
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38108962515126105,
+      "compression_ratio": 1.5555555555555556,
+      "no_speech_prob": 9.226463343336988e-12
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 3.94,
+      "end": 5.64,
+      "text": " I am Rebecca Turingan.",
+      "tokens": [
+        50562,
+        286,
+        669,
+        19381,
+        314,
+        1345,
+        282,
+        13,
+        50647
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38108962515126105,
+      "compression_ratio": 1.5555555555555556,
+      "no_speech_prob": 9.226463343336988e-12
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 8.120000000000001,
+      "end": 8.78,
+      "text": " Thank you.",
+      "tokens": [
+        50771,
+        1044,
+        291,
+        13,
+        50804
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38108962515126105,
+      "compression_ratio": 1.5555555555555556,
+      "no_speech_prob": 9.226463343336988e-12
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 8.82,
+      "end": 9.32,
+      "text": " How can I help?",
+      "tokens": [
+        50806,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        50831
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38108962515126105,
+      "compression_ratio": 1.5555555555555556,
+      "no_speech_prob": 9.226463343336988e-12
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 9.32,
+      "end": 19.6,
+      "text": " Yeah, I would like to know if you have received the result of my imaging test last Thursday.",
+      "tokens": [
+        50831,
+        865,
+        11,
+        286,
+        576,
+        411,
+        281,
+        458,
+        498,
+        291,
+        362,
+        4613,
+        264,
+        1874,
+        295,
+        452,
+        25036,
+        1500,
+        1036,
+        10383,
+        13,
+        51345
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38108962515126105,
+      "compression_ratio": 1.5555555555555556,
+      "no_speech_prob": 9.226463343336988e-12
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 21.52,
+      "end": 23.42,
+      "text": " What test was that?",
+      "tokens": [
+        51441,
+        708,
+        1500,
+        390,
+        300,
+        30,
+        51536
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38108962515126105,
+      "compression_ratio": 1.5555555555555556,
+      "no_speech_prob": 9.226463343336988e-12
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 24.04,
+      "end": 24.68,
+      "text": " Imaging.",
+      "tokens": [
+        51567,
+        4331,
+        3568,
+        13,
+        51599
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38108962515126105,
+      "compression_ratio": 1.5555555555555556,
+      "no_speech_prob": 9.226463343336988e-12
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 26.5,
+      "end": 27.32,
+      "text": " What imaging?",
+      "tokens": [
+        51690,
+        708,
+        25036,
+        30,
+        51731
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38108962515126105,
+      "compression_ratio": 1.5555555555555556,
+      "no_speech_prob": 9.226463343336988e-12
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 28.14,
+      "end": 28.86,
+      "text": " Imaging.",
+      "tokens": [
+        51772,
+        4331,
+        3568,
+        13,
+        51808
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38108962515126105,
+      "compression_ratio": 1.5555555555555556,
+      "no_speech_prob": 9.226463343336988e-12
+    },
+    {
+      "id": 12,
+      "seek": 2886,
+      "start": 28.86,
+      "end": 29.86,
+      "text": " Imaging.",
+      "tokens": [
+        50365,
+        4331,
+        3568,
+        13,
+        50415
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.424931271870931,
+      "compression_ratio": 1.538812785388128,
+      "no_speech_prob": 8.34621954881598e-12
+    },
+    {
+      "id": 13,
+      "seek": 2886,
+      "start": 29.86,
+      "end": 31.98,
+      "text": " You know when they put you in the machine?",
+      "tokens": [
+        50415,
+        509,
+        458,
+        562,
+        436,
+        829,
+        291,
+        294,
+        264,
+        3479,
+        30,
+        50521
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.424931271870931,
+      "compression_ratio": 1.538812785388128,
+      "no_speech_prob": 8.34621954881598e-12
+    },
+    {
+      "id": 14,
+      "seek": 2886,
+      "start": 33.18,
+      "end": 33.78,
+      "text": " No.",
+      "tokens": [
+        50581,
+        883,
+        13,
+        50611
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.424931271870931,
+      "compression_ratio": 1.538812785388128,
+      "no_speech_prob": 8.34621954881598e-12
+    },
+    {
+      "id": 15,
+      "seek": 2886,
+      "start": 34.18,
+      "end": 35.96,
+      "text": " Is it ultrasound?",
+      "tokens": [
+        50631,
+        1119,
+        309,
+        40895,
+        30,
+        50720
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.424931271870931,
+      "compression_ratio": 1.538812785388128,
+      "no_speech_prob": 8.34621954881598e-12
+    },
+    {
+      "id": 16,
+      "seek": 2886,
+      "start": 36.2,
+      "end": 36.980000000000004,
+      "text": " Is it CT scan?",
+      "tokens": [
+        50732,
+        1119,
+        309,
+        19529,
+        11049,
+        30,
+        50771
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.424931271870931,
+      "compression_ratio": 1.538812785388128,
+      "no_speech_prob": 8.34621954881598e-12
+    },
+    {
+      "id": 17,
+      "seek": 2886,
+      "start": 36.980000000000004,
+      "end": 37.879999999999995,
+      "text": " Yeah, yeah, yeah.",
+      "tokens": [
+        50771,
+        865,
+        11,
+        1338,
+        11,
+        1338,
+        13,
+        50816
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.424931271870931,
+      "compression_ratio": 1.538812785388128,
+      "no_speech_prob": 8.34621954881598e-12
+    },
+    {
+      "id": 18,
+      "seek": 2886,
+      "start": 38.62,
+      "end": 39.22,
+      "text": " Ultrasound.",
+      "tokens": [
+        50853,
+        9523,
+        3906,
+        554,
+        13,
+        50883
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.424931271870931,
+      "compression_ratio": 1.538812785388128,
+      "no_speech_prob": 8.34621954881598e-12
+    },
+    {
+      "id": 19,
+      "seek": 2886,
+      "start": 39.62,
+      "end": 41.42,
+      "text": " We haven't received anything yet.",
+      "tokens": [
+        50903,
+        492,
+        2378,
+        380,
+        4613,
+        1340,
+        1939,
+        13,
+        50993
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.424931271870931,
+      "compression_ratio": 1.538812785388128,
+      "no_speech_prob": 8.34621954881598e-12
+    },
+    {
+      "id": 20,
+      "seek": 2886,
+      "start": 42.3,
+      "end": 43.96,
+      "text": " So when can you?",
+      "tokens": [
+        51037,
+        407,
+        562,
+        393,
+        291,
+        30,
+        51120
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.424931271870931,
+      "compression_ratio": 1.538812785388128,
+      "no_speech_prob": 8.34621954881598e-12
+    },
+    {
+      "id": 21,
+      "seek": 2886,
+      "start": 44.980000000000004,
+      "end": 46.92,
+      "text": " Whenever the hospital will send it to us.",
+      "tokens": [
+        51171,
+        14159,
+        264,
+        4530,
+        486,
+        2845,
+        309,
+        281,
+        505,
+        13,
+        51268
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.424931271870931,
+      "compression_ratio": 1.538812785388128,
+      "no_speech_prob": 8.34621954881598e-12
+    },
+    {
+      "id": 22,
+      "seek": 2886,
+      "start": 46.92,
+      "end": 49.379999999999995,
+      "text": " At the moment, we haven't received any information.",
+      "tokens": [
+        51268,
+        1711,
+        264,
+        1623,
+        11,
+        321,
+        2378,
+        380,
+        4613,
+        604,
+        1589,
+        13,
+        51391
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.424931271870931,
+      "compression_ratio": 1.538812785388128,
+      "no_speech_prob": 8.34621954881598e-12
+    },
+    {
+      "id": 23,
+      "seek": 2886,
+      "start": 49.82,
+      "end": 50.72,
+      "text": " No letter.",
+      "tokens": [
+        51413,
+        883,
+        5063,
+        13,
+        51458
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.424931271870931,
+      "compression_ratio": 1.538812785388128,
+      "no_speech_prob": 8.34621954881598e-12
+    },
+    {
+      "id": 24,
+      "seek": 2886,
+      "start": 51.879999999999995,
+      "end": 53.8,
+      "text": " Okay, then I will try again.",
+      "tokens": [
+        51516,
+        1033,
+        11,
+        550,
+        286,
+        486,
+        853,
+        797,
+        13,
+        51612
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.424931271870931,
+      "compression_ratio": 1.538812785388128,
+      "no_speech_prob": 8.34621954881598e-12
+    },
+    {
+      "id": 25,
+      "seek": 2886,
+      "start": 54.16,
+      "end": 55.1,
+      "text": " Sure, no problem.",
+      "tokens": [
+        51630,
+        4894,
+        11,
+        572,
+        1154,
+        13,
+        51677
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.424931271870931,
+      "compression_ratio": 1.538812785388128,
+      "no_speech_prob": 8.34621954881598e-12
+    },
+    {
+      "id": 26,
+      "seek": 2886,
+      "start": 55.18,
+      "end": 55.92,
+      "text": " Thank you.",
+      "tokens": [
+        51681,
+        1044,
+        291,
+        13,
+        51718
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.424931271870931,
+      "compression_ratio": 1.538812785388128,
+      "no_speech_prob": 8.34621954881598e-12
+    },
+    {
+      "id": 27,
+      "seek": 2886,
+      "start": 56.0,
+      "end": 56.18,
+      "text": " Bye.",
+      "tokens": [
+        51722,
+        4621,
+        13,
+        51731
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.424931271870931,
+      "compression_ratio": 1.538812785388128,
+      "no_speech_prob": 8.34621954881598e-12
+    }
+  ],
+  "language": "en"
+}

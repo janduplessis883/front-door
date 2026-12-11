@@ -1,0 +1,65 @@
+{
+  "text": " has been forwarded to voicemail. The person you're trying to reach is not available. At the tone, please record your message.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.66,
+      "text": " has been forwarded to voicemail. The person you're trying to reach is not available. At the tone,",
+      "tokens": [
+        50365,
+        575,
+        668,
+        2128,
+        292,
+        281,
+        1650,
+        46343,
+        864,
+        13,
+        440,
+        954,
+        291,
+        434,
+        1382,
+        281,
+        2524,
+        307,
+        406,
+        2435,
+        13,
+        1711,
+        264,
+        8027,
+        11,
+        50598
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.14547052102930405,
+      "compression_ratio": 1.1904761904761905,
+      "no_speech_prob": 1.737307173121927e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 5.0,
+      "end": 6.140000000000001,
+      "text": " please record your message.",
+      "tokens": [
+        50615,
+        1767,
+        2136,
+        428,
+        3636,
+        13,
+        50672
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.14547052102930405,
+      "compression_ratio": 1.1904761904761905,
+      "no_speech_prob": 1.737307173121927e-11
+    }
+  ],
+  "language": "en"
+}

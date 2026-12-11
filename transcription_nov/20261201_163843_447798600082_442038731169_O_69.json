@@ -1,0 +1,39 @@
+{
+  "text": " This is the Vodafone voicemail service for 07798600.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.24,
+      "text": " This is the Vodafone voicemail service for 07798600.",
+      "tokens": [
+        50365,
+        639,
+        307,
+        264,
+        691,
+        378,
+        2792,
+        546,
+        1650,
+        46343,
+        864,
+        2643,
+        337,
+        1958,
+        17512,
+        24,
+        22193,
+        628,
+        13,
+        50677
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31992982682727633,
+      "compression_ratio": 0.9122807017543859,
+      "no_speech_prob": 3.273692298147446e-12
+    }
+  ],
+  "language": "en"
+}
