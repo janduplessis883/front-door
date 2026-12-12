@@ -1,0 +1,416 @@
+complaint,category
+cough,respiratory and breathing problems
+cold symptoms,respiratory and breathing problems
+flu symptoms,respiratory and breathing problems
+chest infection,respiratory and breathing problems
+shortness of breath,respiratory and breathing problems
+wheezing,respiratory and breathing problems
+asthma,respiratory and breathing problems
+COPD,respiratory and breathing problems
+persistent cough,respiratory and breathing problems
+coughing up blood,respiratory and breathing problems
+sleep apnoea,respiratory and breathing problems
+snoring,respiratory and breathing problems
+sore throat,"ear, nose, throat and dental problems"
+blocked nose,"ear, nose, throat and dental problems"
+runny nose,"ear, nose, throat and dental problems"
+sinusitis,"ear, nose, throat and dental problems"
+hay fever,"ear, nose, throat and dental problems"
+loss of smell,"ear, nose, throat and dental problems"
+loss of taste,"ear, nose, throat and dental problems"
+hoarse voice,"ear, nose, throat and dental problems"
+earache,"ear, nose, throat and dental problems"
+ear infection,"ear, nose, throat and dental problems"
+blocked ear,"ear, nose, throat and dental problems"
+earwax,"ear, nose, throat and dental problems"
+hearing loss,"ear, nose, throat and dental problems"
+tinnitus,"ear, nose, throat and dental problems"
+nosebleed,"ear, nose, throat and dental problems"
+tonsillitis,"ear, nose, throat and dental problems"
+difficulty swallowing,"ear, nose, throat and dental problems"
+mouth ulcers,"ear, nose, throat and dental problems"
+oral thrush,"ear, nose, throat and dental problems"
+swollen glands,"ear, nose, throat and dental problems"
+dental pain,"ear, nose, throat and dental problems"
+headache,neurological symptoms
+migraine,neurological symptoms
+dizziness,neurological symptoms
+vertigo,neurological symptoms
+fainting,neurological symptoms
+seizures,neurological symptoms
+tremor,neurological symptoms
+memory problems,neurological symptoms
+confusion,neurological symptoms
+numbness,neurological symptoms
+pins and needles,neurological symptoms
+muscle weakness,neurological symptoms
+balance problems,neurological symptoms
+facial weakness,neurological symptoms
+speech difficulties,neurological symptoms
+chest pain,"heart, blood pressure and circulation"
+palpitations,"heart, blood pressure and circulation"
+hypertension,"heart, blood pressure and circulation"
+low blood pressure,"heart, blood pressure and circulation"
+irregular heartbeat,"heart, blood pressure and circulation"
+rapid heartbeat,"heart, blood pressure and circulation"
+slow heartbeat,"heart, blood pressure and circulation"
+ankle swelling,"heart, blood pressure and circulation"
+leg swelling,"heart, blood pressure and circulation"
+calf pain,"heart, blood pressure and circulation"
+varicose veins,"heart, blood pressure and circulation"
+poor circulation,"heart, blood pressure and circulation"
+high cholesterol,"heart, blood pressure and circulation"
+heart failure,"heart, blood pressure and circulation"
+abnormal blood pressure reading,"heart, blood pressure and circulation"
+abdominal pain,digestive and bowel problems
+stomach cramps,digestive and bowel problems
+bloating,digestive and bowel problems
+nausea,digestive and bowel problems
+vomiting,digestive and bowel problems
+diarrhoea,digestive and bowel problems
+constipation,digestive and bowel problems
+indigestion,digestive and bowel problems
+acid reflux,digestive and bowel problems
+heartburn,digestive and bowel problems
+blood in stool,digestive and bowel problems
+rectal bleeding,digestive and bowel problems
+black stools,digestive and bowel problems
+change in bowel habits,digestive and bowel problems
+irritable bowel syndrome,digestive and bowel problems
+haemorrhoids,digestive and bowel problems
+anal pain,digestive and bowel problems
+anal itching,digestive and bowel problems
+bowel incontinence,digestive and bowel problems
+food intolerance,digestive and bowel problems
+hernia,digestive and bowel problems
+jaundice,digestive and bowel problems
+urinary tract infection,"urinary, kidney and sexual health"
+painful urination,"urinary, kidney and sexual health"
+frequent urination,"urinary, kidney and sexual health"
+blood in urine,"urinary, kidney and sexual health"
+urinary urgency,"urinary, kidney and sexual health"
+urinary incontinence,"urinary, kidney and sexual health"
+difficulty passing urine,"urinary, kidney and sexual health"
+urinary retention,"urinary, kidney and sexual health"
+night-time urination,"urinary, kidney and sexual health"
+kidney pain,"urinary, kidney and sexual health"
+kidney stones,"urinary, kidney and sexual health"
+prostate problems,"urinary, kidney and sexual health"
+testicular pain,"urinary, kidney and sexual health"
+testicular lump,"urinary, kidney and sexual health"
+erectile dysfunction,"urinary, kidney and sexual health"
+penile discharge,"urinary, kidney and sexual health"
+genital rash,"urinary, kidney and sexual health"
+sexually transmitted infection,"urinary, kidney and sexual health"
+sexual health advice,"urinary, kidney and sexual health"
+back pain,musculoskeletal problems and injuries
+lower back pain,musculoskeletal problems and injuries
+neck pain,musculoskeletal problems and injuries
+shoulder pain,musculoskeletal problems and injuries
+elbow pain,musculoskeletal problems and injuries
+wrist pain,musculoskeletal problems and injuries
+hand pain,musculoskeletal problems and injuries
+finger pain,musculoskeletal problems and injuries
+hip pain,musculoskeletal problems and injuries
+knee pain,musculoskeletal problems and injuries
+ankle pain,musculoskeletal problems and injuries
+foot pain,musculoskeletal problems and injuries
+heel pain,musculoskeletal problems and injuries
+leg pain,musculoskeletal problems and injuries
+arm pain,musculoskeletal problems and injuries
+joint pain,musculoskeletal problems and injuries
+joint swelling,musculoskeletal problems and injuries
+joint stiffness,musculoskeletal problems and injuries
+muscle pain,musculoskeletal problems and injuries
+muscle cramps,musculoskeletal problems and injuries
+arthritis,musculoskeletal problems and injuries
+gout,musculoskeletal problems and injuries
+sciatica,musculoskeletal problems and injuries
+sports injury,musculoskeletal problems and injuries
+sprain,musculoskeletal problems and injuries
+suspected fracture,musculoskeletal problems and injuries
+fall,musculoskeletal problems and injuries
+mobility problems,musculoskeletal problems and injuries
+chronic pain,musculoskeletal problems and injuries
+skin rash,"skin, allergies and wounds"
+itchy skin,"skin, allergies and wounds"
+dry skin,"skin, allergies and wounds"
+eczema,"skin, allergies and wounds"
+psoriasis,"skin, allergies and wounds"
+acne,"skin, allergies and wounds"
+rosacea,"skin, allergies and wounds"
+skin infection,"skin, allergies and wounds"
+cellulitis,"skin, allergies and wounds"
+boil,"skin, allergies and wounds"
+abscess,"skin, allergies and wounds"
+skin lump,"skin, allergies and wounds"
+changing mole,"skin, allergies and wounds"
+skin lesion,"skin, allergies and wounds"
+wart,"skin, allergies and wounds"
+verruca,"skin, allergies and wounds"
+skin tag,"skin, allergies and wounds"
+fungal infection,"skin, allergies and wounds"
+athlete's foot,"skin, allergies and wounds"
+nail infection,"skin, allergies and wounds"
+ingrown toenail,"skin, allergies and wounds"
+hair loss,"skin, allergies and wounds"
+excessive sweating,"skin, allergies and wounds"
+insect bite,"skin, allergies and wounds"
+animal bite,"skin, allergies and wounds"
+tick bite,"skin, allergies and wounds"
+shingles,"skin, allergies and wounds"
+chickenpox,"skin, allergies and wounds"
+scabies,"skin, allergies and wounds"
+cold sore,"skin, allergies and wounds"
+hives,"skin, allergies and wounds"
+allergic reaction,"skin, allergies and wounds"
+wound infection,"skin, allergies and wounds"
+non-healing wound,"skin, allergies and wounds"
+burn,"skin, allergies and wounds"
+bruising,"skin, allergies and wounds"
+allergies,"skin, allergies and wounds"
+red eye,eyes and vision
+eye pain,eyes and vision
+itchy eyes,eyes and vision
+watery eyes,eyes and vision
+dry eyes,eyes and vision
+conjunctivitis,eyes and vision
+blurred vision,eyes and vision
+double vision,eyes and vision
+loss of vision,eyes and vision
+eye discharge,eyes and vision
+swollen eyelid,eyes and vision
+stye,eyes and vision
+flashing lights,eyes and vision
+eye floaters,eyes and vision
+anxiety,"mental health, neurodevelopment and substance use"
+depression,"mental health, neurodevelopment and substance use"
+low mood,"mental health, neurodevelopment and substance use"
+stress,"mental health, neurodevelopment and substance use"
+work-related stress,"mental health, neurodevelopment and substance use"
+panic attacks,"mental health, neurodevelopment and substance use"
+insomnia,"mental health, neurodevelopment and substance use"
+sleep problems,"mental health, neurodevelopment and substance use"
+bereavement,"mental health, neurodevelopment and substance use"
+suicidal thoughts,"mental health, neurodevelopment and substance use"
+self-harm,"mental health, neurodevelopment and substance use"
+mental health crisis,"mental health, neurodevelopment and substance use"
+mood swings,"mental health, neurodevelopment and substance use"
+eating disorder,"mental health, neurodevelopment and substance use"
+obsessive compulsive disorder,"mental health, neurodevelopment and substance use"
+post-traumatic stress disorder,"mental health, neurodevelopment and substance use"
+ADHD assessment,"mental health, neurodevelopment and substance use"
+autism assessment,"mental health, neurodevelopment and substance use"
+poor concentration,"mental health, neurodevelopment and substance use"
+alcohol dependence,"mental health, neurodevelopment and substance use"
+substance misuse,"mental health, neurodevelopment and substance use"
+smoking cessation,"mental health, neurodevelopment and substance use"
+counselling request,"mental health, neurodevelopment and substance use"
+irregular periods,"gynaecology, menopause and breast health"
+heavy periods,"gynaecology, menopause and breast health"
+painful periods,"gynaecology, menopause and breast health"
+missed period,"gynaecology, menopause and breast health"
+bleeding between periods,"gynaecology, menopause and breast health"
+bleeding after intercourse,"gynaecology, menopause and breast health"
+postmenopausal bleeding,"gynaecology, menopause and breast health"
+pelvic pain,"gynaecology, menopause and breast health"
+vaginal discharge,"gynaecology, menopause and breast health"
+vaginal itching,"gynaecology, menopause and breast health"
+vaginal dryness,"gynaecology, menopause and breast health"
+vaginal thrush,"gynaecology, menopause and breast health"
+bacterial vaginosis,"gynaecology, menopause and breast health"
+pain during intercourse,"gynaecology, menopause and breast health"
+menopause,"gynaecology, menopause and breast health"
+perimenopause,"gynaecology, menopause and breast health"
+hot flushes,"gynaecology, menopause and breast health"
+mastitis,"gynaecology, menopause and breast health"
+breast pain,"gynaecology, menopause and breast health"
+breast lump,"gynaecology, menopause and breast health"
+nipple discharge,"gynaecology, menopause and breast health"
+polycystic ovary syndrome,"gynaecology, menopause and breast health"
+endometriosis,"gynaecology, menopause and breast health"
+contraception advice,"contraception, fertility and maternity care"
+emergency contraception,"contraception, fertility and maternity care"
+coil fitting,"contraception, fertility and maternity care"
+coil removal,"contraception, fertility and maternity care"
+contraceptive implant,"contraception, fertility and maternity care"
+pregnancy test,"contraception, fertility and maternity care"
+pregnancy advice,"contraception, fertility and maternity care"
+bleeding in pregnancy,"contraception, fertility and maternity care"
+morning sickness,"contraception, fertility and maternity care"
+antenatal care,"contraception, fertility and maternity care"
+postnatal check,"contraception, fertility and maternity care"
+breastfeeding problems,"contraception, fertility and maternity care"
+fertility problems,"contraception, fertility and maternity care"
+diabetes,"diabetes, thyroid, nutrition and weight"
+high blood sugar,"diabetes, thyroid, nutrition and weight"
+low blood sugar,"diabetes, thyroid, nutrition and weight"
+excessive thirst,"diabetes, thyroid, nutrition and weight"
+thyroid problems,"diabetes, thyroid, nutrition and weight"
+underactive thyroid,"diabetes, thyroid, nutrition and weight"
+overactive thyroid,"diabetes, thyroid, nutrition and weight"
+vitamin deficiency,"diabetes, thyroid, nutrition and weight"
+iron deficiency,"diabetes, thyroid, nutrition and weight"
+anaemia,"diabetes, thyroid, nutrition and weight"
+obesity,"diabetes, thyroid, nutrition and weight"
+weight management,"diabetes, thyroid, nutrition and weight"
+weight gain,"diabetes, thyroid, nutrition and weight"
+fever,general symptoms and medical advice
+loss of appetite,general symptoms and medical advice
+unexplained weight loss,general symptoms and medical advice
+fatigue,general symptoms and medical advice
+tiredness,general symptoms and medical advice
+lack of energy,general symptoms and medical advice
+night sweats,general symptoms and medical advice
+long COVID,general symptoms and medical advice
+generally feeling unwell,general symptoms and medical advice
+general medical advice,general symptoms and medical advice
+unwell child,child health and development
+child with fever,child health and development
+child with rash,child health and development
+child with cough,child health and development
+child with vomiting,child health and development
+child with diarrhoea,child health and development
+child with breathing difficulties,child health and development
+poor feeding,child health and development
+infant reflux,child health and development
+colic,child health and development
+nappy rash,child health and development
+teething,child health and development
+bedwetting,child health and development
+childhood constipation,child health and development
+developmental concerns,child health and development
+behavioural concerns,child health and development
+speech delay,child health and development
+baby check,child health and development
+school health concerns,child health and development
+head lice,child health and development
+threadworms,child health and development
+hand foot and mouth disease,child health and development
+scarlet fever,child health and development
+suspected measles,child health and development
+prescription request,prescriptions and medication
+repeat prescription,prescriptions and medication
+urgent prescription request,prescriptions and medication
+emergency medication supply,prescriptions and medication
+lost medication,prescriptions and medication
+medication review,prescriptions and medication
+medication side effects,prescriptions and medication
+medication query,prescriptions and medication
+medication change,prescriptions and medication
+incorrect prescription,prescriptions and medication
+missing prescription,prescriptions and medication
+early prescription request,prescriptions and medication
+prescription for travel,prescriptions and medication
+pharmacy change,prescriptions and medication
+medication out of stock,prescriptions and medication
+hospital medication request,prescriptions and medication
+private prescription request,prescriptions and medication
+shared care agreement,prescriptions and medication
+antibiotic request,prescriptions and medication
+pain relief request,prescriptions and medication
+inhaler request,prescriptions and medication
+contraceptive prescription,prescriptions and medication
+medical device request,prescriptions and medication
+mental health medication review,prescriptions and medication
+HRT request,prescriptions and medication
+HRT review,prescriptions and medication
+contraceptive pill request,prescriptions and medication
+weight loss medication,prescriptions and medication
+blood test request,tests and results
+blood test results,tests and results
+abnormal blood results,tests and results
+urine test request,tests and results
+urine test results,tests and results
+stool sample request,tests and results
+test results,tests and results
+scan results,tests and results
+X-ray results,tests and results
+ECG request,tests and results
+ECG results,tests and results
+blood pressure check,tests and results
+ambulatory blood pressure monitoring,tests and results
+health check,"screening, health checks and long-term condition reviews"
+NHS health check,"screening, health checks and long-term condition reviews"
+annual chronic disease review,"screening, health checks and long-term condition reviews"
+asthma review,"screening, health checks and long-term condition reviews"
+COPD review,"screening, health checks and long-term condition reviews"
+hypertension review,"screening, health checks and long-term condition reviews"
+smoking review,"screening, health checks and long-term condition reviews"
+learning disability health check,"screening, health checks and long-term condition reviews"
+dementia review,"screening, health checks and long-term condition reviews"
+frailty review,"screening, health checks and long-term condition reviews"
+blood pressure review,"screening, health checks and long-term condition reviews"
+cervical screening,"screening, health checks and long-term condition reviews"
+diabetes review,"screening, health checks and long-term condition reviews"
+childhood immunisations,vaccinations and nursing procedures
+travel vaccinations,vaccinations and nursing procedures
+flu vaccination,vaccinations and nursing procedures
+COVID vaccination,vaccinations and nursing procedures
+shingles vaccination,vaccinations and nursing procedures
+pneumococcal vaccination,vaccinations and nursing procedures
+wound dressing,vaccinations and nursing procedures
+stitch removal,vaccinations and nursing procedures
+injection appointment,vaccinations and nursing procedures
+vitamin B12 injection,vaccinations and nursing procedures
+referral request,referrals and hospital care
+referral follow-up,referrals and hospital care
+referral status,referrals and hospital care
+urgent referral request,referrals and hospital care
+private referral,referrals and hospital care
+physiotherapy referral,referrals and hospital care
+mental health referral,referrals and hospital care
+hospital appointment query,referrals and hospital care
+hospital discharge follow-up,referrals and hospital care
+hospital letter query,referrals and hospital care
+specialist advice,referrals and hospital care
+second opinion,referrals and hospital care
+care home query,"safeguarding, care homes and palliative care"
+palliative care,"safeguarding, care homes and palliative care"
+end of life care,"safeguarding, care homes and palliative care"
+safeguarding concern,"safeguarding, care homes and palliative care"
+fit note request,"fit notes, letters and medical records"
+fit note extension,"fit notes, letters and medical records"
+return to work advice,"fit notes, letters and medical records"
+medical certificate,"fit notes, letters and medical records"
+medical report,"fit notes, letters and medical records"
+supporting letter,"fit notes, letters and medical records"
+housing letter,"fit notes, letters and medical records"
+benefits letter,"fit notes, letters and medical records"
+insurance form,"fit notes, letters and medical records"
+DVLA medical,"fit notes, letters and medical records"
+occupational health query,"fit notes, letters and medical records"
+medical records request,"fit notes, letters and medical records"
+subject access request,"fit notes, letters and medical records"
+medical record correction,"fit notes, letters and medical records"
+summary care record request,"fit notes, letters and medical records"
+vaccination history,"fit notes, letters and medical records"
+immunisation record request,"fit notes, letters and medical records"
+appointment booking,"appointments, callbacks and home visits"
+appointment cancellation,"appointments, callbacks and home visits"
+appointment rescheduling,"appointments, callbacks and home visits"
+missed appointment,"appointments, callbacks and home visits"
+appointment availability,"appointments, callbacks and home visits"
+follow-up appointment,"appointments, callbacks and home visits"
+GP requested appointment,"appointments, callbacks and home visits"
+clinician callback,"appointments, callbacks and home visits"
+home visit request,"appointments, callbacks and home visits"
+new patient registration,"registration, online access and administration"
+temporary patient registration,"registration, online access and administration"
+change of address,"registration, online access and administration"
+change of contact details,"registration, online access and administration"
+change of name,"registration, online access and administration"
+NHS number request,"registration, online access and administration"
+NHS App access,"registration, online access and administration"
+online services access,"registration, online access and administration"
+proxy access request,"registration, online access and administration"
+online consultation problems,"registration, online access and administration"
+interpreter request,"registration, online access and administration"
+transport assistance,"registration, online access and administration"
+complaint,"registration, online access and administration"
+compliment,"registration, online access and administration"
+feedback,"registration, online access and administration"
+request to speak to practice manager,"registration, online access and administration"
+general administrative enquiry,"registration, online access and administration"
+other,other
+unknown,unknown

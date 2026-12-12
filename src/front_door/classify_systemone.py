@@ -1,33 +1,32 @@
 """Retrospective GP call classification through a local System One model.
 
 This is an audit aid only. It must not be used to dispatch calls or make
-clinical decisions. Run with Python 3.12, httpx, and pydantic installed.
+clinical decisions. Run with Python 3.12, httpx, pandas, and pydantic installed.
 """
 
 import argparse
-import csv
-import json
+import fcntl
 import math
 import os
 import tempfile
 import time
-from datetime import datetime
+from contextlib import contextmanager, nullcontext
 from pathlib import Path
 from typing import Any
 
+import pandas as pd
 import httpx
 from pydantic import BaseModel, ConfigDict, Field, ValidationError, field_validator
 
-from classify_gp_calls import (
-    Destination,
-    Intent,
-    Sentiment,
-    Urgency,
-)
-from primary_care_categories import PRESENTING_COMPLAINT_CATEGORIES
+if __package__:
+    from .classification_checkpoint import csv_safe, load_results, save_results
+    from . import primary_care_categories as categories
+else:
+    from classification_checkpoint import csv_safe, load_results, save_results
+    import primary_care_categories as categories
 
-INPUT_DIR = Path("transcription_week")
-OUTPUT_DIR = Path("classify_systemone_week")
+INPUT_DIR = Path("/Users/janduplessis/code/janduplessis883/front-door-data/june-transcript")
+OUTPUT_DIR = Path("/Users/janduplessis/code/janduplessis883/front-door-data/june-csv")
 BATCH_SIZE = 10
 MAX_ITEMS = None
 API_URL = "http://localhost:11434/v1/systemone"
@@ -47,11 +46,11 @@ SYSTEMONE_COLUMNS = [
 ]
 
 CHOICE_FIELDS = {
-    "presenting_complaint": list(PRESENTING_COMPLAINT_CATEGORIES),
-    "clinical_urgency": list(Urgency.__args__),
-    "appropriate_destination": list(Destination.__args__),
-    "sentiment": list(Sentiment.__args__),
-    "intent": list(Intent.__args__),
+    "presenting_complaint": categories.PRESENTING_COMPLAINTS,
+    "clinical_urgency": list(categories.Urgency.__args__),
+    "appropriate_destination": list(categories.Destination.__args__),
+    "sentiment": list(categories.Sentiment.__args__),
+    "intent": list(categories.Intent.__args__),
 }
 
 
@@ -96,8 +95,8 @@ def build_payload(transcript: str) -> dict[str, Any]:
         "state": {"case": transcript},
         "questions": {
             "presenting_complaint": _choice_question(
-                "Which single presenting complaint best describes the current reason for the call?",
-            PRESENTING_COMPLAINT_CATEGORIES,
+                categories.COMPLAINT_GUIDANCE,
+                CHOICE_FIELDS["presenting_complaint"],
             ),
             "clinical_urgency": _choice_question(
                 "Which clinical urgency best applies to this call?",
@@ -228,7 +227,7 @@ def classify_file(path: Path, client: httpx.Client) -> dict[str, Any]:
     row["review_flag"] = (
         row["status"] != "ok"
         or row["clinical_urgency"] in {"emergency", "urgent same day", "unknown"}
-        or row["presenting_complaint"] in {"other or unclear", "unknown", "safeguarding and social care"}
+        or row["presenting_complaint"] in categories.REVIEW_CATEGORIES
         or row["appropriate_destination"] in {"other", "unknown", "clinical review"}
         or abs(row["urgent_today_probability"] - 0.5) < 0.1
     )
@@ -237,10 +236,14 @@ def classify_file(path: Path, client: httpx.Client) -> dict[str, Any]:
     return row
 
 
-def csv_safe(value: Any) -> Any:
-    if isinstance(value, str) and value.lstrip().startswith(("=", "+", "-", "@")):
-        return "'" + value
-    return value
+@contextmanager
+def _output_lock(path):
+    with path.open("a") as lock:
+        try:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            raise SystemExit(f"Another classifier is writing to {path.parent}") from None
+        yield
 
 
 def _transcript_path(row: dict[str, str], transcript_dir: Path) -> Path | None:
@@ -248,6 +251,8 @@ def _transcript_path(row: dict[str, str], transcript_dir: Path) -> Path | None:
     value = (row.get("audio") or row.get("file") or row.get("filename") or "").strip()
     if not value:
         return None
+    if value.startswith("'") and csv_safe(value[1:]) == value:
+        value = value[1:]
     candidate = Path(value)
     candidates = [
         candidate if candidate.is_absolute() else transcript_dir / candidate,
@@ -259,22 +264,16 @@ def _transcript_path(row: dict[str, str], transcript_dir: Path) -> Path | None:
     return None
 
 
-def _write_csv_rows(csv_path: Path, fieldnames: list[str], rows: list[dict[str, str]]) -> None:
-    """Replace a CSV atomically after all rows have been updated."""
-    with tempfile.NamedTemporaryFile(
-        mode="w",
-        encoding="utf-8",
-        newline="",
-        dir=csv_path.parent,
-        prefix=f".{csv_path.name}.",
-        suffix=".tmp",
-        delete=False,
-    ) as temp_file:
-        temporary_path = Path(temp_file.name)
-        writer = csv.DictWriter(temp_file, fieldnames=fieldnames, extrasaction="ignore")
-        writer.writeheader()
-        writer.writerows(rows)
-    os.replace(temporary_path, csv_path)
+def _write_csv_frame(csv_path, frame):
+    with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", newline="",
+                                     dir=csv_path.parent, delete=False) as target:
+        path = Path(target.name)
+        try:
+            frame.to_csv(target, index=False)
+            target.flush()
+            os.replace(path, csv_path)
+        finally:
+            path.unlink(missing_ok=True)
 
 
 def classify_csv(
@@ -284,41 +283,44 @@ def classify_csv(
     force: bool = False,
     client: httpx.Client | None = None,
 ) -> Path:
-    """Classify transcript files named by CSV rows and update those rows in place."""
-    with csv_path.open("r", encoding="utf-8-sig", newline="") as csvfile:
-        reader = csv.DictReader(csvfile)
-        if not reader.fieldnames or "audio" not in reader.fieldnames:
+    """Update an existing CSV in place, checkpointing each batch of new IDs."""
+    if max_items is not None and max_items < 1:
+        raise ValueError("--limit must be at least 1")
+    with _output_lock(csv_path.with_name(f".{csv_path.name}.systemone.lock")):
+        frame = pd.read_csv(csv_path, dtype=str, keep_default_na=False, encoding="utf-8-sig")
+        if "audio" not in frame:
             raise ValueError("CSV must contain an audio column")
-        fieldnames = list(reader.fieldnames)
-        for name in SYSTEMONE_COLUMNS:
-            column = f"systemone_{name}"
-            if column not in fieldnames:
-                fieldnames.append(column)
-        rows = list(reader)
-
-    own_client = client is None
-    active_client = client or local_client()
-    try:
+        columns = [f"systemone_{name}" for name in SYSTEMONE_COLUMNS]
+        dirty = False
+        for column in columns:
+            if column not in frame:
+                frame[column] = ""
+                dirty = True
         processed = 0
-        for row in rows:
-            if max_items is not None and processed >= max_items:
-                break
-            if not force and row.get("systemone_status") == "ok":
-                continue
-            path = _transcript_path(row, transcript_dir)
-            if path is None:
-                result = {"status": "missing_transcript", **_empty_result(), "review_flag": True}
-            else:
-                result = classify_file(path, active_client)
-            for name in SYSTEMONE_COLUMNS:
-                row[f"systemone_{name}"] = str(result[name]) if name == "review_flag" else result[name]
-            processed += 1
-            print(f"[{processed}] {row.get('audio', '')}: {row['systemone_status']}", flush=True)
-    finally:
-        if own_client:
-            active_client.close()
-
-    _write_csv_rows(csv_path, fieldnames, rows)
+        with (local_client() if client is None else nullcontext(client)) as active_client:
+            for _, group in frame.groupby("audio", sort=False):
+                saved = group["systemone_status"].ne("")
+                if not force and saved.any():
+                    if not saved.all():
+                        frame.loc[group.index[~saved], columns] = group.loc[saved, columns].iloc[0].tolist()
+                        dirty = True
+                    continue
+                if max_items is not None and processed >= max_items:
+                    break
+                path = _transcript_path(group.iloc[0], transcript_dir)
+                if path is None:
+                    result = {"status": "missing_transcript", **_empty_result(), "review_flag": True}
+                else:
+                    result = classify_file(path, active_client)
+                frame.loc[group.index, columns] = [str(result[name]) for name in SYSTEMONE_COLUMNS]
+                processed += 1
+                dirty = True
+                if processed % BATCH_SIZE == 0:
+                    _write_csv_frame(csv_path, frame)
+                    dirty = False
+                print(f"[{processed}] {result['status']}", flush=True)
+        if dirty:
+            _write_csv_frame(csv_path, frame)
     return csv_path
 
 
@@ -327,36 +329,37 @@ def main(
     output_dir: Path = OUTPUT_DIR,
     max_items: int | None = MAX_ITEMS,
 ) -> Path:
-    files = sorted(input_dir.glob("*.txt"))
-    if max_items is not None:
-        if max_items < 1:
-            raise ValueError("--limit must be at least 1")
-        files = files[:max_items]
-    folder = output_dir / datetime.now().strftime("%Y%m%d_%H%M%S")
-    folder.mkdir(parents=True, exist_ok=False)
-    fieldnames = [
-        "audio",
-        "status",
-        *SystemOneClassification.model_fields,
-        "review_flag",
-    ]
-    with (
-        local_client() as client,
-        (folder / "classification_results.jsonl").open("x", encoding="utf-8") as jsonl,
-        (folder / "classification_results.csv").open("x", encoding="utf-8", newline="") as csvfile,
-    ):
-        writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
-        writer.writeheader()
-        for index, path in enumerate(files, 1):
-            row = classify_file(path, client)
-            jsonl.write(json.dumps(row, ensure_ascii=False) + "\n")
-            writer.writerow({key: csv_safe(value) for key, value in row.items() if key in fieldnames})
-            print(f"[{index}/{len(files)}] {row['status']}", flush=True)
-            if index % BATCH_SIZE == 0:
-                jsonl.flush()
-                csvfile.flush()
-            if index < len(files) and row["status"] != "skipped_empty":
-                time.sleep(0.2)
+    if max_items is not None and max_items < 1:
+        raise ValueError("--limit must be at least 1")
+    # Both classifiers default to the same parent directory.
+    folder = output_dir / "systemone"
+    folder.mkdir(mode=0o700, parents=True, exist_ok=True)
+    columns = ["audio", *SYSTEMONE_COLUMNS]
+    with _output_lock(folder / ".classification.lock"):
+        records = []
+        legacy_pattern = "[0-9]" * 8 + "_" + "[0-9]" * 6
+        for legacy in sorted(output_dir.glob(legacy_pattern)):
+            records.extend(row for row in load_results(legacy) if "urgent_today" in row)
+        records.extend(load_results(folder))
+        frame = pd.DataFrame.from_records(records, columns=[*columns, "raw_response"])
+        frame = frame.drop_duplicates("audio", keep="last")
+        completed = set(frame["audio"])
+        pending = [path for path in sorted(input_dir.glob("*.txt")) if path.stem not in completed][:max_items]
+        save_results(frame, folder, columns)
+        print(f"Processing {len(pending)} new files. Output: {folder}", flush=True)
+        if pending:
+            with local_client() as client:
+                for start in range(0, len(pending), BATCH_SIZE):
+                    rows = []
+                    for index, path in enumerate(pending[start:start + BATCH_SIZE], start + 1):
+                        row = classify_file(path, client)
+                        rows.append(row)
+                        print(f"[{index}/{len(pending)}] {row['status']}", flush=True)
+                        if index < len(pending) and row["status"] != "skipped_empty":
+                            time.sleep(0.2)
+                    batch = pd.DataFrame.from_records(rows, columns=frame.columns)
+                    frame = pd.concat([frame, batch], ignore_index=True) if len(frame) else batch
+                    save_results(frame, folder, columns)
     return folder
 
 
@@ -369,7 +372,7 @@ if __name__ == "__main__":
     parser.add_argument("--url", default=API_URL, help=f"System One endpoint (default: {API_URL})")
     parser.add_argument("--model", default=MODEL, help=f"System One model (default: {MODEL})")
     parser.add_argument("--api-key", default=API_KEY, help="Optional System One bearer token")
-    parser.add_argument("--force", action="store_true", help="Reclassify rows already marked systemone_status=ok")
+    parser.add_argument("--force", action="store_true", help="Reclassify IDs with a saved System One status")
     args = parser.parse_args()
     API_URL = args.url
     MODEL = args.model

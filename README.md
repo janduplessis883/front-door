@@ -16,10 +16,18 @@
 
 The current workflow produces retrospective classifications. Demand forecasting and evaluation of signposting opportunities are downstream analysis goals. A suggested destination is a model judgement for audit and needs staff review before it can inform practice policy.
 
+## Reasons for contact
+
+Both classifiers use the same 26 categories for `presenting_complaint`. The [lookup table](src/front_door/complaint_categories.csv) maps the 415 original terms to these categories. In older exports, join the detailed label to the `complaint` column to get its `category`. Keep the original label for more detailed analysis.
+
+Classify the reason for contact. A patient asking to see someone about a cough counts towards respiratory demand. A patient chasing an inhaler prescription counts towards prescriptions. Use the appointments category for booking logistics or when the caller gives no further reason. The LLM also records the specific issue in `topic`. Urgency and suggested destination are separate fields.
+
+Use `other` when the caller gives a clear reason outside the list and `unknown` when the reason cannot be established. Check `status` before counting unknowns because failed classifications also use that label.
+
 ## Working locally
 
 The project uses Python 3.12 and `uv`. From the repository root, run `uv sync` to install the declared notebook dependencies and `uv run jupyter notebook` to open the notebooks. Set input and output paths to your local data folders before running any cells.
 
-The audio notebooks also import `librosa`, `soundfile`, `numpy` and OpenAI Whisper. The classifiers require `httpx` and `pydantic`, and the LLM classifier uses the `openai` Python client to reach a model served on the same machine. Running the classifiers from a fresh checkout also requires the project's shared `primary_care_categories` module and, for JEV, `classify_gp_calls`. These modules are absent from this checkout. See the [System One setup notes](src/front_door/README_systemone.md) for local model configuration.
+The audio notebooks also import `librosa`, `soundfile`, `numpy` and OpenAI Whisper. The classifiers require `httpx` and `pydantic`, and the LLM classifier uses the `openai` Python client to reach a model served on the same machine. See the [System One setup notes](src/front_door/README_systemone.md) for local model configuration.
 
 Keep patient data outside the Git working tree, including transcript filenames, CSV exports and saved notebook outputs that may contain identifying details.

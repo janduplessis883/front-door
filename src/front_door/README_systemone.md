@@ -19,12 +19,12 @@ python classify_systemone.py \
   --limit 1
 ```
 
-Each run creates a timestamped output directory containing:
+Results are saved under `<output>/systemone/` after every 10 new transcripts and after the final partial batch. Reruns also pick up saved IDs from earlier timestamped System One runs in the output directory. The two output files are
 
 - `classification_results.jsonl`: flattened fields plus the raw System One response
 - `classification_results.csv`: scalar fields suitable for spreadsheet review
 
-The classifier asks for the same categorical labels as `classify_gp_calls.py` and also asks the Noul question **“Is this urgent for today?”**. The raw Noul probability is saved as `urgent_today_probability`; `urgent_today` is `True` when that probability is at least `0.5`. Boundary and high-risk cases are marked with `review_flag` for human audit.
+The classifier uses the same [26 categories](complaint_categories.csv) as `classify_llm.py` and also asks the Noul question **“Is this urgent for today?”**. It saves the raw Noul probability as `urgent_today_probability` and sets `urgent_today` to `True` when that probability is at least `0.5`. Boundary and high-risk cases are marked with `review_flag` for human audit.
 
 This tool is for retrospective analysis only. It does not dispatch calls, triage patients, provide medical advice, or replace clinician review.
 
@@ -38,7 +38,7 @@ python classify_systemone.py \
   --input transcription_week
 ```
 
-The matching transcript is `<audio>.txt`. Existing columns are preserved and the corresponding row receives `systemone_status`, `systemone_presenting_complaint`, `systemone_clinical_urgency`, `systemone_appropriate_destination`, `systemone_sentiment`, `systemone_intent`, `systemone_urgent_today`, `systemone_urgent_today_probability`, and `systemone_review_flag`. Completed rows are skipped on reruns; pass `--force` to reclassify them.
+The matching transcript is `<audio>.txt`. Existing columns are preserved and the corresponding row receives `systemone_status`, `systemone_presenting_complaint`, `systemone_clinical_urgency`, `systemone_appropriate_destination`, `systemone_sentiment`, `systemone_intent`, `systemone_urgent_today`, `systemone_urgent_today_probability`, and `systemone_review_flag`. In this mode, the CSV is saved every 10 processed IDs and at completion. Any saved System One status, including an error, skips that ID on restart. Pass `--force` to reclassify saved IDs.
 
 ## BioJev compatibility server
 
