@@ -547,12 +547,12 @@ def report_review_metrics(out: pd.DataFrame):
 
 def render_dashboard(show_systemone: bool, june: pd.DataFrame, nov: pd.DataFrame, uploaded: dict):
     # --- Classifier comparisons ---
-    metric_data = []
+    metric_data = {}
     for title, llm_col, sys_col in METRICS:
         counts = {m: paired_counts(f, llm_col, sys_col) for m, f in [("June", june), ("November", nov)]}
-        metric_data.append((title, counts, metric_order(counts, show_systemone)))
+        metric_data[title] = counts, metric_order(counts, show_systemone)
 
-    for title, counts, order in metric_data:
+    for title, (counts, order) in metric_data.items():
         with st.container(border=True):
             st.subheader(title)
             st.caption(
@@ -566,47 +566,51 @@ def render_dashboard(show_systemone: bool, june: pd.DataFrame, nov: pd.DataFrame
                 alt=f"{title}: calls per category, June vs November, LLM"
                 + (" vs System One" if show_systemone else ""),
             )
-            if title in {"Presenting complaint", "Appropriate destination"}:
+            if title == "Presenting complaint":
                 with st.expander("LLM data — June vs November", icon=":material/data_table:"):
-                    if title == "Appropriate destination":
-                        june_file = uploaded.get("June 2026")
-                        nov_file = uploaded.get("November 2026")
-                        if june_file is not None or nov_file is not None:
-                            df = build_destination_table(counts, order, june_file, nov_file)
-                        else:
-                            df = load_destination_table()
-                    else:
-                        df = pd.DataFrame(
-                            {
-                                "Category": order,
-                                "June LLM": counts["June"]["LLM"].reindex(order, fill_value=0).tolist(),
-                                "November LLM": counts["November"]["LLM"].reindex(order, fill_value=0).tolist(),
-                            }
-                        )
-                    if title == "Appropriate destination":
-                        st.dataframe(df.style.map(highlight_negative), alt="Appropriate destination data, June vs November")
-                    else:
-                        st.dataframe(df, alt=f"{title} LLM data, June vs November")
-                    if title == "Appropriate destination":
-                        chart_df = df.dropna(subset=["June True Apps", "June LLM"])
-                        if not chart_df.empty:
-                            st.echarts_chart(
-                                {
-                                    "tooltip": {"trigger": "axis", "axisPointer": {"type": "shadow"}},
-                                    "legend": {"top": 0, "left": "center", "type": "scroll"},
-                                    "grid": {"left": "18%", "right": "6%", "top": 56, "bottom": 40},
-                                    "xAxis": {"type": "value", "name": "Calls", "nameLocation": "middle", "nameGap": 30},
-                                    "yAxis": {"type": "category", "inverse": True, "data": chart_df["LLM Classification"].tolist()},
-                                    "series": [
-                                        {"name": "June LLM", "type": "bar", "data": chart_df["June LLM"].tolist()},
-                                        {"name": "June True Apps", "type": "bar", "data": chart_df["June True Apps"].tolist()},
-                                        {"name": "Nov LLM", "type": "bar", "data": chart_df["Nov LLM"].tolist()},
-                                        {"name": "Nov True Apps", "type": "bar", "data": chart_df["Nov True Apps"].tolist()},
-                                    ],
-                                },
-                                height=50 + 40 * len(chart_df),
-                                alt="Appropriate destination: June/November LLM vs True Appointments per category",
-                            )
+                    df = pd.DataFrame(
+                        {
+                            "Category": order,
+                            "June LLM": counts["June"]["LLM"].reindex(order, fill_value=0).tolist(),
+                            "November LLM": counts["November"]["LLM"].reindex(order, fill_value=0).tolist(),
+                        }
+                    )
+                    st.dataframe(df, alt=f"{title} LLM data, June vs November")
+
+    with st.expander("Demand / Actual Appointment Analysis", icon=":material/data_table:"):
+        counts, order = metric_data["Appropriate destination"]
+        june_file = uploaded.get("June 2026")
+        nov_file = uploaded.get("November 2026")
+        if june_file is not None or nov_file is not None:
+            df = build_destination_table(counts, order, june_file, nov_file)
+        else:
+            df = load_destination_table()
+        appointment_table = df.rename(columns={
+            "June LLM": "June Demand",
+            "June True Apps": "June Actual Appointments",
+            "Nov LLM": "Nov Demand",
+            "Nov True Apps": "Nov Actual Appointments",
+        })
+        st.dataframe(appointment_table.style.map(highlight_negative), alt="Appropriate destination data, June vs November")
+        chart_df = df.dropna(subset=["June True Apps", "June LLM"])
+        if not chart_df.empty:
+            st.echarts_chart(
+                {
+                    "tooltip": {"trigger": "axis", "axisPointer": {"type": "shadow"}},
+                    "legend": {"top": 0, "left": "center", "type": "scroll"},
+                    "grid": {"left": "18%", "right": "6%", "top": 56, "bottom": 40},
+                    "xAxis": {"type": "value", "name": "Calls", "nameLocation": "middle", "nameGap": 30},
+                    "yAxis": {"type": "category", "inverse": True, "data": chart_df["LLM Classification"].tolist()},
+                    "series": [
+                        {"name": "June LLM", "type": "bar", "data": chart_df["June LLM"].tolist()},
+                        {"name": "June True Apps", "type": "bar", "data": chart_df["June True Apps"].tolist()},
+                        {"name": "Nov LLM", "type": "bar", "data": chart_df["Nov LLM"].tolist()},
+                        {"name": "Nov True Apps", "type": "bar", "data": chart_df["Nov True Apps"].tolist()},
+                    ],
+                },
+                height=50 + 40 * len(chart_df),
+                alt="Appropriate destination: June/November LLM vs True Appointments per category",
+            )
 
     # --- Confidence ---
     with st.expander("Confidence", icon=":material/monitoring:"):

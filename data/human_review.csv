@@ -1,0 +1,20 @@
+month,audio,presenting_complaint,presenting_complaint_correct,presenting_complaint_actual,clinical_urgency,clinical_urgency_correct,clinical_urgency_actual,appropriate_destination,appropriate_destination_correct,appropriate_destination_actual,intent,intent_correct,intent_actual
+Nov,20261117_150119_447990777268_442078350400_I_13,prescriptions and medication,True,prescriptions and medication,routine,True,routine,prescription team,True,prescription team,request,True,request
+Nov,20261116_123219_800_211_I_33,unknown,True,unknown,unknown,True,unknown,reception,True,reception,unknown,True,unknown
+Nov,20261117_143223_447710436719_442038731596_I_7,"gynaecology, menopause and breast health",True,"gynaecology, menopause and breast health",urgent same day,True,urgent same day,duty GP,True,duty GP,request,True,request
+Nov,20261116_143553_447503180797_442038731603_I_8,neurological symptoms,True,neurological symptoms,urgent same day,True,urgent same day,duty GP,True,duty GP,request,True,request
+Nov,20261118_104700_447778392410_201_O_36,child health and development,True,child health and development,urgent same day,True,urgent same day,duty GP,True,duty GP,request,True,request
+Nov,20261116_155844_447902015790_442038731596_I_28,tests and results,True,tests and results,routine,True,routine,clinical review,True,clinical review,request,True,request
+Nov,20261118_102529_447786558276_201_O_22,"skin, allergies and wounds",True,"skin, allergies and wounds",urgent same day,True,urgent same day,duty GP,True,duty GP,request,True,request
+Nov,20261116_113010_447730928390_227_I_24,"mental health, neurodevelopment and substance use",True,"mental health, neurodevelopment and substance use",urgent same day,True,urgent same day,mental health team,False,duty GP,request,True,request
+Nov,20261117_144149_447826289288_442078350400_I_6,"ear, nose, throat and dental problems",True,"ear, nose, throat and dental problems",routine,True,routine,duty GP,False,routine GP,request,True,request
+Nov,20261117_115439_447968733750_442078350400_I_48,referrals and hospital care,True,referrals and hospital care,routine,True,routine,referrals team,True,referrals team,request,True,request
+Nov,20261116_150849_447725985100_205_O_86,"mental health, neurodevelopment and substance use",True,"mental health, neurodevelopment and substance use",routine,True,routine,clinical pharmacist,True,clinical pharmacist,request,True,request
+Nov,20261116_142115_447585919213_442038731596_I_70,"contraception, fertility and maternity care",True,"contraception, fertility and maternity care",routine,True,routine,midwifery,False,routine GP,request,True,request
+Nov,20261116_100955_447900571736_442078350400_I_9,prescriptions and medication,True,prescriptions and medication,routine,True,routine,prescription team,True,prescription team,request,True,request
+Nov,20261118_115156_447902847783_442038731596_I_81,"gynaecology, menopause and breast health",True,"gynaecology, menopause and breast health",routine,True,routine,duty GP,False,routine GP,request,True,request
+Nov,20261116_113302_447341986899_229_O_56,eyes and vision,True,eyes and vision,routine,True,routine,optometrist,True,optometrist,request,True,request
+Nov,20261118_083204_447747872494_442078350400_I_35,musculoskeletal problems and injuries,True,musculoskeletal problems and injuries,urgent same day,True,urgent same day,duty GP,True,duty GP,request,True,request
+Nov,20261117_153224_447774491173_207_O_76,general symptoms and medical advice,False,tests and results,routine,True,routine,clinical review,False,healthcare assistant,request,True,request
+Nov,20261118_090046_447542447372_442038731603_I_5,"screening, health checks and long-term condition reviews",True,"screening, health checks and long-term condition reviews",routine,True,routine,routine GP,True,routine GP,request,True,request
+Nov,20261117_083442_447825861992_442078350400_I_40,digestive and bowel problems,True,digestive and bowel problems,urgent same day,True,urgent same day,duty GP,True,duty GP,request,True,request
