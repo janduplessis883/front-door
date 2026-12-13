@@ -423,6 +423,42 @@ def render_human_review():
     st.divider()
     if prev is not None and all(f"{f}_correct" in prev.columns for f, _ in REVIEW_FIELDS):
         report_review_metrics(prev)
+        render_review_roc(prev, manifest)
+
+
+def render_review_roc(reviews: pd.DataFrame, manifest: pd.DataFrame):
+    st.subheader("Can confidence identify calls needing correction?")
+    st.caption("Each point represents a confidence cutoff. Calls at or below it are flagged for review.")
+    keys = ["month", "audio"]
+    flags = [f"{field}_correct" for field, _ in REVIEW_FIELDS]
+    scored = reviews.drop_duplicates(keys, keep="last").merge(
+        manifest[keys + ["confidence"]], on=keys, how="left", validate="one_to_one"
+    )
+    scored["confidence"] = pd.to_numeric(scored["confidence"], errors="coerce")
+    scored = scored[scored["confidence"].between(0, 1)].dropna(subset=flags)
+    needs_fix = ~scored[flags].all(axis=1)
+    positives = int(needs_fix.sum())
+    negatives = len(scored) - positives
+    st.caption(f"Scored reviews: {positives} needing correction and {negatives} fully correct.")
+    if not positives or not negatives:
+        st.info("The ROC curve needs at least one fully correct review and one review with a correction, each with a valid confidence score.")
+        return
+
+    counts = needs_fix.groupby(scored["confidence"], sort=True).agg(["sum", "count"])
+    tpr = counts["sum"].cumsum() / positives
+    fpr = (counts["count"] - counts["sum"]).cumsum() / negatives
+    points = [[0.0, 0.0], *map(list, zip(fpr, tpr))]
+    auc = sum((x2 - x1) * (y1 + y2) / 2 for (x1, y1), (x2, y2) in zip(points, points[1:]))
+    st.metric("ROC AUC for detecting review errors", f"{auc:.3f}")
+    st.echarts_chart({
+        "grid": {"left": 75, "bottom": 65},
+        "xAxis": {"type": "value", "min": 0, "max": 1, "name": "False positive rate", "nameLocation": "middle", "nameGap": 35},
+        "yAxis": {"type": "value", "min": 0, "max": 1, "name": "True positive rate", "nameLocation": "middle", "nameGap": 40},
+        "series": [
+            {"type": "line", "data": [[0, 0], [1, 1]], "symbol": "none", "lineStyle": {"type": "dashed", "color": "#888"}},
+            {"type": "line", "data": points, "symbolSize": 5},
+        ],
+    }, height=350, alt=f"ROC curve for detecting transcripts needing correction, AUC {auc:.3f}. The dashed diagonal represents chance ranking.")
 
 
 def report_review_metrics(out: pd.DataFrame):
@@ -639,6 +675,30 @@ def render_method():
 - **Pre-processed**: `.mp3` → `.wav` at 16 kHz mono (librosa), DC offset removed, silence trimmed (`top_db=30`), peak-normalized to 0.95 and written as PCM_16 (`Pre-process Audio Files.ipynb`).
 - **Transcribed**: OpenAI Whisper, `turbo` model, English, `task="transcribe"` (`Transcribe.ipynb`) — one `.txt` and `.json` per recording, plus `transcriptions.csv`.
 - **Summarized and classified**: each transcript is summarized and classified by the LLM classifier (`classify_llm.py`, model `Inkling-2-Mini-4bit`, served on the same machine) into topic, presenting complaint (26 categories), clinical urgency, appropriate destination, sentiment, intent, confidence and review flag. The same transcripts are classified by System One (BioJev System One, via the local FastAPI endpoint) into the same 26 categories plus the Noul question **"Is this urgent for today?"** (`urgent_today_probability`, `urgent_today` at ≥ 0.5, `review_flag`). Outputs: `classification_results.csv` and `classification_results.jsonl` per batch.
+
+## Interpreting the human review metrics
+
+The scores measure agreement between the LLM and the reviewer on submitted transcripts from both months. Each transcript contributes one judgement for presenting complaint, clinical urgency, appropriate destination and intent. Submitting all four boxes ticked counts as agreement on all four fields. Editing a saved review replaces its earlier judgements.
+
+**Accuracy** is the fraction of reviewed transcripts where the reviewer accepted the model’s label for a given field. An urgency accuracy of 0.90 means the reviewer agreed with 90% of the urgency labels. The field summary shows the same value for precision and recall because it pools counts across all labels (micro-averaging). With one predicted label and one reference label per call, each mistake contributes one false positive and one false negative.
+
+The per-class table shows which labels account for those mistakes. For example, consider how the scores apply to the **prescription team** destination.
+
+| Metric | How to read it |
+| --- | --- |
+| Precision | Of the calls the model assigned to the prescription team, what fraction belonged there? Divide correct assignments (TP) by all assignments to the team (TP + FP). Low precision means many calls assigned to the team belonged elsewhere. |
+| Recall | Of the calls the reviewer assigned to the prescription team, what fraction did the model identify? Divide correct assignments (TP) by all calls that belonged to the team (TP + FN). Low recall means the model missed many of the team’s calls. |
+| F1 | The harmonic mean of precision and recall. A high F1 requires both to be high. Use the individual scores to see whether incorrect assignments or missed calls lowered it. |
+
+Read each score alongside its counts. For example, finding 4 of 5 calls and finding 80 of 100 both give 0.80 recall, but one additional missed call has a much larger effect on the smaller sample. A blank means the app could not calculate the score with its formula. F1 is also blank when precision and recall are both zero.
+
+**The confusion matrix** shows call counts for the selected field. Rows are the reviewer’s labels and columns are the model’s predictions. Diagonal cells count agreements. To investigate missed prescription-team calls, read across the prescription-team row. Its off-diagonal cells show where the model assigned those calls instead.
+
+### Using confidence to prioritise reviews
+
+The ROC curve shows how well lower LLM confidence identifies a transcript with at least one reviewer correction. Moving the confidence cutoff changes both the fraction of calls needing correction that are flagged (true positive rate) and the fraction of fully correct calls that are also flagged (false positive rate). Points closer to the top left catch more errors for fewer unnecessary checks.
+
+The area under the curve (AUC) measures ranking across all cutoffs. An AUC of 0.80 means that, in 80% of comparisons between a call needing correction and a fully correct call, the confidence scores put the call needing correction first, counting ties as half a success. The dashed diagonal corresponds to chance ranking (AUC 0.50). Values below 0.50 indicate that lower-confidence calls tended to be correct more often in those pairwise comparisons. Check the counts above the chart, especially when few reviewed calls needed correction.
 
 ## Critique of the implementation
 
