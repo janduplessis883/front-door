@@ -5,9 +5,9 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-BASE = Path("/Users/janduplessis/code/janduplessis883/front-door-data")
-JUNE_CSV = BASE / "june-csv" / "classification_results.csv"
-NOV_CSV = BASE / "nov-csv" / "classification_results.csv"
+BASE = Path("/Users/janduplessis/code/janduplessis883/front-door/data/")
+JUNE_CSV = BASE / "june-csv" / "jun_classification_results.csv"
+NOV_CSV = BASE / "nov-csv" / "nov_classification_results.csv"
 
 MONTHS = ["June", "November"]
 
