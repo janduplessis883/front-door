@@ -5,9 +5,9 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-BASE = Path("/Users/janduplessis/code/janduplessis883/front-door/data/")
-JUNE_CSV = BASE / "june-csv" / "jun_classification_results.csv"
-NOV_CSV = BASE / "nov-csv" / "nov_classification_results.csv"
+DATA_DIR = Path(__file__).with_name("data")
+JUNE_CSV = DATA_DIR / "jun_classification_results.csv"
+NOV_CSV = DATA_DIR / "nov_classification_results.csv"
 
 MONTHS = ["June", "November"]
 
@@ -262,7 +262,7 @@ def main():
 
     with st.sidebar:
         st.header(":material/settings: Settings")
-        st.image('images/logo.png')
+        st.image('images/frontdoorlogo.png')
         show_systemone = st.toggle("Show System One data", value=False)
         st.divider()
         st.subheader("Appointment data")
