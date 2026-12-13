@@ -719,8 +719,8 @@ def main():
 
     st.title(":material/local_hospital: Front-Door")
     st.caption(
-        "Classifier results for June and November 2026 GP surgery calls, "
-        "compared across the LLM classifier and System One (BioJev System One)."
+        "**Front-Door Surgery Demand Analysis** analyses recorded GP surgery telephone calls to help practices predict incoming demand and identify opportunities to signpost patients."
+        " Transcription and model inference run on the practice computer. Recordings, transcripts and call-level results stay on that computer or a locally attached drive."
     )
 
     with st.sidebar:
