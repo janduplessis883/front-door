@@ -349,9 +349,11 @@ def render_human_review():
 
     saved = {}
     corrected = {}
+    reviewed = set()
     prev = load_reviews()
     if prev is not None and all(f"{f}_correct" in prev.columns for f, _ in REVIEW_FIELDS):
         for _, r in prev.iterrows():
+            reviewed.add((r["month"], r["audio"]))
             for field, _ in REVIEW_FIELDS:
                 saved[(r["month"], r["audio"], field)] = bool(r[f"{field}_correct"])
                 actual = r.get(f"{field}_actual")
@@ -369,7 +371,7 @@ def render_human_review():
 
     month = st.segmented_control("Month", ["June", "Nov"], default="June", key="hr_month")
     sub = manifest[manifest["month"] == month] if month else manifest
-    st.caption("Classifications are correct by default — untick any that are wrong, then submit.")
+    st.caption("Submit each transcript to confirm all classifications are correct, or untick a classification and select its correction before submitting.")
     for n, (_, row) in enumerate(sub.iterrows(), start=1):
         m, audio = row["month"], row["audio"]
         header = (
@@ -403,7 +405,7 @@ def render_human_review():
                         missing_correction = True
                     st.divider()
             retry_key = f"hr_retry_{m}_{audio}"
-            if changed or st.session_state.get(retry_key):
+            if (m, audio) not in reviewed or changed or st.session_state.get(retry_key):
                 submit = st.empty()
                 if submit.button("Submit review", key=f"hr_submit_{m}_{audio}", type="primary", icon=":material/cloud_upload:"):
                     if missing_correction:
