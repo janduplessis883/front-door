@@ -1,0 +1,192 @@
+{
+  "text": " Isabel. Can't take your call right now. Just leave your message after the tone. When you're done, press hash or just hang up. Hi, Isabel. It's Dr Barnard from Stanhope just calling about our appointment today. If you get this, then give us a call back. Thank you.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.52,
+      "text": " Isabel.",
+      "tokens": [
+        50365,
+        1119,
+        18657,
+        13,
+        50391
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23468638040933265,
+      "compression_ratio": 1.4216216216216215,
+      "no_speech_prob": 5.211230752477647e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.18,
+      "end": 2.7600000000000002,
+      "text": " Can't take your call right now.",
+      "tokens": [
+        50424,
+        1664,
+        380,
+        747,
+        428,
+        818,
+        558,
+        586,
+        13,
+        50503
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23468638040933265,
+      "compression_ratio": 1.4216216216216215,
+      "no_speech_prob": 5.211230752477647e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 3.24,
+      "end": 4.8,
+      "text": " Just leave your message after the tone.",
+      "tokens": [
+        50527,
+        1449,
+        1856,
+        428,
+        3636,
+        934,
+        264,
+        8027,
+        13,
+        50605
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23468638040933265,
+      "compression_ratio": 1.4216216216216215,
+      "no_speech_prob": 5.211230752477647e-12
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 5.5,
+      "end": 7.88,
+      "text": " When you're done, press hash or just hang up.",
+      "tokens": [
+        50640,
+        1133,
+        291,
+        434,
+        1096,
+        11,
+        1886,
+        22019,
+        420,
+        445,
+        3967,
+        493,
+        13,
+        50759
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23468638040933265,
+      "compression_ratio": 1.4216216216216215,
+      "no_speech_prob": 5.211230752477647e-12
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 9.86,
+      "end": 10.72,
+      "text": " Hi, Isabel.",
+      "tokens": [
+        50858,
+        2421,
+        11,
+        1119,
+        18657,
+        13,
+        50901
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23468638040933265,
+      "compression_ratio": 1.4216216216216215,
+      "no_speech_prob": 5.211230752477647e-12
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 10.86,
+      "end": 14.780000000000001,
+      "text": " It's Dr Barnard from Stanhope just calling about our appointment today.",
+      "tokens": [
+        50908,
+        467,
+        311,
+        2491,
+        21605,
+        515,
+        490,
+        10061,
+        47485,
+        445,
+        5141,
+        466,
+        527,
+        13653,
+        965,
+        13,
+        51104
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23468638040933265,
+      "compression_ratio": 1.4216216216216215,
+      "no_speech_prob": 5.211230752477647e-12
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 16.0,
+      "end": 18.5,
+      "text": " If you get this, then give us a call back.",
+      "tokens": [
+        51165,
+        759,
+        291,
+        483,
+        341,
+        11,
+        550,
+        976,
+        505,
+        257,
+        818,
+        646,
+        13,
+        51290
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23468638040933265,
+      "compression_ratio": 1.4216216216216215,
+      "no_speech_prob": 5.211230752477647e-12
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 18.68,
+      "end": 19.06,
+      "text": " Thank you.",
+      "tokens": [
+        51299,
+        1044,
+        291,
+        13,
+        51318
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23468638040933265,
+      "compression_ratio": 1.4216216216216215,
+      "no_speech_prob": 5.211230752477647e-12
+    }
+  ],
+  "language": "en"
+}

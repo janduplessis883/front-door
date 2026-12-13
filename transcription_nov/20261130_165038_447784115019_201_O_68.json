@@ -1,0 +1,370 @@
+{
+  "text": " Vodafone voicemail service for 07784-115019. Please leave a message after the tone. When you finish recording, please hang up or press the hash key for more options. Hi, it's Dr. Cantley. I'm just calling from Stanhope, leaving a message from staff. Sorry that I missed you. Please do give us a call back. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 7.0200000000000005,
+      "text": " Vodafone voicemail service for 07784-115019.",
+      "tokens": [
+        50365,
+        691,
+        378,
+        2792,
+        546,
+        1650,
+        46343,
+        864,
+        2643,
+        337,
+        1958,
+        17512,
+        25494,
+        12,
+        5348,
+        2803,
+        3405,
+        13,
+        50716
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22198537055482256,
+      "compression_ratio": 1.3990825688073394,
+      "no_speech_prob": 4.078602039436774e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 7.66,
+      "end": 9.82,
+      "text": " Please leave a message after the tone.",
+      "tokens": [
+        50748,
+        2555,
+        1856,
+        257,
+        3636,
+        934,
+        264,
+        8027,
+        13,
+        50856
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22198537055482256,
+      "compression_ratio": 1.3990825688073394,
+      "no_speech_prob": 4.078602039436774e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 10.46,
+      "end": 14.88,
+      "text": " When you finish recording, please hang up or press the hash key for more options.",
+      "tokens": [
+        50888,
+        1133,
+        291,
+        2413,
+        6613,
+        11,
+        1767,
+        3967,
+        493,
+        420,
+        1886,
+        264,
+        22019,
+        2141,
+        337,
+        544,
+        3956,
+        13,
+        51109
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22198537055482256,
+      "compression_ratio": 1.3990825688073394,
+      "no_speech_prob": 4.078602039436774e-12
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 16.2,
+      "end": 17.62,
+      "text": " Hi, it's Dr. Cantley.",
+      "tokens": [
+        51175,
+        2421,
+        11,
+        309,
+        311,
+        2491,
+        13,
+        26697,
+        3420,
+        13,
+        51246
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22198537055482256,
+      "compression_ratio": 1.3990825688073394,
+      "no_speech_prob": 4.078602039436774e-12
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 17.86,
+      "end": 20.88,
+      "text": " I'm just calling from Stanhope, leaving a message from staff.",
+      "tokens": [
+        51258,
+        286,
+        478,
+        445,
+        5141,
+        490,
+        10061,
+        47485,
+        11,
+        5012,
+        257,
+        3636,
+        490,
+        3525,
+        13,
+        51409
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22198537055482256,
+      "compression_ratio": 1.3990825688073394,
+      "no_speech_prob": 4.078602039436774e-12
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 20.88,
+      "end": 22.16,
+      "text": " Sorry that I missed you.",
+      "tokens": [
+        51409,
+        4919,
+        300,
+        286,
+        6721,
+        291,
+        13,
+        51473
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22198537055482256,
+      "compression_ratio": 1.3990825688073394,
+      "no_speech_prob": 4.078602039436774e-12
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 22.240000000000002,
+      "end": 23.42,
+      "text": " Please do give us a call back.",
+      "tokens": [
+        51477,
+        2555,
+        360,
+        976,
+        505,
+        257,
+        818,
+        646,
+        13,
+        51536
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22198537055482256,
+      "compression_ratio": 1.3990825688073394,
+      "no_speech_prob": 4.078602039436774e-12
+    },
+    {
+      "id": 7,
+      "seek": 3000,
+      "start": 30.0,
+      "end": 59.980000000000004,
+      "text": " Thank you.",
+      "tokens": [
+        50365,
+        1044,
+        291,
+        13,
+        51864
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6517738103866577,
+      "compression_ratio": 0.5555555555555556,
+      "no_speech_prob": 4.254013374199728e-12
+    },
+    {
+      "id": 8,
+      "seek": 6000,
+      "start": 60.0,
+      "end": 88.32,
+      "text": " Thank you.",
+      "tokens": [
+        50365,
+        1044,
+        291,
+        13,
+        51781
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2061076561609904,
+      "compression_ratio": 0.5555555555555556,
+      "no_speech_prob": 4.051661350173985e-12
+    },
+    {
+      "id": 9,
+      "seek": 9000,
+      "start": 90.0,
+      "end": 92.0,
+      "text": " Thank you.",
+      "tokens": [
+        50365,
+        1044,
+        291,
+        13,
+        50465
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5443229675292969,
+      "compression_ratio": 0.5555555555555556,
+      "no_speech_prob": 5.622455626075329e-12
+    },
+    {
+      "id": 10,
+      "seek": 12000,
+      "start": 120.0,
+      "end": 122.0,
+      "text": " Thank you.",
+      "tokens": [
+        50365,
+        1044,
+        291,
+        13,
+        50465
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.29159573713938397,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 6.421618011648311e-12
+    },
+    {
+      "id": 11,
+      "seek": 12000,
+      "start": 122.0,
+      "end": 126.0,
+      "text": " Thank you.",
+      "tokens": [
+        50465,
+        1044,
+        291,
+        13,
+        50665
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.29159573713938397,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 6.421618011648311e-12
+    },
+    {
+      "id": 12,
+      "seek": 12600,
+      "start": 126.0,
+      "end": 128.0,
+      "text": " Thank you.",
+      "tokens": [
+        50365,
+        1044,
+        291,
+        13,
+        50465
+      ],
+      "temperature": 0.6,
+      "avg_logprob": -0.19960797916759143,
+      "compression_ratio": 1.9545454545454546,
+      "no_speech_prob": 8.016779080854963e-12
+    },
+    {
+      "id": 13,
+      "seek": 12600,
+      "start": 128.0,
+      "end": 130.0,
+      "text": " Thank you.",
+      "tokens": [
+        50465,
+        1044,
+        291,
+        13,
+        50565
+      ],
+      "temperature": 0.6,
+      "avg_logprob": -0.19960797916759143,
+      "compression_ratio": 1.9545454545454546,
+      "no_speech_prob": 8.016779080854963e-12
+    },
+    {
+      "id": 14,
+      "seek": 12600,
+      "start": 130.0,
+      "end": 132.0,
+      "text": " Thank you.",
+      "tokens": [
+        50565,
+        1044,
+        291,
+        13,
+        50665
+      ],
+      "temperature": 0.6,
+      "avg_logprob": -0.19960797916759143,
+      "compression_ratio": 1.9545454545454546,
+      "no_speech_prob": 8.016779080854963e-12
+    },
+    {
+      "id": 15,
+      "seek": 12600,
+      "start": 132.0,
+      "end": 134.0,
+      "text": " Thank you.",
+      "tokens": [
+        50665,
+        1044,
+        291,
+        13,
+        50765
+      ],
+      "temperature": 0.6,
+      "avg_logprob": -0.19960797916759143,
+      "compression_ratio": 1.9545454545454546,
+      "no_speech_prob": 8.016779080854963e-12
+    },
+    {
+      "id": 16,
+      "seek": 13400,
+      "start": 134.0,
+      "end": 163.98,
+      "text": " Thank you.",
+      "tokens": [
+        50365,
+        1044,
+        291,
+        13,
+        51864
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1925117572148641,
+      "compression_ratio": 0.5555555555555556,
+      "no_speech_prob": 1.0493671903644142e-10
+    }
+  ],
+  "language": "en"
+}

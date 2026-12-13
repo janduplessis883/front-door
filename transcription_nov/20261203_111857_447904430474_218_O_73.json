@@ -1,0 +1,39 @@
+{
+  "text": " If you record your name and reason for calling, I'll see if this person is...",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.6,
+      "text": " If you record your name and reason for calling, I'll see if this person is...",
+      "tokens": [
+        50365,
+        759,
+        291,
+        2136,
+        428,
+        1315,
+        293,
+        1778,
+        337,
+        5141,
+        11,
+        286,
+        603,
+        536,
+        498,
+        341,
+        954,
+        307,
+        485,
+        50545
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23663675217401414,
+      "compression_ratio": 1.013157894736842,
+      "no_speech_prob": 4.4906484780726785e-11
+    }
+  ],
+  "language": "en"
+}

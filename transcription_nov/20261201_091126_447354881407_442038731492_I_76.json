@@ -1,0 +1,23 @@
+{
+  "text": " Article 3",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 25.3,
+      "text": " Article 3",
+      "tokens": [
+        50365,
+        35230,
+        805,
+        51630
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -3.8497543334960938,
+      "compression_ratio": 0.5294117647058824,
+      "no_speech_prob": 8.711977667053006e-11
+    }
+  ],
+  "language": "en"
+}

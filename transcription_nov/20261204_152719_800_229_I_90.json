@@ -1,0 +1,84 @@
+{
+  "text": " Paging. All time for perception, please. All time for perception. Thank you.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.56,
+      "text": " Paging.",
+      "tokens": [
+        50365,
+        430,
+        3568,
+        13,
+        50393
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37297785723650895,
+      "compression_ratio": 1.2459016393442623,
+      "no_speech_prob": 3.561971897991789e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.7,
+      "end": 4.84,
+      "text": " All time for perception, please.",
+      "tokens": [
+        50550,
+        1057,
+        565,
+        337,
+        12860,
+        11,
+        1767,
+        13,
+        50607
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37297785723650895,
+      "compression_ratio": 1.2459016393442623,
+      "no_speech_prob": 3.561971897991789e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 4.9,
+      "end": 5.74,
+      "text": " All time for perception.",
+      "tokens": [
+        50610,
+        1057,
+        565,
+        337,
+        12860,
+        13,
+        50652
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37297785723650895,
+      "compression_ratio": 1.2459016393442623,
+      "no_speech_prob": 3.561971897991789e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 5.88,
+      "end": 6.28,
+      "text": " Thank you.",
+      "tokens": [
+        50659,
+        1044,
+        291,
+        13,
+        50679
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.37297785723650895,
+      "compression_ratio": 1.2459016393442623,
+      "no_speech_prob": 3.561971897991789e-11
+    }
+  ],
+  "language": "en"
+}

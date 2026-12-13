@@ -1,0 +1,23 @@
+{
+  "text": " Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.26,
+      "text": " Bye.",
+      "tokens": [
+        50365,
+        4621,
+        13,
+        50378
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.7076005935668945,
+      "compression_ratio": 0.3333333333333333,
+      "no_speech_prob": 2.143195482195992e-10
+    }
+  ],
+  "language": "en"
+}

@@ -1,0 +1,282 @@
+{
+  "text": " Good afternoon, Sanhope, how can I help? Yes, good afternoon. I would like to talk to a GP. Is that your first? Yes, 0208 1984. Your name? Elena. And the reason for the call-in brief? I found some blood in my stool. GP will give a call shortly, okay? Yes, thank you. No worries, bye. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.5,
+      "text": " Good afternoon, Sanhope, how can I help?",
+      "tokens": [
+        50365,
+        2205,
+        6499,
+        11,
+        5271,
+        47485,
+        11,
+        577,
+        393,
+        286,
+        854,
+        30,
+        50440
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4748980204264323,
+      "compression_ratio": 1.3846153846153846,
+      "no_speech_prob": 1.0361356737875749e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.56,
+      "end": 4.8,
+      "text": " Yes, good afternoon.",
+      "tokens": [
+        50493,
+        1079,
+        11,
+        665,
+        6499,
+        13,
+        50605
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4748980204264323,
+      "compression_ratio": 1.3846153846153846,
+      "no_speech_prob": 1.0361356737875749e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 5.0,
+      "end": 6.34,
+      "text": " I would like to talk to a GP.",
+      "tokens": [
+        50615,
+        286,
+        576,
+        411,
+        281,
+        751,
+        281,
+        257,
+        26039,
+        13,
+        50682
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4748980204264323,
+      "compression_ratio": 1.3846153846153846,
+      "no_speech_prob": 1.0361356737875749e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 7.0,
+      "end": 7.54,
+      "text": " Is that your first?",
+      "tokens": [
+        50715,
+        1119,
+        300,
+        428,
+        700,
+        30,
+        50742
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4748980204264323,
+      "compression_ratio": 1.3846153846153846,
+      "no_speech_prob": 1.0361356737875749e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 8.1,
+      "end": 10.8,
+      "text": " Yes, 0208 1984.",
+      "tokens": [
+        50770,
+        1079,
+        11,
+        1958,
+        2009,
+        23,
+        27127,
+        13,
+        50905
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4748980204264323,
+      "compression_ratio": 1.3846153846153846,
+      "no_speech_prob": 1.0361356737875749e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 11.52,
+      "end": 11.98,
+      "text": " Your name?",
+      "tokens": [
+        50941,
+        2260,
+        1315,
+        30,
+        50964
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4748980204264323,
+      "compression_ratio": 1.3846153846153846,
+      "no_speech_prob": 1.0361356737875749e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 12.68,
+      "end": 13.0,
+      "text": " Elena.",
+      "tokens": [
+        50999,
+        39603,
+        13,
+        51015
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4748980204264323,
+      "compression_ratio": 1.3846153846153846,
+      "no_speech_prob": 1.0361356737875749e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 13.540000000000001,
+      "end": 15.0,
+      "text": " And the reason for the call-in brief?",
+      "tokens": [
+        51042,
+        400,
+        264,
+        1778,
+        337,
+        264,
+        818,
+        12,
+        259,
+        5353,
+        30,
+        51115
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4748980204264323,
+      "compression_ratio": 1.3846153846153846,
+      "no_speech_prob": 1.0361356737875749e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 18.78,
+      "end": 21.36,
+      "text": " I found some blood in my stool.",
+      "tokens": [
+        51304,
+        286,
+        1352,
+        512,
+        3390,
+        294,
+        452,
+        35086,
+        13,
+        51433
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4748980204264323,
+      "compression_ratio": 1.3846153846153846,
+      "no_speech_prob": 1.0361356737875749e-11
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 22.8,
+      "end": 24.28,
+      "text": " GP will give a call shortly, okay?",
+      "tokens": [
+        51505,
+        26039,
+        486,
+        976,
+        257,
+        818,
+        13392,
+        11,
+        1392,
+        30,
+        51579
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4748980204264323,
+      "compression_ratio": 1.3846153846153846,
+      "no_speech_prob": 1.0361356737875749e-11
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 24.8,
+      "end": 25.580000000000002,
+      "text": " Yes, thank you.",
+      "tokens": [
+        51605,
+        1079,
+        11,
+        1309,
+        291,
+        13,
+        51644
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4748980204264323,
+      "compression_ratio": 1.3846153846153846,
+      "no_speech_prob": 1.0361356737875749e-11
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 25.86,
+      "end": 26.6,
+      "text": " No worries, bye.",
+      "tokens": [
+        51658,
+        883,
+        16340,
+        11,
+        6543,
+        13,
+        51695
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4748980204264323,
+      "compression_ratio": 1.3846153846153846,
+      "no_speech_prob": 1.0361356737875749e-11
+    },
+    {
+      "id": 12,
+      "seek": 0,
+      "start": 26.6,
+      "end": 27.2,
+      "text": " Bye.",
+      "tokens": [
+        51695,
+        4621,
+        13,
+        51725
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4748980204264323,
+      "compression_ratio": 1.3846153846153846,
+      "no_speech_prob": 1.0361356737875749e-11
+    }
+  ],
+  "language": "en"
+}

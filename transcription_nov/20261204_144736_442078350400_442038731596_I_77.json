@@ -1,0 +1,31 @@
+{
+  "text": " For being connected to a patient, please hold.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.52,
+      "text": " For being connected to a patient, please hold.",
+      "tokens": [
+        50365,
+        1171,
+        885,
+        4582,
+        281,
+        257,
+        4537,
+        11,
+        1767,
+        1797,
+        13,
+        50491
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.071055150949038,
+      "compression_ratio": 0.8518518518518519,
+      "no_speech_prob": 2.2121207643444052e-11
+    }
+  ],
+  "language": "en"
+}

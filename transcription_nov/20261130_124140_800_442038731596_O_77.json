@@ -1,0 +1,56 @@
+{
+  "text": " Pitching system ready. Ozone post-reception, Ozone post-reception.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.18,
+      "text": " Pitching system ready.",
+      "tokens": [
+        50365,
+        430,
+        1549,
+        278,
+        1185,
+        1919,
+        13,
+        50424
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4409212875366211,
+      "compression_ratio": 1.2,
+      "no_speech_prob": 7.737751411829308e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.86,
+      "end": 3.84,
+      "text": " Ozone post-reception, Ozone post-reception.",
+      "tokens": [
+        50458,
+        422,
+        16896,
+        2183,
+        12,
+        265,
+        7311,
+        11,
+        422,
+        16896,
+        2183,
+        12,
+        265,
+        7311,
+        13,
+        50557
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4409212875366211,
+      "compression_ratio": 1.2,
+      "no_speech_prob": 7.737751411829308e-11
+    }
+  ],
+  "language": "en"
+}

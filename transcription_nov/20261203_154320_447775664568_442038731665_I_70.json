@@ -1,0 +1,413 @@
+{
+  "text": " Yes, hello. Gwendolyn Park in calling. I'm a patient of yours. And unfortunately, I was prescribed Donapetzel. What is it? Dinepazil, yeah. And unfortunately, the tablets have been lost. What's your date of birth? July 8th, 1960. I've never done this before. I'm always very good at handling my drugs. Okay. I can get a pharmacist to call you tomorrow, and they can help you get new ones. Okay? Thank you very much. Thank you. Okay. Take care. Bye-bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.44,
+      "text": " Yes, hello.",
+      "tokens": [
+        50365,
+        1079,
+        11,
+        7751,
+        13,
+        50537
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4489657538277762,
+      "compression_ratio": 1.3550295857988166,
+      "no_speech_prob": 1.0470249884111937e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.64,
+      "end": 4.86,
+      "text": " Gwendolyn Park in calling.",
+      "tokens": [
+        50547,
+        460,
+        86,
+        3999,
+        9896,
+        4964,
+        294,
+        5141,
+        13,
+        50608
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4489657538277762,
+      "compression_ratio": 1.3550295857988166,
+      "no_speech_prob": 1.0470249884111937e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 5.4,
+      "end": 7.26,
+      "text": " I'm a patient of yours.",
+      "tokens": [
+        50635,
+        286,
+        478,
+        257,
+        4537,
+        295,
+        6342,
+        13,
+        50728
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4489657538277762,
+      "compression_ratio": 1.3550295857988166,
+      "no_speech_prob": 1.0470249884111937e-12
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 7.86,
+      "end": 11.76,
+      "text": " And unfortunately, I was prescribed Donapetzel.",
+      "tokens": [
+        50758,
+        400,
+        7015,
+        11,
+        286,
+        390,
+        29099,
+        1468,
+        569,
+        10074,
+        338,
+        13,
+        50953
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4489657538277762,
+      "compression_ratio": 1.3550295857988166,
+      "no_speech_prob": 1.0470249884111937e-12
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 13.66,
+      "end": 15.52,
+      "text": " What is it?",
+      "tokens": [
+        51048,
+        708,
+        307,
+        309,
+        30,
+        51141
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4489657538277762,
+      "compression_ratio": 1.3550295857988166,
+      "no_speech_prob": 1.0470249884111937e-12
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 16.64,
+      "end": 17.7,
+      "text": " Dinepazil, yeah.",
+      "tokens": [
+        51197,
+        413,
+        533,
+        79,
+        921,
+        388,
+        11,
+        1338,
+        13,
+        51250
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4489657538277762,
+      "compression_ratio": 1.3550295857988166,
+      "no_speech_prob": 1.0470249884111937e-12
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 18.2,
+      "end": 22.54,
+      "text": " And unfortunately, the tablets have been lost.",
+      "tokens": [
+        51275,
+        400,
+        7015,
+        11,
+        264,
+        27622,
+        362,
+        668,
+        2731,
+        13,
+        51492
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4489657538277762,
+      "compression_ratio": 1.3550295857988166,
+      "no_speech_prob": 1.0470249884111937e-12
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 25.52,
+      "end": 26.86,
+      "text": " What's your date of birth?",
+      "tokens": [
+        51641,
+        708,
+        311,
+        428,
+        4002,
+        295,
+        3965,
+        30,
+        51708
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4489657538277762,
+      "compression_ratio": 1.3550295857988166,
+      "no_speech_prob": 1.0470249884111937e-12
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 27.36,
+      "end": 28.900000000000002,
+      "text": " July 8th, 1960.",
+      "tokens": [
+        51733,
+        7370,
+        1649,
+        392,
+        11,
+        16157,
+        13,
+        51810
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4489657538277762,
+      "compression_ratio": 1.3550295857988166,
+      "no_speech_prob": 1.0470249884111937e-12
+    },
+    {
+      "id": 9,
+      "seek": 2890,
+      "start": 29.66,
+      "end": 30.979999999999997,
+      "text": " I've never done this before.",
+      "tokens": [
+        50403,
+        286,
+        600,
+        1128,
+        1096,
+        341,
+        949,
+        13,
+        50469
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3056103428707847,
+      "compression_ratio": 1.4050632911392404,
+      "no_speech_prob": 1.0858912510500196e-12
+    },
+    {
+      "id": 10,
+      "seek": 2890,
+      "start": 31.08,
+      "end": 33.12,
+      "text": " I'm always very good at handling my drugs.",
+      "tokens": [
+        50474,
+        286,
+        478,
+        1009,
+        588,
+        665,
+        412,
+        13175,
+        452,
+        7766,
+        13,
+        50576
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3056103428707847,
+      "compression_ratio": 1.4050632911392404,
+      "no_speech_prob": 1.0858912510500196e-12
+    },
+    {
+      "id": 11,
+      "seek": 2890,
+      "start": 33.739999999999995,
+      "end": 33.92,
+      "text": " Okay.",
+      "tokens": [
+        50607,
+        1033,
+        13,
+        50616
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3056103428707847,
+      "compression_ratio": 1.4050632911392404,
+      "no_speech_prob": 1.0858912510500196e-12
+    },
+    {
+      "id": 12,
+      "seek": 2890,
+      "start": 34.12,
+      "end": 37.92,
+      "text": " I can get a pharmacist to call you tomorrow, and they can help you get new ones.",
+      "tokens": [
+        50626,
+        286,
+        393,
+        483,
+        257,
+        31818,
+        468,
+        281,
+        818,
+        291,
+        4153,
+        11,
+        293,
+        436,
+        393,
+        854,
+        291,
+        483,
+        777,
+        2306,
+        13,
+        50816
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3056103428707847,
+      "compression_ratio": 1.4050632911392404,
+      "no_speech_prob": 1.0858912510500196e-12
+    },
+    {
+      "id": 13,
+      "seek": 2890,
+      "start": 38.06,
+      "end": 38.16,
+      "text": " Okay?",
+      "tokens": [
+        50823,
+        1033,
+        30,
+        50828
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3056103428707847,
+      "compression_ratio": 1.4050632911392404,
+      "no_speech_prob": 1.0858912510500196e-12
+    },
+    {
+      "id": 14,
+      "seek": 2890,
+      "start": 38.58,
+      "end": 39.8,
+      "text": " Thank you very much.",
+      "tokens": [
+        50849,
+        1044,
+        291,
+        588,
+        709,
+        13,
+        50910
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3056103428707847,
+      "compression_ratio": 1.4050632911392404,
+      "no_speech_prob": 1.0858912510500196e-12
+    },
+    {
+      "id": 15,
+      "seek": 2890,
+      "start": 39.92,
+      "end": 40.379999999999995,
+      "text": " Thank you.",
+      "tokens": [
+        50916,
+        1044,
+        291,
+        13,
+        50939
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3056103428707847,
+      "compression_ratio": 1.4050632911392404,
+      "no_speech_prob": 1.0858912510500196e-12
+    },
+    {
+      "id": 16,
+      "seek": 2890,
+      "start": 40.64,
+      "end": 41.08,
+      "text": " Okay.",
+      "tokens": [
+        50952,
+        1033,
+        13,
+        50974
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3056103428707847,
+      "compression_ratio": 1.4050632911392404,
+      "no_speech_prob": 1.0858912510500196e-12
+    },
+    {
+      "id": 17,
+      "seek": 2890,
+      "start": 41.5,
+      "end": 41.879999999999995,
+      "text": " Take care.",
+      "tokens": [
+        50995,
+        3664,
+        1127,
+        13,
+        51014
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3056103428707847,
+      "compression_ratio": 1.4050632911392404,
+      "no_speech_prob": 1.0858912510500196e-12
+    },
+    {
+      "id": 18,
+      "seek": 2890,
+      "start": 41.94,
+      "end": 42.2,
+      "text": " Bye-bye.",
+      "tokens": [
+        51017,
+        4621,
+        12,
+        6650,
+        13,
+        51030
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3056103428707847,
+      "compression_ratio": 1.4050632911392404,
+      "no_speech_prob": 1.0858912510500196e-12
+    }
+  ],
+  "language": "en"
+}

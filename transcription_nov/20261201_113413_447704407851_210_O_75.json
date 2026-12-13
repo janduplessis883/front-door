@@ -1,0 +1,82 @@
+{
+  "text": " The call has been forwarded to voicemail. The person you're trying to reach is not available. At the tone, please record your message.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.32,
+      "text": " The call has been forwarded to voicemail.",
+      "tokens": [
+        50365,
+        440,
+        818,
+        575,
+        668,
+        2128,
+        292,
+        281,
+        1650,
+        46343,
+        864,
+        13,
+        50481
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.24627246354755603,
+      "compression_ratio": 1.2181818181818183,
+      "no_speech_prob": 5.758399659883118e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.32,
+      "end": 5.0,
+      "text": " The person you're trying to reach is not available.",
+      "tokens": [
+        50481,
+        440,
+        954,
+        291,
+        434,
+        1382,
+        281,
+        2524,
+        307,
+        406,
+        2435,
+        13,
+        50615
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.24627246354755603,
+      "compression_ratio": 1.2181818181818183,
+      "no_speech_prob": 5.758399659883118e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 5.0,
+      "end": 6.72,
+      "text": " At the tone, please record your message.",
+      "tokens": [
+        50615,
+        1711,
+        264,
+        8027,
+        11,
+        1767,
+        2136,
+        428,
+        3636,
+        13,
+        50701
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.24627246354755603,
+      "compression_ratio": 1.2181818181818183,
+      "no_speech_prob": 5.758399659883118e-11
+    }
+  ],
+  "language": "en"
+}

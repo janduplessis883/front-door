@@ -1,0 +1,32 @@
+{
+  "text": " Hi, this is Anne Corbett's phone.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.68,
+      "text": " Hi, this is Anne Corbett's phone.",
+      "tokens": [
+        50365,
+        2421,
+        11,
+        341,
+        307,
+        13706,
+        3925,
+        65,
+        3093,
+        311,
+        2593,
+        13,
+        50499
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.14075627497264318,
+      "compression_ratio": 0.8461538461538461,
+      "no_speech_prob": 4.023397587316069e-11
+    }
+  ],
+  "language": "en"
+}

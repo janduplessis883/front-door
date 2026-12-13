@@ -1,0 +1,139 @@
+{
+  "text": " You're being connected to a patient. Please hold. 17. The system is connecting the call. Please wait a moment. The system is connecting the call. Please to the town. After you've finished your...",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.52,
+      "text": " You're being connected to a patient. Please hold.",
+      "tokens": [
+        50365,
+        509,
+        434,
+        885,
+        4582,
+        281,
+        257,
+        4537,
+        13,
+        2555,
+        1797,
+        13,
+        50491
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35565076555524555,
+      "compression_ratio": 1.5725806451612903,
+      "no_speech_prob": 2.8768144116897432e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 7.26,
+      "end": 7.82,
+      "text": " 17.",
+      "tokens": [
+        50728,
+        3282,
+        13,
+        50756
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35565076555524555,
+      "compression_ratio": 1.5725806451612903,
+      "no_speech_prob": 2.8768144116897432e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 8.2,
+      "end": 11.700000000000001,
+      "text": " The system is connecting the call. Please wait a moment.",
+      "tokens": [
+        50775,
+        440,
+        1185,
+        307,
+        11015,
+        264,
+        818,
+        13,
+        2555,
+        1699,
+        257,
+        1623,
+        13,
+        50950
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35565076555524555,
+      "compression_ratio": 1.5725806451612903,
+      "no_speech_prob": 2.8768144116897432e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 12.120000000000001,
+      "end": 13.74,
+      "text": " The system is connecting the call.",
+      "tokens": [
+        50971,
+        440,
+        1185,
+        307,
+        11015,
+        264,
+        818,
+        13,
+        51052
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35565076555524555,
+      "compression_ratio": 1.5725806451612903,
+      "no_speech_prob": 2.8768144116897432e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 14.44,
+      "end": 15.24,
+      "text": " Please to the town.",
+      "tokens": [
+        51087,
+        2555,
+        281,
+        264,
+        3954,
+        13,
+        51127
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35565076555524555,
+      "compression_ratio": 1.5725806451612903,
+      "no_speech_prob": 2.8768144116897432e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 16.080000000000002,
+      "end": 17.240000000000002,
+      "text": " After you've finished your...",
+      "tokens": [
+        51169,
+        2381,
+        291,
+        600,
+        4335,
+        428,
+        485,
+        51227
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.35565076555524555,
+      "compression_ratio": 1.5725806451612903,
+      "no_speech_prob": 2.8768144116897432e-11
+    }
+  ],
+  "language": "en"
+}

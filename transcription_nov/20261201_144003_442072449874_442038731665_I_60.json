@@ -1,0 +1,92 @@
+{
+  "text": " I can say, somebody said they could own an outhouse. I'll pin out. Remove it. Remove it from everyone.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.12,
+      "text": " I can say, somebody said they could own an outhouse.",
+      "tokens": [
+        50365,
+        286,
+        393,
+        584,
+        11,
+        2618,
+        848,
+        436,
+        727,
+        1065,
+        364,
+        484,
+        6410,
+        13,
+        50521
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6181053161621094,
+      "compression_ratio": 1.1724137931034482,
+      "no_speech_prob": 1.1631220292462885e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.34,
+      "end": 4.1,
+      "text": " I'll pin out.",
+      "tokens": [
+        50532,
+        286,
+        603,
+        5447,
+        484,
+        13,
+        50570
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6181053161621094,
+      "compression_ratio": 1.1724137931034482,
+      "no_speech_prob": 1.1631220292462885e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 4.88,
+      "end": 5.66,
+      "text": " Remove it.",
+      "tokens": [
+        50609,
+        18831,
+        309,
+        13,
+        50648
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6181053161621094,
+      "compression_ratio": 1.1724137931034482,
+      "no_speech_prob": 1.1631220292462885e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 5.82,
+      "end": 7.2,
+      "text": " Remove it from everyone.",
+      "tokens": [
+        50656,
+        18831,
+        309,
+        490,
+        1518,
+        13,
+        50725
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6181053161621094,
+      "compression_ratio": 1.1724137931034482,
+      "no_speech_prob": 1.1631220292462885e-11
+    }
+  ],
+  "language": "en"
+}

@@ -1,0 +1,548 @@
+{
+  "text": " Hello. This happens to see us. Yes, speaking. Hi, it's Dr. Logan calling. Hi. From Sanhote News. So I just spoke to, I've just spoken to one of the doctors who does the minor ops, and he's not sure your ear leave would be suitable for us to take off. Okay. So I'm going to refer you to the hospital, if that's okay. Okay. See whether they will take it off. Okay. Okay. Okay. Fine. I would just use the cream if it gets sore or tender, like we discussed. Okay. But I will refer you to the hospital. Okay. Okay. Amazing. No worries. Thank you so much. Thank you very much. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.32,
+      "text": " Hello.",
+      "tokens": [
+        50365,
+        2425,
+        13,
+        50381
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3138736089070638,
+      "compression_ratio": 1.5278969957081545,
+      "no_speech_prob": 2.3329038353891995e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.04,
+      "end": 2.3000000000000003,
+      "text": " This happens to see us.",
+      "tokens": [
+        50417,
+        639,
+        2314,
+        281,
+        536,
+        505,
+        13,
+        50480
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3138736089070638,
+      "compression_ratio": 1.5278969957081545,
+      "no_speech_prob": 2.3329038353891995e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 2.68,
+      "end": 3.36,
+      "text": " Yes, speaking.",
+      "tokens": [
+        50499,
+        1079,
+        11,
+        4124,
+        13,
+        50533
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3138736089070638,
+      "compression_ratio": 1.5278969957081545,
+      "no_speech_prob": 2.3329038353891995e-12
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 3.6,
+      "end": 5.36,
+      "text": " Hi, it's Dr. Logan calling.",
+      "tokens": [
+        50545,
+        2421,
+        11,
+        309,
+        311,
+        2491,
+        13,
+        22689,
+        5141,
+        13,
+        50633
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3138736089070638,
+      "compression_ratio": 1.5278969957081545,
+      "no_speech_prob": 2.3329038353891995e-12
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 6.0,
+      "end": 6.3,
+      "text": " Hi.",
+      "tokens": [
+        50665,
+        2421,
+        13,
+        50680
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3138736089070638,
+      "compression_ratio": 1.5278969957081545,
+      "no_speech_prob": 2.3329038353891995e-12
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 6.54,
+      "end": 7.46,
+      "text": " From Sanhote News.",
+      "tokens": [
+        50692,
+        3358,
+        5271,
+        71,
+        1370,
+        7987,
+        13,
+        50738
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3138736089070638,
+      "compression_ratio": 1.5278969957081545,
+      "no_speech_prob": 2.3329038353891995e-12
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 7.54,
+      "end": 16.94,
+      "text": " So I just spoke to, I've just spoken to one of the doctors who does the minor ops,",
+      "tokens": [
+        50742,
+        407,
+        286,
+        445,
+        7179,
+        281,
+        11,
+        286,
+        600,
+        445,
+        10759,
+        281,
+        472,
+        295,
+        264,
+        8778,
+        567,
+        775,
+        264,
+        6696,
+        44663,
+        11,
+        51212
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3138736089070638,
+      "compression_ratio": 1.5278969957081545,
+      "no_speech_prob": 2.3329038353891995e-12
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 16.94,
+      "end": 22.94,
+      "text": " and he's not sure your ear leave would be suitable for us to take off.",
+      "tokens": [
+        51212,
+        293,
+        415,
+        311,
+        406,
+        988,
+        428,
+        1273,
+        1856,
+        576,
+        312,
+        12873,
+        337,
+        505,
+        281,
+        747,
+        766,
+        13,
+        51512
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3138736089070638,
+      "compression_ratio": 1.5278969957081545,
+      "no_speech_prob": 2.3329038353891995e-12
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 23.38,
+      "end": 23.68,
+      "text": " Okay.",
+      "tokens": [
+        51534,
+        1033,
+        13,
+        51549
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3138736089070638,
+      "compression_ratio": 1.5278969957081545,
+      "no_speech_prob": 2.3329038353891995e-12
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 24.02,
+      "end": 26.78,
+      "text": " So I'm going to refer you to the hospital, if that's okay.",
+      "tokens": [
+        51566,
+        407,
+        286,
+        478,
+        516,
+        281,
+        2864,
+        291,
+        281,
+        264,
+        4530,
+        11,
+        498,
+        300,
+        311,
+        1392,
+        13,
+        51704
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3138736089070638,
+      "compression_ratio": 1.5278969957081545,
+      "no_speech_prob": 2.3329038353891995e-12
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 27.26,
+      "end": 27.7,
+      "text": " Okay.",
+      "tokens": [
+        51728,
+        1033,
+        13,
+        51750
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3138736089070638,
+      "compression_ratio": 1.5278969957081545,
+      "no_speech_prob": 2.3329038353891995e-12
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 27.96,
+      "end": 29.52,
+      "text": " See whether they will take it off.",
+      "tokens": [
+        51763,
+        3008,
+        1968,
+        436,
+        486,
+        747,
+        309,
+        766,
+        13,
+        51841
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3138736089070638,
+      "compression_ratio": 1.5278969957081545,
+      "no_speech_prob": 2.3329038353891995e-12
+    },
+    {
+      "id": 12,
+      "seek": 3000,
+      "start": 30.26,
+      "end": 30.58,
+      "text": " Okay.",
+      "tokens": [
+        50378,
+        1033,
+        13,
+        50394
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43248008018316225,
+      "compression_ratio": 1.472972972972973,
+      "no_speech_prob": 1.2841123563783752e-12
+    },
+    {
+      "id": 13,
+      "seek": 3000,
+      "start": 30.86,
+      "end": 31.32,
+      "text": " Okay.",
+      "tokens": [
+        50408,
+        1033,
+        13,
+        50431
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43248008018316225,
+      "compression_ratio": 1.472972972972973,
+      "no_speech_prob": 1.2841123563783752e-12
+    },
+    {
+      "id": 14,
+      "seek": 3000,
+      "start": 31.64,
+      "end": 32.16,
+      "text": " Okay.",
+      "tokens": [
+        50447,
+        1033,
+        13,
+        50473
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43248008018316225,
+      "compression_ratio": 1.472972972972973,
+      "no_speech_prob": 1.2841123563783752e-12
+    },
+    {
+      "id": 15,
+      "seek": 3000,
+      "start": 32.46,
+      "end": 32.76,
+      "text": " Fine.",
+      "tokens": [
+        50488,
+        12024,
+        13,
+        50503
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43248008018316225,
+      "compression_ratio": 1.472972972972973,
+      "no_speech_prob": 1.2841123563783752e-12
+    },
+    {
+      "id": 16,
+      "seek": 3000,
+      "start": 32.94,
+      "end": 36.74,
+      "text": " I would just use the cream if it gets sore or tender, like we discussed.",
+      "tokens": [
+        50512,
+        286,
+        576,
+        445,
+        764,
+        264,
+        4689,
+        498,
+        309,
+        2170,
+        22468,
+        420,
+        15036,
+        11,
+        411,
+        321,
+        7152,
+        13,
+        50702
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43248008018316225,
+      "compression_ratio": 1.472972972972973,
+      "no_speech_prob": 1.2841123563783752e-12
+    },
+    {
+      "id": 17,
+      "seek": 3000,
+      "start": 37.24,
+      "end": 37.44,
+      "text": " Okay.",
+      "tokens": [
+        50727,
+        1033,
+        13,
+        50737
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43248008018316225,
+      "compression_ratio": 1.472972972972973,
+      "no_speech_prob": 1.2841123563783752e-12
+    },
+    {
+      "id": 18,
+      "seek": 3000,
+      "start": 37.44,
+      "end": 39.5,
+      "text": " But I will refer you to the hospital.",
+      "tokens": [
+        50737,
+        583,
+        286,
+        486,
+        2864,
+        291,
+        281,
+        264,
+        4530,
+        13,
+        50840
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43248008018316225,
+      "compression_ratio": 1.472972972972973,
+      "no_speech_prob": 1.2841123563783752e-12
+    },
+    {
+      "id": 19,
+      "seek": 3000,
+      "start": 40.16,
+      "end": 40.44,
+      "text": " Okay.",
+      "tokens": [
+        50873,
+        1033,
+        13,
+        50887
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43248008018316225,
+      "compression_ratio": 1.472972972972973,
+      "no_speech_prob": 1.2841123563783752e-12
+    },
+    {
+      "id": 20,
+      "seek": 3000,
+      "start": 40.74,
+      "end": 41.18,
+      "text": " Okay.",
+      "tokens": [
+        50902,
+        1033,
+        13,
+        50924
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43248008018316225,
+      "compression_ratio": 1.472972972972973,
+      "no_speech_prob": 1.2841123563783752e-12
+    },
+    {
+      "id": 21,
+      "seek": 3000,
+      "start": 41.5,
+      "end": 41.980000000000004,
+      "text": " Amazing.",
+      "tokens": [
+        50940,
+        14165,
+        13,
+        50964
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43248008018316225,
+      "compression_ratio": 1.472972972972973,
+      "no_speech_prob": 1.2841123563783752e-12
+    },
+    {
+      "id": 22,
+      "seek": 3000,
+      "start": 42.3,
+      "end": 42.82,
+      "text": " No worries.",
+      "tokens": [
+        50980,
+        883,
+        16340,
+        13,
+        51006
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43248008018316225,
+      "compression_ratio": 1.472972972972973,
+      "no_speech_prob": 1.2841123563783752e-12
+    },
+    {
+      "id": 23,
+      "seek": 3000,
+      "start": 42.82,
+      "end": 43.42,
+      "text": " Thank you so much.",
+      "tokens": [
+        51006,
+        1044,
+        291,
+        370,
+        709,
+        13,
+        51036
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43248008018316225,
+      "compression_ratio": 1.472972972972973,
+      "no_speech_prob": 1.2841123563783752e-12
+    },
+    {
+      "id": 24,
+      "seek": 3000,
+      "start": 43.42,
+      "end": 44.2,
+      "text": " Thank you very much.",
+      "tokens": [
+        51036,
+        1044,
+        291,
+        588,
+        709,
+        13,
+        51075
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43248008018316225,
+      "compression_ratio": 1.472972972972973,
+      "no_speech_prob": 1.2841123563783752e-12
+    },
+    {
+      "id": 25,
+      "seek": 3000,
+      "start": 44.34,
+      "end": 44.64,
+      "text": " Bye.",
+      "tokens": [
+        51082,
+        4621,
+        13,
+        51097
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43248008018316225,
+      "compression_ratio": 1.472972972972973,
+      "no_speech_prob": 1.2841123563783752e-12
+    }
+  ],
+  "language": "en"
+}

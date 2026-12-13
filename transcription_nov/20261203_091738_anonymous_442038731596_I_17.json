@@ -1,0 +1,196 @@
+{
+  "text": " How can I help? Hello there, please. Have you got any blood test appointments today or tomorrow? Anything that has canceled or anything like that. Let me check. Let me check. We don't have any appointments today or tomorrow. Okay, thank you. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.52,
+      "text": " How can I help?",
+      "tokens": [
+        50365,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        50391
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3754726409912109,
+      "compression_ratio": 1.2698412698412698,
+      "no_speech_prob": 1.1032576761882407e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.2,
+      "end": 1.8800000000000001,
+      "text": " Hello there, please.",
+      "tokens": [
+        50425,
+        2425,
+        456,
+        11,
+        1767,
+        13,
+        50459
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3754726409912109,
+      "compression_ratio": 1.2698412698412698,
+      "no_speech_prob": 1.1032576761882407e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 1.92,
+      "end": 4.36,
+      "text": " Have you got any blood test appointments today or tomorrow?",
+      "tokens": [
+        50461,
+        3560,
+        291,
+        658,
+        604,
+        3390,
+        1500,
+        25084,
+        965,
+        420,
+        4153,
+        30,
+        50583
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3754726409912109,
+      "compression_ratio": 1.2698412698412698,
+      "no_speech_prob": 1.1032576761882407e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 8.68,
+      "end": 10.94,
+      "text": " Anything that has canceled or anything like that.",
+      "tokens": [
+        50799,
+        11998,
+        300,
+        575,
+        24839,
+        420,
+        1340,
+        411,
+        300,
+        13,
+        50912
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3754726409912109,
+      "compression_ratio": 1.2698412698412698,
+      "no_speech_prob": 1.1032576761882407e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 12.44,
+      "end": 13.08,
+      "text": " Let me check.",
+      "tokens": [
+        50987,
+        961,
+        385,
+        1520,
+        13,
+        51019
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3754726409912109,
+      "compression_ratio": 1.2698412698412698,
+      "no_speech_prob": 1.1032576761882407e-11
+    },
+    {
+      "id": 5,
+      "seek": 3000,
+      "start": 30.0,
+      "end": 59.980000000000004,
+      "text": " Let me check.",
+      "tokens": [
+        50365,
+        961,
+        385,
+        1520,
+        13,
+        51864
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5684021541050502,
+      "compression_ratio": 0.6190476190476191,
+      "no_speech_prob": 5.56669901147222e-12
+    },
+    {
+      "id": 6,
+      "seek": 6000,
+      "start": 60.0,
+      "end": 62.26,
+      "text": " We don't have any appointments today or tomorrow.",
+      "tokens": [
+        50365,
+        492,
+        500,
+        380,
+        362,
+        604,
+        25084,
+        965,
+        420,
+        4153,
+        13,
+        50478
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.25603095690409344,
+      "compression_ratio": 0.9466666666666667,
+      "no_speech_prob": 1.8167706922200821e-12
+    },
+    {
+      "id": 7,
+      "seek": 6000,
+      "start": 62.94,
+      "end": 63.5,
+      "text": " Okay, thank you.",
+      "tokens": [
+        50512,
+        1033,
+        11,
+        1309,
+        291,
+        13,
+        50540
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.25603095690409344,
+      "compression_ratio": 0.9466666666666667,
+      "no_speech_prob": 1.8167706922200821e-12
+    },
+    {
+      "id": 8,
+      "seek": 6000,
+      "start": 63.54,
+      "end": 63.72,
+      "text": " Bye.",
+      "tokens": [
+        50542,
+        4621,
+        13,
+        50551
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.25603095690409344,
+      "compression_ratio": 0.9466666666666667,
+      "no_speech_prob": 1.8167706922200821e-12
+    }
+  ],
+  "language": "en"
+}

@@ -1,0 +1,36 @@
+{
+  "text": " Welcome to voicemail. The person you've called is not available.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.42,
+      "text": " Welcome to voicemail. The person you've called is not available.",
+      "tokens": [
+        50365,
+        4027,
+        281,
+        1650,
+        46343,
+        864,
+        13,
+        440,
+        954,
+        291,
+        600,
+        1219,
+        307,
+        406,
+        2435,
+        13,
+        50586
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11604934268527561,
+      "compression_ratio": 0.9411764705882353,
+      "no_speech_prob": 6.314217811803635e-12
+    }
+  ],
+  "language": "en"
+}

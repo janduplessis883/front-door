@@ -1,0 +1,406 @@
+{
+  "text": " Good afternoon, son. How can I help? Yeah, hi. I'm registered with this surgery. I've had a sore throat for a few days and not getting better at all. I took some medicines and cough syrup, etc. What's your date of birth? Could I... What's your date of birth? It's 28th Jan, 96. Your name? Aditya. GP will give you a clue shortly, okay? Oh, okay. It's that easy. Yeah, today it is. Okay. Thanks so much. Cheers, buddy.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.88,
+      "text": " Good afternoon, son.",
+      "tokens": [
+        50365,
+        2205,
+        6499,
+        11,
+        1872,
+        13,
+        50409
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32691368689903844,
+      "compression_ratio": 1.5041666666666667,
+      "no_speech_prob": 1.3528712004828858e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 0.98,
+      "end": 1.54,
+      "text": " How can I help?",
+      "tokens": [
+        50414,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        50442
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32691368689903844,
+      "compression_ratio": 1.5041666666666667,
+      "no_speech_prob": 1.3528712004828858e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 2.5,
+      "end": 3.3000000000000003,
+      "text": " Yeah, hi.",
+      "tokens": [
+        50490,
+        865,
+        11,
+        4879,
+        13,
+        50530
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32691368689903844,
+      "compression_ratio": 1.5041666666666667,
+      "no_speech_prob": 1.3528712004828858e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 4.24,
+      "end": 6.24,
+      "text": " I'm registered with this surgery.",
+      "tokens": [
+        50577,
+        286,
+        478,
+        13968,
+        365,
+        341,
+        7930,
+        13,
+        50677
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32691368689903844,
+      "compression_ratio": 1.5041666666666667,
+      "no_speech_prob": 1.3528712004828858e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 7.140000000000001,
+      "end": 12.08,
+      "text": " I've had a sore throat for a few days and not getting better at all.",
+      "tokens": [
+        50722,
+        286,
+        600,
+        632,
+        257,
+        22468,
+        12394,
+        337,
+        257,
+        1326,
+        1708,
+        293,
+        406,
+        1242,
+        1101,
+        412,
+        439,
+        13,
+        50969
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32691368689903844,
+      "compression_ratio": 1.5041666666666667,
+      "no_speech_prob": 1.3528712004828858e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 12.16,
+      "end": 14.44,
+      "text": " I took some medicines and cough syrup, etc.",
+      "tokens": [
+        50973,
+        286,
+        1890,
+        512,
+        24251,
+        293,
+        22777,
+        17852,
+        11,
+        5183,
+        13,
+        51087
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32691368689903844,
+      "compression_ratio": 1.5041666666666667,
+      "no_speech_prob": 1.3528712004828858e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 15.280000000000001,
+      "end": 16.32,
+      "text": " What's your date of birth?",
+      "tokens": [
+        51129,
+        708,
+        311,
+        428,
+        4002,
+        295,
+        3965,
+        30,
+        51181
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32691368689903844,
+      "compression_ratio": 1.5041666666666667,
+      "no_speech_prob": 1.3528712004828858e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 16.94,
+      "end": 18.14,
+      "text": " Could I...",
+      "tokens": [
+        51212,
+        7497,
+        286,
+        485,
+        51272
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32691368689903844,
+      "compression_ratio": 1.5041666666666667,
+      "no_speech_prob": 1.3528712004828858e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 18.14,
+      "end": 19.240000000000002,
+      "text": " What's your date of birth?",
+      "tokens": [
+        51272,
+        708,
+        311,
+        428,
+        4002,
+        295,
+        3965,
+        30,
+        51327
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32691368689903844,
+      "compression_ratio": 1.5041666666666667,
+      "no_speech_prob": 1.3528712004828858e-11
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 19.66,
+      "end": 22.1,
+      "text": " It's 28th Jan, 96.",
+      "tokens": [
+        51348,
+        467,
+        311,
+        7562,
+        392,
+        4956,
+        11,
+        24124,
+        13,
+        51470
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32691368689903844,
+      "compression_ratio": 1.5041666666666667,
+      "no_speech_prob": 1.3528712004828858e-11
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 22.78,
+      "end": 23.32,
+      "text": " Your name?",
+      "tokens": [
+        51504,
+        2260,
+        1315,
+        30,
+        51531
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32691368689903844,
+      "compression_ratio": 1.5041666666666667,
+      "no_speech_prob": 1.3528712004828858e-11
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 24.36,
+      "end": 24.92,
+      "text": " Aditya.",
+      "tokens": [
+        51583,
+        1999,
+        507,
+        64,
+        13,
+        51611
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32691368689903844,
+      "compression_ratio": 1.5041666666666667,
+      "no_speech_prob": 1.3528712004828858e-11
+    },
+    {
+      "id": 12,
+      "seek": 0,
+      "start": 25.400000000000002,
+      "end": 26.92,
+      "text": " GP will give you a clue shortly, okay?",
+      "tokens": [
+        51635,
+        26039,
+        486,
+        976,
+        291,
+        257,
+        13602,
+        13392,
+        11,
+        1392,
+        30,
+        51711
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32691368689903844,
+      "compression_ratio": 1.5041666666666667,
+      "no_speech_prob": 1.3528712004828858e-11
+    },
+    {
+      "id": 13,
+      "seek": 0,
+      "start": 27.72,
+      "end": 28.54,
+      "text": " Oh, okay.",
+      "tokens": [
+        51751,
+        876,
+        11,
+        1392,
+        13,
+        51792
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32691368689903844,
+      "compression_ratio": 1.5041666666666667,
+      "no_speech_prob": 1.3528712004828858e-11
+    },
+    {
+      "id": 14,
+      "seek": 0,
+      "start": 28.54,
+      "end": 29.76,
+      "text": " It's that easy.",
+      "tokens": [
+        51792,
+        467,
+        311,
+        300,
+        1858,
+        13,
+        51853
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32691368689903844,
+      "compression_ratio": 1.5041666666666667,
+      "no_speech_prob": 1.3528712004828858e-11
+    },
+    {
+      "id": 15,
+      "seek": 3000,
+      "start": 30.54,
+      "end": 31.42,
+      "text": " Yeah, today it is.",
+      "tokens": [
+        50392,
+        865,
+        11,
+        965,
+        309,
+        307,
+        13,
+        50436
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5514726257324218,
+      "compression_ratio": 0.873015873015873,
+      "no_speech_prob": 1.3262574632272317e-12
+    },
+    {
+      "id": 16,
+      "seek": 3000,
+      "start": 31.42,
+      "end": 31.6,
+      "text": " Okay.",
+      "tokens": [
+        50436,
+        1033,
+        13,
+        50445
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5514726257324218,
+      "compression_ratio": 0.873015873015873,
+      "no_speech_prob": 1.3262574632272317e-12
+    },
+    {
+      "id": 17,
+      "seek": 3000,
+      "start": 32.26,
+      "end": 33.22,
+      "text": " Thanks so much.",
+      "tokens": [
+        50478,
+        2561,
+        370,
+        709,
+        13,
+        50526
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5514726257324218,
+      "compression_ratio": 0.873015873015873,
+      "no_speech_prob": 1.3262574632272317e-12
+    },
+    {
+      "id": 18,
+      "seek": 3000,
+      "start": 33.44,
+      "end": 33.98,
+      "text": " Cheers, buddy.",
+      "tokens": [
+        50537,
+        13006,
+        11,
+        10340,
+        13,
+        50564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5514726257324218,
+      "compression_ratio": 0.873015873015873,
+      "no_speech_prob": 1.3262574632272317e-12
+    }
+  ],
+  "language": "en"
+}

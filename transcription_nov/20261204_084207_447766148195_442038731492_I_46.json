@@ -1,0 +1,253 @@
+{
+  "text": " Good morning, Stanhope. How can I help? Hi, good morning. Is this going to keep booking appointments for my little one? Date of birth? 13th of April, 2023. And the name? Lily Sharif. And the reason for the call in brief? She has fever. Okay, GP will give her a call shortly. Thank you. Bye-bye. No worries. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.32,
+      "text": " Good morning, Stanhope. How can I help?",
+      "tokens": [
+        50365,
+        2205,
+        2446,
+        11,
+        10061,
+        47485,
+        13,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        50431
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2993827456519717,
+      "compression_ratio": 1.407239819004525,
+      "no_speech_prob": 4.085187049751582e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.8800000000000001,
+      "end": 4.78,
+      "text": " Hi, good morning. Is this going to keep booking appointments for my little one?",
+      "tokens": [
+        50459,
+        2421,
+        11,
+        665,
+        2446,
+        13,
+        1119,
+        341,
+        516,
+        281,
+        1066,
+        34424,
+        25084,
+        337,
+        452,
+        707,
+        472,
+        30,
+        50604
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2993827456519717,
+      "compression_ratio": 1.407239819004525,
+      "no_speech_prob": 4.085187049751582e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 5.22,
+      "end": 5.96,
+      "text": " Date of birth?",
+      "tokens": [
+        50626,
+        31805,
+        295,
+        3965,
+        30,
+        50663
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2993827456519717,
+      "compression_ratio": 1.407239819004525,
+      "no_speech_prob": 4.085187049751582e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 6.7,
+      "end": 8.78,
+      "text": " 13th of April, 2023.",
+      "tokens": [
+        50700,
+        3705,
+        392,
+        295,
+        6929,
+        11,
+        44377,
+        13,
+        50804
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2993827456519717,
+      "compression_ratio": 1.407239819004525,
+      "no_speech_prob": 4.085187049751582e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 9.34,
+      "end": 9.92,
+      "text": " And the name?",
+      "tokens": [
+        50832,
+        400,
+        264,
+        1315,
+        30,
+        50861
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2993827456519717,
+      "compression_ratio": 1.407239819004525,
+      "no_speech_prob": 4.085187049751582e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 10.78,
+      "end": 11.72,
+      "text": " Lily Sharif.",
+      "tokens": [
+        50904,
+        24669,
+        22030,
+        351,
+        13,
+        50951
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2993827456519717,
+      "compression_ratio": 1.407239819004525,
+      "no_speech_prob": 4.085187049751582e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 12.0,
+      "end": 13.4,
+      "text": " And the reason for the call in brief?",
+      "tokens": [
+        50965,
+        400,
+        264,
+        1778,
+        337,
+        264,
+        818,
+        294,
+        5353,
+        30,
+        51035
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2993827456519717,
+      "compression_ratio": 1.407239819004525,
+      "no_speech_prob": 4.085187049751582e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 14.0,
+      "end": 15.200000000000001,
+      "text": " She has fever.",
+      "tokens": [
+        51065,
+        1240,
+        575,
+        18277,
+        13,
+        51125
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2993827456519717,
+      "compression_ratio": 1.407239819004525,
+      "no_speech_prob": 4.085187049751582e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 16.48,
+      "end": 17.96,
+      "text": " Okay, GP will give her a call shortly.",
+      "tokens": [
+        51189,
+        1033,
+        11,
+        26039,
+        486,
+        976,
+        720,
+        257,
+        818,
+        13392,
+        13,
+        51263
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2993827456519717,
+      "compression_ratio": 1.407239819004525,
+      "no_speech_prob": 4.085187049751582e-11
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 18.44,
+      "end": 19.22,
+      "text": " Thank you. Bye-bye.",
+      "tokens": [
+        51287,
+        1044,
+        291,
+        13,
+        4621,
+        12,
+        6650,
+        13,
+        51326
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2993827456519717,
+      "compression_ratio": 1.407239819004525,
+      "no_speech_prob": 4.085187049751582e-11
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 19.22,
+      "end": 20.02,
+      "text": " No worries. Bye.",
+      "tokens": [
+        51326,
+        883,
+        16340,
+        13,
+        4621,
+        13,
+        51366
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2993827456519717,
+      "compression_ratio": 1.407239819004525,
+      "no_speech_prob": 4.085187049751582e-11
+    }
+  ],
+  "language": "en"
+}

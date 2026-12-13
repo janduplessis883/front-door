@@ -1,0 +1,53 @@
+{
+  "text": " The person you have called is not available. Please leave a message after the tone.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.48,
+      "text": " The person you have called is not available.",
+      "tokens": [
+        50365,
+        440,
+        954,
+        291,
+        362,
+        1219,
+        307,
+        406,
+        2435,
+        13,
+        50439
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.10717589204961603,
+      "compression_ratio": 1.0506329113924051,
+      "no_speech_prob": 8.096271049418124e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.38,
+      "end": 3.74,
+      "text": " Please leave a message after the tone.",
+      "tokens": [
+        50484,
+        2555,
+        1856,
+        257,
+        3636,
+        934,
+        264,
+        8027,
+        13,
+        50552
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.10717589204961603,
+      "compression_ratio": 1.0506329113924051,
+      "no_speech_prob": 8.096271049418124e-12
+    }
+  ],
+  "language": "en"
+}

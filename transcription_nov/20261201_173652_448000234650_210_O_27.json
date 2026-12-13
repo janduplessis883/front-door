@@ -1,0 +1,44 @@
+{
+  "text": " Hello? No digit has been selected.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.5,
+      "text": " Hello?",
+      "tokens": [
+        50365,
+        2425,
+        30,
+        50390
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5958948502173791,
+      "compression_ratio": 0.8095238095238095,
+      "no_speech_prob": 1.768681208436096e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.34,
+      "end": 6.38,
+      "text": " No digit has been selected.",
+      "tokens": [
+        50582,
+        883,
+        14293,
+        575,
+        668,
+        8209,
+        13,
+        50684
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5958948502173791,
+      "compression_ratio": 0.8095238095238095,
+      "no_speech_prob": 1.768681208436096e-11
+    }
+  ],
+  "language": "en"
+}

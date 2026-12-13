@@ -1,0 +1,159 @@
+{
+  "text": " Paging. January, come and see me again. Yeah. All samples to reception, please. All samples to reception. Thank you. Come back. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.76,
+      "text": " Paging.",
+      "tokens": [
+        50365,
+        430,
+        3568,
+        13,
+        50403
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.41654071807861326,
+      "compression_ratio": 1.2815533980582525,
+      "no_speech_prob": 2.3051609232549453e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.08,
+      "end": 2.7800000000000002,
+      "text": " January, come and see me again.",
+      "tokens": [
+        50419,
+        7061,
+        11,
+        808,
+        293,
+        536,
+        385,
+        797,
+        13,
+        50504
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.41654071807861326,
+      "compression_ratio": 1.2815533980582525,
+      "no_speech_prob": 2.3051609232549453e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 3.42,
+      "end": 3.62,
+      "text": " Yeah.",
+      "tokens": [
+        50536,
+        865,
+        13,
+        50546
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.41654071807861326,
+      "compression_ratio": 1.2815533980582525,
+      "no_speech_prob": 2.3051609232549453e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 4.18,
+      "end": 6.16,
+      "text": " All samples to reception, please.",
+      "tokens": [
+        50574,
+        1057,
+        10938,
+        281,
+        21682,
+        11,
+        1767,
+        13,
+        50673
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.41654071807861326,
+      "compression_ratio": 1.2815533980582525,
+      "no_speech_prob": 2.3051609232549453e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 6.24,
+      "end": 7.6000000000000005,
+      "text": " All samples to reception.",
+      "tokens": [
+        50677,
+        1057,
+        10938,
+        281,
+        21682,
+        13,
+        50745
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.41654071807861326,
+      "compression_ratio": 1.2815533980582525,
+      "no_speech_prob": 2.3051609232549453e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 7.84,
+      "end": 8.48,
+      "text": " Thank you.",
+      "tokens": [
+        50757,
+        1044,
+        291,
+        13,
+        50789
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.41654071807861326,
+      "compression_ratio": 1.2815533980582525,
+      "no_speech_prob": 2.3051609232549453e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 8.92,
+      "end": 9.4,
+      "text": " Come back.",
+      "tokens": [
+        50811,
+        2492,
+        646,
+        13,
+        50835
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.41654071807861326,
+      "compression_ratio": 1.2815533980582525,
+      "no_speech_prob": 2.3051609232549453e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 9.56,
+      "end": 9.78,
+      "text": " Bye.",
+      "tokens": [
+        50843,
+        4621,
+        13,
+        50854
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.41654071807861326,
+      "compression_ratio": 1.2815533980582525,
+      "no_speech_prob": 2.3051609232549453e-11
+    }
+  ],
+  "language": "en"
+}

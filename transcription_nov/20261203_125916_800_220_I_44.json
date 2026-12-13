@@ -1,0 +1,66 @@
+{
+  "text": " Paging. All samples to reception, please. All samples to reception.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.72,
+      "text": " Paging.",
+      "tokens": [
+        50365,
+        430,
+        3568,
+        13,
+        50401
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32425219362432306,
+      "compression_ratio": 1.34,
+      "no_speech_prob": 5.924698925907634e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.62,
+      "end": 3.66,
+      "text": " All samples to reception, please.",
+      "tokens": [
+        50446,
+        1057,
+        10938,
+        281,
+        21682,
+        11,
+        1767,
+        13,
+        50548
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32425219362432306,
+      "compression_ratio": 1.34,
+      "no_speech_prob": 5.924698925907634e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 3.74,
+      "end": 4.96,
+      "text": " All samples to reception.",
+      "tokens": [
+        50552,
+        1057,
+        10938,
+        281,
+        21682,
+        13,
+        50613
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32425219362432306,
+      "compression_ratio": 1.34,
+      "no_speech_prob": 5.924698925907634e-11
+    }
+  ],
+  "language": "en"
+}

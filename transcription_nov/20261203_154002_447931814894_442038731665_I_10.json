@@ -1,0 +1,450 @@
+{
+  "text": " Can I help? Oh, good afternoon. I've missed my callback. I phoned to speak to a doctor, and I prepped the callback thing, and I want to miss it. Is there any chance I can speak to a doctor now? Your name? Jean Hyland. It's three o'clock, OK? What's your date of birth? 21st of the 2nd, 55. Your name? Oh, Jean Hyland. And the reason for the call-in brief? It's to do with medication. OK. I'll give you a callback shortly. Lovely. Thank you. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.32,
+      "text": " Can I help?",
+      "tokens": [
+        50365,
+        1664,
+        286,
+        854,
+        30,
+        50381
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 0.84,
+      "end": 1.68,
+      "text": " Oh, good afternoon.",
+      "tokens": [
+        50407,
+        876,
+        11,
+        665,
+        6499,
+        13,
+        50449
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 2.56,
+      "end": 3.86,
+      "text": " I've missed my callback.",
+      "tokens": [
+        50493,
+        286,
+        600,
+        6721,
+        452,
+        818,
+        3207,
+        13,
+        50558
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 3.96,
+      "end": 5.04,
+      "text": " I phoned to speak to a doctor,",
+      "tokens": [
+        50563,
+        286,
+        903,
+        19009,
+        281,
+        1710,
+        281,
+        257,
+        4631,
+        11,
+        50617
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 5.26,
+      "end": 7.34,
+      "text": " and I prepped the callback thing,",
+      "tokens": [
+        50628,
+        293,
+        286,
+        659,
+        3320,
+        264,
+        818,
+        3207,
+        551,
+        11,
+        50732
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 7.46,
+      "end": 8.540000000000001,
+      "text": " and I want to miss it.",
+      "tokens": [
+        50738,
+        293,
+        286,
+        528,
+        281,
+        1713,
+        309,
+        13,
+        50792
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 8.88,
+      "end": 11.14,
+      "text": " Is there any chance I can speak to a doctor now?",
+      "tokens": [
+        50809,
+        1119,
+        456,
+        604,
+        2931,
+        286,
+        393,
+        1710,
+        281,
+        257,
+        4631,
+        586,
+        30,
+        50922
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 12.040000000000001,
+      "end": 12.44,
+      "text": " Your name?",
+      "tokens": [
+        50967,
+        2260,
+        1315,
+        30,
+        50987
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 13.32,
+      "end": 14.040000000000001,
+      "text": " Jean Hyland.",
+      "tokens": [
+        51031,
+        13854,
+        5701,
+        1661,
+        13,
+        51067
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 14.16,
+      "end": 15.22,
+      "text": " It's three o'clock, OK?",
+      "tokens": [
+        51073,
+        467,
+        311,
+        1045,
+        277,
+        6,
+        9023,
+        11,
+        2264,
+        30,
+        51126
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 16.66,
+      "end": 17.88,
+      "text": " What's your date of birth?",
+      "tokens": [
+        51198,
+        708,
+        311,
+        428,
+        4002,
+        295,
+        3965,
+        30,
+        51259
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 18.64,
+      "end": 20.22,
+      "text": " 21st of the 2nd, 55.",
+      "tokens": [
+        51297,
+        5080,
+        372,
+        295,
+        264,
+        568,
+        273,
+        11,
+        12330,
+        13,
+        51376
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 12,
+      "seek": 0,
+      "start": 22.44,
+      "end": 23.12,
+      "text": " Your name?",
+      "tokens": [
+        51487,
+        2260,
+        1315,
+        30,
+        51521
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 13,
+      "seek": 0,
+      "start": 23.22,
+      "end": 23.6,
+      "text": " Oh, Jean Hyland.",
+      "tokens": [
+        51526,
+        876,
+        11,
+        13854,
+        5701,
+        1661,
+        13,
+        51545
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 14,
+      "seek": 0,
+      "start": 23.66,
+      "end": 24.68,
+      "text": " And the reason for the call-in brief?",
+      "tokens": [
+        51548,
+        400,
+        264,
+        1778,
+        337,
+        264,
+        818,
+        12,
+        259,
+        5353,
+        30,
+        51599
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 15,
+      "seek": 0,
+      "start": 25.240000000000002,
+      "end": 26.5,
+      "text": " It's to do with medication.",
+      "tokens": [
+        51627,
+        467,
+        311,
+        281,
+        360,
+        365,
+        13851,
+        13,
+        51690
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 16,
+      "seek": 0,
+      "start": 27.26,
+      "end": 27.54,
+      "text": " OK.",
+      "tokens": [
+        51728,
+        2264,
+        13,
+        51742
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 17,
+      "seek": 0,
+      "start": 27.76,
+      "end": 28.82,
+      "text": " I'll give you a callback shortly.",
+      "tokens": [
+        51753,
+        286,
+        603,
+        976,
+        291,
+        257,
+        818,
+        3207,
+        13392,
+        13,
+        51806
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 18,
+      "seek": 0,
+      "start": 29.400000000000002,
+      "end": 29.72,
+      "text": " Lovely.",
+      "tokens": [
+        51835,
+        33925,
+        13,
+        51851
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31927411149187784,
+      "compression_ratio": 1.6311787072243347,
+      "no_speech_prob": 6.751701281393352e-11
+    },
+    {
+      "id": 19,
+      "seek": 2972,
+      "start": 29.72,
+      "end": 30.279999999999998,
+      "text": " Thank you.",
+      "tokens": [
+        50365,
+        1044,
+        291,
+        13,
+        50393
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5738020420074463,
+      "compression_ratio": 0.6521739130434783,
+      "no_speech_prob": 4.167752080952436e-12
+    },
+    {
+      "id": 20,
+      "seek": 2972,
+      "start": 30.4,
+      "end": 30.64,
+      "text": " Bye.",
+      "tokens": [
+        50399,
+        4621,
+        13,
+        50411
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5738020420074463,
+      "compression_ratio": 0.6521739130434783,
+      "no_speech_prob": 4.167752080952436e-12
+    }
+  ],
+  "language": "en"
+}

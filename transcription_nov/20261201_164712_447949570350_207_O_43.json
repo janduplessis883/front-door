@@ -1,0 +1,131 @@
+{
+  "text": " Hi, this is the Observatory Studios. I'm sorry we cannot take your call right now. If this is urgent, please do give me a ring on my mobile on 07949 570 350. Many thanks. Please leave your message.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.14,
+      "text": " Hi, this is the Observatory Studios.",
+      "tokens": [
+        50365,
+        2421,
+        11,
+        341,
+        307,
+        264,
+        42547,
+        4745,
+        23005,
+        13,
+        50472
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21148145394247087,
+      "compression_ratio": 1.270967741935484,
+      "no_speech_prob": 3.5040935431052134e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.42,
+      "end": 4.2,
+      "text": " I'm sorry we cannot take your call right now.",
+      "tokens": [
+        50486,
+        286,
+        478,
+        2597,
+        321,
+        2644,
+        747,
+        428,
+        818,
+        558,
+        586,
+        13,
+        50575
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21148145394247087,
+      "compression_ratio": 1.270967741935484,
+      "no_speech_prob": 3.5040935431052134e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 4.68,
+      "end": 12.3,
+      "text": " If this is urgent, please do give me a ring on my mobile on 07949 570 350.",
+      "tokens": [
+        50599,
+        759,
+        341,
+        307,
+        19022,
+        11,
+        1767,
+        360,
+        976,
+        385,
+        257,
+        4875,
+        322,
+        452,
+        6013,
+        322,
+        1958,
+        32042,
+        14938,
+        1025,
+        5867,
+        18065,
+        13,
+        50980
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21148145394247087,
+      "compression_ratio": 1.270967741935484,
+      "no_speech_prob": 3.5040935431052134e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 13.08,
+      "end": 13.74,
+      "text": " Many thanks.",
+      "tokens": [
+        51019,
+        5126,
+        3231,
+        13,
+        51052
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21148145394247087,
+      "compression_ratio": 1.270967741935484,
+      "no_speech_prob": 3.5040935431052134e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 14.84,
+      "end": 15.88,
+      "text": " Please leave your message.",
+      "tokens": [
+        51107,
+        2555,
+        1856,
+        428,
+        3636,
+        13,
+        51159
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21148145394247087,
+      "compression_ratio": 1.270967741935484,
+      "no_speech_prob": 3.5040935431052134e-11
+    }
+  ],
+  "language": "en"
+}

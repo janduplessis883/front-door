@@ -1,0 +1,1 @@
+Bluetooth messaging service. The person you are calling is unable to take your call. Please leave your message after the tone. To re-record your message, key hash at any time. Hi there, it's just Dr. Stan Lime calling from Stanhope News. Probably a couple of hours before you're expecting a call, so don't worry, we'll call back a bit later. Thanks, bye.

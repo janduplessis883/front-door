@@ -1,0 +1,278 @@
+{
+  "text": " Hi, how can I help? Good afternoon. I've got a telephone appointment with Rebecca Logan today at 12 o'clock. Yes. Shall I wait for a call or will you put me through, please? Wait for the call. She'll call me herself, yes? Yes. Okay, thank you. Thank you. Have a good day. Bye-bye. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.84,
+      "text": " Hi, how can I help?",
+      "tokens": [
+        50365,
+        2421,
+        11,
+        577,
+        393,
+        286,
+        854,
+        30,
+        50407
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2471460195688101,
+      "compression_ratio": 1.3902439024390243,
+      "no_speech_prob": 5.787601994877711e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.62,
+      "end": 2.2800000000000002,
+      "text": " Good afternoon.",
+      "tokens": [
+        50446,
+        2205,
+        6499,
+        13,
+        50479
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2471460195688101,
+      "compression_ratio": 1.3902439024390243,
+      "no_speech_prob": 5.787601994877711e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 2.7800000000000002,
+      "end": 6.5200000000000005,
+      "text": " I've got a telephone appointment with Rebecca Logan today at 12 o'clock.",
+      "tokens": [
+        50504,
+        286,
+        600,
+        658,
+        257,
+        19800,
+        13653,
+        365,
+        19381,
+        22689,
+        965,
+        412,
+        2272,
+        277,
+        6,
+        9023,
+        13,
+        50691
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2471460195688101,
+      "compression_ratio": 1.3902439024390243,
+      "no_speech_prob": 5.787601994877711e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 6.74,
+      "end": 6.94,
+      "text": " Yes.",
+      "tokens": [
+        50702,
+        1079,
+        13,
+        50712
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2471460195688101,
+      "compression_ratio": 1.3902439024390243,
+      "no_speech_prob": 5.787601994877711e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 7.640000000000001,
+      "end": 11.94,
+      "text": " Shall I wait for a call or will you put me through, please?",
+      "tokens": [
+        50747,
+        12128,
+        286,
+        1699,
+        337,
+        257,
+        818,
+        420,
+        486,
+        291,
+        829,
+        385,
+        807,
+        11,
+        1767,
+        30,
+        50962
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2471460195688101,
+      "compression_ratio": 1.3902439024390243,
+      "no_speech_prob": 5.787601994877711e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 12.700000000000001,
+      "end": 13.46,
+      "text": " Wait for the call.",
+      "tokens": [
+        51000,
+        3802,
+        337,
+        264,
+        818,
+        13,
+        51038
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2471460195688101,
+      "compression_ratio": 1.3902439024390243,
+      "no_speech_prob": 5.787601994877711e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 14.34,
+      "end": 15.66,
+      "text": " She'll call me herself, yes?",
+      "tokens": [
+        51082,
+        1240,
+        603,
+        818,
+        385,
+        7530,
+        11,
+        2086,
+        30,
+        51148
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2471460195688101,
+      "compression_ratio": 1.3902439024390243,
+      "no_speech_prob": 5.787601994877711e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 15.74,
+      "end": 16.0,
+      "text": " Yes.",
+      "tokens": [
+        51152,
+        1079,
+        13,
+        51165
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2471460195688101,
+      "compression_ratio": 1.3902439024390243,
+      "no_speech_prob": 5.787601994877711e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 16.8,
+      "end": 17.5,
+      "text": " Okay, thank you.",
+      "tokens": [
+        51205,
+        1033,
+        11,
+        1309,
+        291,
+        13,
+        51240
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2471460195688101,
+      "compression_ratio": 1.3902439024390243,
+      "no_speech_prob": 5.787601994877711e-11
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 17.7,
+      "end": 18.04,
+      "text": " Thank you.",
+      "tokens": [
+        51250,
+        1044,
+        291,
+        13,
+        51267
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2471460195688101,
+      "compression_ratio": 1.3902439024390243,
+      "no_speech_prob": 5.787601994877711e-11
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 18.080000000000002,
+      "end": 18.52,
+      "text": " Have a good day.",
+      "tokens": [
+        51269,
+        3560,
+        257,
+        665,
+        786,
+        13,
+        51291
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2471460195688101,
+      "compression_ratio": 1.3902439024390243,
+      "no_speech_prob": 5.787601994877711e-11
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 18.6,
+      "end": 18.92,
+      "text": " Bye-bye.",
+      "tokens": [
+        51295,
+        4621,
+        12,
+        6650,
+        13,
+        51311
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2471460195688101,
+      "compression_ratio": 1.3902439024390243,
+      "no_speech_prob": 5.787601994877711e-11
+    },
+    {
+      "id": 12,
+      "seek": 0,
+      "start": 19.26,
+      "end": 19.44,
+      "text": " Bye.",
+      "tokens": [
+        51328,
+        4621,
+        13,
+        51337
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2471460195688101,
+      "compression_ratio": 1.3902439024390243,
+      "no_speech_prob": 5.787601994877711e-11
+    }
+  ],
+  "language": "en"
+}

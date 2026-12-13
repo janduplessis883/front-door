@@ -1,0 +1,79 @@
+{
+  "text": " 100 year old 100 year old to get here I need to raise",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "text": " 100 year old",
+      "tokens": [
+        50365,
+        2319,
+        1064,
+        1331,
+        50565
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.120745119841202,
+      "compression_ratio": 1.127659574468085,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 8.72,
+      "end": 12.72,
+      "text": " 100 year old",
+      "tokens": [
+        50801,
+        2319,
+        1064,
+        1331,
+        51001
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.120745119841202,
+      "compression_ratio": 1.127659574468085,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 14.84,
+      "end": 19.44,
+      "text": " to get here",
+      "tokens": [
+        51107,
+        281,
+        483,
+        510,
+        51337
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.120745119841202,
+      "compression_ratio": 1.127659574468085,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 19.66,
+      "end": 25.0,
+      "text": " I need to raise",
+      "tokens": [
+        51348,
+        286,
+        643,
+        281,
+        5300,
+        51615
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -4.120745119841202,
+      "compression_ratio": 1.127659574468085,
+      "no_speech_prob": 8.711977667053006e-11
+    }
+  ],
+  "language": "en"
+}

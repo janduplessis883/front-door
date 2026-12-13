@@ -1,0 +1,343 @@
+{
+  "text": " Stanley, how can I help? Yes, I spoke to Dr. Stanley yesterday and she was going to see me because I had a therapist appointment. She said if my eye isn't better that I need to ring in the morning and try to see somebody. What's your date of birth? 29th of the 4th of 71. Your name? Ray Francis. GP will give you a call shortly. OK, thank you. Bye-bye. Bye-bye. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.9400000000000001,
+      "text": " Stanley, how can I help?",
+      "tokens": [
+        50365,
+        28329,
+        11,
+        577,
+        393,
+        286,
+        854,
+        30,
+        50412
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3346927936260517,
+      "compression_ratio": 1.4878048780487805,
+      "no_speech_prob": 1.967371127120643e-10
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.4000000000000001,
+      "end": 4.0600000000000005,
+      "text": " Yes, I spoke to Dr. Stanley yesterday",
+      "tokens": [
+        50435,
+        1079,
+        11,
+        286,
+        7179,
+        281,
+        2491,
+        13,
+        28329,
+        5186,
+        50568
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3346927936260517,
+      "compression_ratio": 1.4878048780487805,
+      "no_speech_prob": 1.967371127120643e-10
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 4.0600000000000005,
+      "end": 5.64,
+      "text": " and she was going to see me",
+      "tokens": [
+        50568,
+        293,
+        750,
+        390,
+        516,
+        281,
+        536,
+        385,
+        50647
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3346927936260517,
+      "compression_ratio": 1.4878048780487805,
+      "no_speech_prob": 1.967371127120643e-10
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 5.64,
+      "end": 7.22,
+      "text": " because I had a therapist appointment.",
+      "tokens": [
+        50647,
+        570,
+        286,
+        632,
+        257,
+        19830,
+        13653,
+        13,
+        50726
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3346927936260517,
+      "compression_ratio": 1.4878048780487805,
+      "no_speech_prob": 1.967371127120643e-10
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 7.5,
+      "end": 9.42,
+      "text": " She said if my eye isn't better",
+      "tokens": [
+        50740,
+        1240,
+        848,
+        498,
+        452,
+        3313,
+        1943,
+        380,
+        1101,
+        50836
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3346927936260517,
+      "compression_ratio": 1.4878048780487805,
+      "no_speech_prob": 1.967371127120643e-10
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 9.42,
+      "end": 11.5,
+      "text": " that I need to ring in the morning",
+      "tokens": [
+        50836,
+        300,
+        286,
+        643,
+        281,
+        4875,
+        294,
+        264,
+        2446,
+        50940
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3346927936260517,
+      "compression_ratio": 1.4878048780487805,
+      "no_speech_prob": 1.967371127120643e-10
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 11.5,
+      "end": 12.82,
+      "text": " and try to see somebody.",
+      "tokens": [
+        50940,
+        293,
+        853,
+        281,
+        536,
+        2618,
+        13,
+        51006
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3346927936260517,
+      "compression_ratio": 1.4878048780487805,
+      "no_speech_prob": 1.967371127120643e-10
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 13.120000000000001,
+      "end": 14.08,
+      "text": " What's your date of birth?",
+      "tokens": [
+        51021,
+        708,
+        311,
+        428,
+        4002,
+        295,
+        3965,
+        30,
+        51069
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3346927936260517,
+      "compression_ratio": 1.4878048780487805,
+      "no_speech_prob": 1.967371127120643e-10
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 14.46,
+      "end": 16.080000000000002,
+      "text": " 29th of the 4th of 71.",
+      "tokens": [
+        51088,
+        9413,
+        392,
+        295,
+        264,
+        1017,
+        392,
+        295,
+        30942,
+        13,
+        51169
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3346927936260517,
+      "compression_ratio": 1.4878048780487805,
+      "no_speech_prob": 1.967371127120643e-10
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 16.6,
+      "end": 17.04,
+      "text": " Your name?",
+      "tokens": [
+        51195,
+        2260,
+        1315,
+        30,
+        51217
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3346927936260517,
+      "compression_ratio": 1.4878048780487805,
+      "no_speech_prob": 1.967371127120643e-10
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 17.580000000000002,
+      "end": 18.240000000000002,
+      "text": " Ray Francis.",
+      "tokens": [
+        51244,
+        10883,
+        19648,
+        13,
+        51277
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3346927936260517,
+      "compression_ratio": 1.4878048780487805,
+      "no_speech_prob": 1.967371127120643e-10
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 18.68,
+      "end": 19.88,
+      "text": " GP will give you a call shortly.",
+      "tokens": [
+        51299,
+        26039,
+        486,
+        976,
+        291,
+        257,
+        818,
+        13392,
+        13,
+        51359
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3346927936260517,
+      "compression_ratio": 1.4878048780487805,
+      "no_speech_prob": 1.967371127120643e-10
+    },
+    {
+      "id": 12,
+      "seek": 0,
+      "start": 20.5,
+      "end": 21.5,
+      "text": " OK, thank you.",
+      "tokens": [
+        51390,
+        2264,
+        11,
+        1309,
+        291,
+        13,
+        51440
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3346927936260517,
+      "compression_ratio": 1.4878048780487805,
+      "no_speech_prob": 1.967371127120643e-10
+    },
+    {
+      "id": 13,
+      "seek": 0,
+      "start": 21.7,
+      "end": 21.96,
+      "text": " Bye-bye.",
+      "tokens": [
+        51450,
+        4621,
+        12,
+        6650,
+        13,
+        51463
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3346927936260517,
+      "compression_ratio": 1.4878048780487805,
+      "no_speech_prob": 1.967371127120643e-10
+    },
+    {
+      "id": 14,
+      "seek": 0,
+      "start": 21.96,
+      "end": 22.06,
+      "text": " Bye-bye.",
+      "tokens": [
+        51463,
+        4621,
+        12,
+        6650,
+        13,
+        51468
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3346927936260517,
+      "compression_ratio": 1.4878048780487805,
+      "no_speech_prob": 1.967371127120643e-10
+    },
+    {
+      "id": 15,
+      "seek": 0,
+      "start": 22.46,
+      "end": 22.82,
+      "text": " Bye.",
+      "tokens": [
+        51488,
+        4621,
+        13,
+        51506
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3346927936260517,
+      "compression_ratio": 1.4878048780487805,
+      "no_speech_prob": 1.967371127120643e-10
+    }
+  ],
+  "language": "en"
+}

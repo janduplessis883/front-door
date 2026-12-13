@@ -1,0 +1,48 @@
+{
+  "text": " the EE voicemail. I'm sorry but the person you've called is not available. Please leave your message after the tone.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.44,
+      "text": " the EE voicemail. I'm sorry but the person you've called is not available. Please leave your message after the tone.",
+      "tokens": [
+        50365,
+        264,
+        33685,
+        1650,
+        46343,
+        864,
+        13,
+        286,
+        478,
+        2597,
+        457,
+        264,
+        954,
+        291,
+        600,
+        1219,
+        307,
+        406,
+        2435,
+        13,
+        2555,
+        1856,
+        428,
+        3636,
+        934,
+        264,
+        8027,
+        13,
+        50687
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30179017384847007,
+      "compression_ratio": 1.1485148514851484,
+      "no_speech_prob": 2.6290454188671042e-11
+    }
+  ],
+  "language": "en"
+}

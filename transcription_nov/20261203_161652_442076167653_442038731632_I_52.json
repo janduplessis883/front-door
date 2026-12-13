@@ -1,0 +1,23 @@
+{
+  "text": " tengah",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.82,
+      "text": " tengah",
+      "tokens": [
+        50410,
+        10370,
+        545,
+        50456
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.191440582275391,
+      "compression_ratio": 0.42857142857142855,
+      "no_speech_prob": 2.194345538608644e-10
+    }
+  ],
+  "language": "en"
+}

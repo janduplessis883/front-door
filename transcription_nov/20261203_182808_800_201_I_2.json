@@ -1,0 +1,48 @@
+{
+  "text": " Paging. Reception closing. Recession is closing.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.56,
+      "text": " Paging.",
+      "tokens": [
+        50365,
+        430,
+        3568,
+        13,
+        50393
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3822556663961971,
+      "compression_ratio": 1.2307692307692308,
+      "no_speech_prob": 5.231346952849769e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.92,
+      "end": 5.04,
+      "text": " Reception closing. Recession is closing.",
+      "tokens": [
+        50511,
+        1300,
+        7311,
+        10377,
+        13,
+        1300,
+        29881,
+        307,
+        10377,
+        13,
+        50617
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3822556663961971,
+      "compression_ratio": 1.2307692307692308,
+      "no_speech_prob": 5.231346952849769e-11
+    }
+  ],
+  "language": "en"
+}

@@ -1,0 +1,24 @@
+﻿LLM Classification,True Appointment classes
+duty GP,GP
+reception,
+prescription team,Pharmacist ARRS
+unknown,
+clinical review,GP
+clinical pharmacist,Pharmacist ARRS
+referrals team,
+practice nurse,Nurses
+routine GP,GP
+administration,
+first contact physiotherapist,Physio
+hospital team,
+urgent treatment centre,
+mental health team,
+midwifery,
+other,
+healthcare assistant,HCA
+community pharmacy,
+safeguarding team,
+A&E,
+NHS 111,
+practice manager,
+optometrist

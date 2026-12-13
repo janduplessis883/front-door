@@ -1,0 +1,126 @@
+{
+  "text": " Sorry that you lost it to me. Sorry, am I discussing it? Okay. I'm sorry. I'll be trying. Bye-bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.6,
+      "text": " Sorry that you lost it to me.",
+      "tokens": [
+        50365,
+        4919,
+        300,
+        291,
+        2731,
+        309,
+        281,
+        385,
+        13,
+        50495
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -3.459299260919744,
+      "compression_ratio": 1.0769230769230769,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.22,
+      "end": 4.58,
+      "text": " Sorry, am I discussing it?",
+      "tokens": [
+        50526,
+        4919,
+        11,
+        669,
+        286,
+        10850,
+        309,
+        30,
+        50594
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -3.459299260919744,
+      "compression_ratio": 1.0769230769230769,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 6.28,
+      "end": 7.48,
+      "text": " Okay.",
+      "tokens": [
+        50679,
+        1033,
+        13,
+        50739
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -3.459299260919744,
+      "compression_ratio": 1.0769230769230769,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 13.92,
+      "end": 15.38,
+      "text": " I'm sorry.",
+      "tokens": [
+        51061,
+        286,
+        478,
+        2597,
+        13,
+        51134
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -3.459299260919744,
+      "compression_ratio": 1.0769230769230769,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 16.1,
+      "end": 17.52,
+      "text": " I'll be trying.",
+      "tokens": [
+        51170,
+        286,
+        603,
+        312,
+        1382,
+        13,
+        51241
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -3.459299260919744,
+      "compression_ratio": 1.0769230769230769,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 21.52,
+      "end": 23.56,
+      "text": " Bye-bye.",
+      "tokens": [
+        51441,
+        4621,
+        12,
+        6650,
+        13,
+        51543
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -3.459299260919744,
+      "compression_ratio": 1.0769230769230769,
+      "no_speech_prob": 8.711977667053006e-11
+    }
+  ],
+  "language": "en"
+}

@@ -1,0 +1,56 @@
+{
+  "text": " Hi, this is the Observatory Studios. I'm sorry we cannot take your call right now.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.16,
+      "text": " Hi, this is the Observatory Studios.",
+      "tokens": [
+        50365,
+        2421,
+        11,
+        341,
+        307,
+        264,
+        42547,
+        4745,
+        23005,
+        13,
+        50473
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3156573677062988,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 5.63008710832702e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.16,
+      "end": 4.24,
+      "text": " I'm sorry we cannot take your call right now.",
+      "tokens": [
+        50473,
+        286,
+        478,
+        2597,
+        321,
+        2644,
+        747,
+        428,
+        818,
+        558,
+        586,
+        13,
+        50577
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3156573677062988,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 5.63008710832702e-12
+    }
+  ],
+  "language": "en"
+}

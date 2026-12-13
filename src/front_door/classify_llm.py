@@ -23,8 +23,8 @@ else:
     from classification_checkpoint import load_results, save_results
     import primary_care_categories as categories
 
-INPUT_DIR = Path("/Users/janduplessis/code/janduplessis883/front-door-data/june-transcript")
-OUTPUT_DIR = Path("/Users/janduplessis/code/janduplessis883/front-door-data/june-csv")
+INPUT_DIR = Path("/Users/janduplessis/code/janduplessis883/front-door-data/nov-transcript")
+OUTPUT_DIR = Path("/Users/janduplessis/code/janduplessis883/front-door-data/nov-csv")
 BATCH_SIZE = 10
 MAX_ITEMS = None
 MODEL = "Inkling-2-Mini-4bit"

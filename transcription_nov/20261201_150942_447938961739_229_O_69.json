@@ -1,0 +1,32 @@
+{
+  "text": " to get gas voicemail the person you're calling",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.72,
+      "text": " to get gas voicemail the person you're calling",
+      "tokens": [
+        50365,
+        281,
+        483,
+        4211,
+        1650,
+        46343,
+        864,
+        264,
+        954,
+        291,
+        434,
+        5141,
+        50601
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6371041706630162,
+      "compression_ratio": 0.8679245283018868,
+      "no_speech_prob": 5.4471614718831773e-11
+    }
+  ],
+  "language": "en"
+}

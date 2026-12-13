@@ -1,0 +1,349 @@
+{
+  "text": " Good afternoon Stan, how can I help? Hi, good afternoon. I'm getting in touch because I would like to speak to a doctor. Actually, I talked to Olivia Orr last week. She brought me a referral letter for my private... Sorry, 27th? Mm-hmm. 02? Mm-hmm. 1977. Your name? I'm Modena Pastor. Okay, GP's going to give you a call shortly, okay? Okay, thank you. No worries, bye. Thank you.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.46,
+      "text": " Good afternoon Stan, how can I help?",
+      "tokens": [
+        50365,
+        2205,
+        6499,
+        10061,
+        11,
+        577,
+        393,
+        286,
+        854,
+        30,
+        50438
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3736562158307459,
+      "compression_ratio": 1.4075630252100841,
+      "no_speech_prob": 2.197134314763094e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.32,
+      "end": 3.2800000000000002,
+      "text": " Hi, good afternoon.",
+      "tokens": [
+        50481,
+        2421,
+        11,
+        665,
+        6499,
+        13,
+        50529
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3736562158307459,
+      "compression_ratio": 1.4075630252100841,
+      "no_speech_prob": 2.197134314763094e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 3.46,
+      "end": 7.4,
+      "text": " I'm getting in touch because I would like to speak to a doctor.",
+      "tokens": [
+        50538,
+        286,
+        478,
+        1242,
+        294,
+        2557,
+        570,
+        286,
+        576,
+        411,
+        281,
+        1710,
+        281,
+        257,
+        4631,
+        13,
+        50735
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3736562158307459,
+      "compression_ratio": 1.4075630252100841,
+      "no_speech_prob": 2.197134314763094e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 7.6000000000000005,
+      "end": 11.18,
+      "text": " Actually, I talked to Olivia Orr last week.",
+      "tokens": [
+        50745,
+        5135,
+        11,
+        286,
+        2825,
+        281,
+        26023,
+        1610,
+        81,
+        1036,
+        1243,
+        13,
+        50924
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3736562158307459,
+      "compression_ratio": 1.4075630252100841,
+      "no_speech_prob": 2.197134314763094e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 11.18,
+      "end": 16.18,
+      "text": " She brought me a referral letter for my private...",
+      "tokens": [
+        50924,
+        1240,
+        3038,
+        385,
+        257,
+        33494,
+        5063,
+        337,
+        452,
+        4551,
+        485,
+        51174
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3736562158307459,
+      "compression_ratio": 1.4075630252100841,
+      "no_speech_prob": 2.197134314763094e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 16.18,
+      "end": 18.18,
+      "text": " Sorry, 27th?",
+      "tokens": [
+        51174,
+        4919,
+        11,
+        7634,
+        392,
+        30,
+        51274
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3736562158307459,
+      "compression_ratio": 1.4075630252100841,
+      "no_speech_prob": 2.197134314763094e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 18.8,
+      "end": 19.12,
+      "text": " Mm-hmm.",
+      "tokens": [
+        51305,
+        8266,
+        12,
+        10250,
+        13,
+        51321
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3736562158307459,
+      "compression_ratio": 1.4075630252100841,
+      "no_speech_prob": 2.197134314763094e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 20.0,
+      "end": 20.44,
+      "text": " 02?",
+      "tokens": [
+        51365,
+        37202,
+        30,
+        51387
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3736562158307459,
+      "compression_ratio": 1.4075630252100841,
+      "no_speech_prob": 2.197134314763094e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 20.96,
+      "end": 21.32,
+      "text": " Mm-hmm.",
+      "tokens": [
+        51413,
+        8266,
+        12,
+        10250,
+        13,
+        51431
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3736562158307459,
+      "compression_ratio": 1.4075630252100841,
+      "no_speech_prob": 2.197134314763094e-11
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 22.72,
+      "end": 23.240000000000002,
+      "text": " 1977.",
+      "tokens": [
+        51501,
+        35092,
+        13,
+        51527
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3736562158307459,
+      "compression_ratio": 1.4075630252100841,
+      "no_speech_prob": 2.197134314763094e-11
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 24.22,
+      "end": 24.84,
+      "text": " Your name?",
+      "tokens": [
+        51576,
+        2260,
+        1315,
+        30,
+        51607
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3736562158307459,
+      "compression_ratio": 1.4075630252100841,
+      "no_speech_prob": 2.197134314763094e-11
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 25.740000000000002,
+      "end": 26.7,
+      "text": " I'm Modena Pastor.",
+      "tokens": [
+        51652,
+        286,
+        478,
+        6583,
+        4118,
+        34289,
+        13,
+        51700
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3736562158307459,
+      "compression_ratio": 1.4075630252100841,
+      "no_speech_prob": 2.197134314763094e-11
+    },
+    {
+      "id": 12,
+      "seek": 0,
+      "start": 27.2,
+      "end": 29.22,
+      "text": " Okay, GP's going to give you a call shortly, okay?",
+      "tokens": [
+        51725,
+        1033,
+        11,
+        26039,
+        311,
+        516,
+        281,
+        976,
+        291,
+        257,
+        818,
+        13392,
+        11,
+        1392,
+        30,
+        51826
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3736562158307459,
+      "compression_ratio": 1.4075630252100841,
+      "no_speech_prob": 2.197134314763094e-11
+    },
+    {
+      "id": 13,
+      "seek": 3000,
+      "start": 30.0,
+      "end": 30.8,
+      "text": " Okay, thank you.",
+      "tokens": [
+        50365,
+        1033,
+        11,
+        1309,
+        291,
+        13,
+        50405
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30315728187561036,
+      "compression_ratio": 0.9777777777777777,
+      "no_speech_prob": 3.1542507321347113e-12
+    },
+    {
+      "id": 14,
+      "seek": 3000,
+      "start": 30.98,
+      "end": 31.66,
+      "text": " No worries, bye.",
+      "tokens": [
+        50414,
+        883,
+        16340,
+        11,
+        6543,
+        13,
+        50448
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30315728187561036,
+      "compression_ratio": 0.9777777777777777,
+      "no_speech_prob": 3.1542507321347113e-12
+    },
+    {
+      "id": 15,
+      "seek": 3000,
+      "start": 32.14,
+      "end": 32.64,
+      "text": " Thank you.",
+      "tokens": [
+        50472,
+        1044,
+        291,
+        13,
+        50497
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.30315728187561036,
+      "compression_ratio": 0.9777777777777777,
+      "no_speech_prob": 3.1542507321347113e-12
+    }
+  ],
+  "language": "en"
+}

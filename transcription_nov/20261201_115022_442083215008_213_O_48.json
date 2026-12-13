@@ -1,0 +1,83 @@
+{
+  "text": " You have reached gynaecology reception in Twickenham House. Please do not leave a message on this voicemail. If you are calling about...",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 3.4,
+      "text": " You have reached gynaecology reception in Twickenham House.",
+      "tokens": [
+        50365,
+        509,
+        362,
+        6488,
+        15823,
+        629,
+        3045,
+        1793,
+        21682,
+        294,
+        2574,
+        3830,
+        4822,
+        4928,
+        13,
+        50535
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2436833014855018,
+      "compression_ratio": 1.1929824561403508,
+      "no_speech_prob": 1.0548589779446615e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.8200000000000003,
+      "end": 6.16,
+      "text": " Please do not leave a message on this voicemail.",
+      "tokens": [
+        50556,
+        2555,
+        360,
+        406,
+        1856,
+        257,
+        3636,
+        322,
+        341,
+        1650,
+        46343,
+        864,
+        13,
+        50673
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2436833014855018,
+      "compression_ratio": 1.1929824561403508,
+      "no_speech_prob": 1.0548589779446615e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 6.88,
+      "end": 7.82,
+      "text": " If you are calling about...",
+      "tokens": [
+        50709,
+        759,
+        291,
+        366,
+        5141,
+        466,
+        485,
+        50756
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2436833014855018,
+      "compression_ratio": 1.1929824561403508,
+      "no_speech_prob": 1.0548589779446615e-11
+    }
+  ],
+  "language": "en"
+}

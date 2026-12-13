@@ -1,0 +1,61 @@
+{
+  "text": " Hello, welcome to Love Day Kensington. If you know the extension number you require, please I have time for you.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.48,
+      "text": " Hello, welcome to Love Day Kensington. If you know the extension number you require, please",
+      "tokens": [
+        50365,
+        2425,
+        11,
+        2928,
+        281,
+        5956,
+        5226,
+        33265,
+        20251,
+        13,
+        759,
+        291,
+        458,
+        264,
+        10320,
+        1230,
+        291,
+        3651,
+        11,
+        1767,
+        50639
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22930891617484714,
+      "compression_ratio": 1.0705882352941176,
+      "no_speech_prob": 1.5023475519182483e-11
+    },
+    {
+      "id": 1,
+      "seek": 548,
+      "start": 5.48,
+      "end": 35.46,
+      "text": " I have time for you.",
+      "tokens": [
+        50365,
+        286,
+        362,
+        565,
+        337,
+        291,
+        13,
+        51864
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -1.6898971133761935,
+      "compression_ratio": 0.7142857142857143,
+      "no_speech_prob": 1.1329904028856141e-12
+    }
+  ],
+  "language": "en"
+}

@@ -1,0 +1,59 @@
+{
+  "text": " If the person you are calling can't take your call at the moment, please leave your message after the phone.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.08,
+      "text": " If the person you are calling can't take your call at the moment, please leave your message",
+      "tokens": [
+        50365,
+        759,
+        264,
+        954,
+        291,
+        366,
+        5141,
+        393,
+        380,
+        747,
+        428,
+        818,
+        412,
+        264,
+        1623,
+        11,
+        1767,
+        1856,
+        428,
+        3636,
+        50669
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.321606057030814,
+      "compression_ratio": 1.2134831460674158,
+      "no_speech_prob": 6.132470399544676e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 6.08,
+      "end": 7.82,
+      "text": " after the phone.",
+      "tokens": [
+        50669,
+        934,
+        264,
+        2593,
+        13,
+        50756
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.321606057030814,
+      "compression_ratio": 1.2134831460674158,
+      "no_speech_prob": 6.132470399544676e-12
+    }
+  ],
+  "language": "en"
+}

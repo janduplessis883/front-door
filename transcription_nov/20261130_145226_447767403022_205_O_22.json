@@ -1,0 +1,37 @@
+{
+  "text": " The Vodafone voicemail service for 07767404.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": " The Vodafone voicemail service for 07767404.",
+      "tokens": [
+        50365,
+        440,
+        691,
+        378,
+        2792,
+        546,
+        1650,
+        46343,
+        864,
+        2643,
+        337,
+        1958,
+        17512,
+        22452,
+        5254,
+        19,
+        13,
+        50665
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.33080000626413447,
+      "compression_ratio": 0.88,
+      "no_speech_prob": 2.012152944264045e-11
+    }
+  ],
+  "language": "en"
+}

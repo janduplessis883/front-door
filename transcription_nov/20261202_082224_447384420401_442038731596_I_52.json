@@ -1,0 +1,184 @@
+{
+  "text": " I'm calling you because I've had a call from my daughter last week from the doctor because she has insomnia. And she stole my daughter. My daughter. Yeah, my daughter. My asthma. My asthma. 18th of October, 2011. Okay, 18th of October.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 12.94,
+      "text": " I'm calling you because I've had a call from my daughter last week from the doctor because she has insomnia.",
+      "tokens": [
+        50365,
+        286,
+        478,
+        5141,
+        291,
+        570,
+        286,
+        600,
+        632,
+        257,
+        818,
+        490,
+        452,
+        4653,
+        1036,
+        1243,
+        490,
+        264,
+        4631,
+        570,
+        750,
+        575,
+        1028,
+        45438,
+        13,
+        51012
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6138044230143229,
+      "compression_ratio": 1.6206896551724137,
+      "no_speech_prob": 4.751548460246724e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 13.88,
+      "end": 16.240000000000002,
+      "text": " And she stole my daughter.",
+      "tokens": [
+        51059,
+        400,
+        750,
+        16326,
+        452,
+        4653,
+        13,
+        51177
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6138044230143229,
+      "compression_ratio": 1.6206896551724137,
+      "no_speech_prob": 4.751548460246724e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 16.62,
+      "end": 17.04,
+      "text": " My daughter.",
+      "tokens": [
+        51196,
+        1222,
+        4653,
+        13,
+        51217
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6138044230143229,
+      "compression_ratio": 1.6206896551724137,
+      "no_speech_prob": 4.751548460246724e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 17.8,
+      "end": 18.62,
+      "text": " Yeah, my daughter.",
+      "tokens": [
+        51255,
+        865,
+        11,
+        452,
+        4653,
+        13,
+        51296
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6138044230143229,
+      "compression_ratio": 1.6206896551724137,
+      "no_speech_prob": 4.751548460246724e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 18.88,
+      "end": 19.36,
+      "text": " My asthma.",
+      "tokens": [
+        51309,
+        1222,
+        33409,
+        13,
+        51333
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6138044230143229,
+      "compression_ratio": 1.6206896551724137,
+      "no_speech_prob": 4.751548460246724e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 19.36,
+      "end": 19.46,
+      "text": " My asthma.",
+      "tokens": [
+        51333,
+        1222,
+        33409,
+        13,
+        51338
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6138044230143229,
+      "compression_ratio": 1.6206896551724137,
+      "no_speech_prob": 4.751548460246724e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 21.6,
+      "end": 25.22,
+      "text": " 18th of October, 2011.",
+      "tokens": [
+        51445,
+        2443,
+        392,
+        295,
+        7617,
+        11,
+        10154,
+        13,
+        51626
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6138044230143229,
+      "compression_ratio": 1.6206896551724137,
+      "no_speech_prob": 4.751548460246724e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 25.62,
+      "end": 26.5,
+      "text": " Okay, 18th of October.",
+      "tokens": [
+        51646,
+        1033,
+        11,
+        2443,
+        392,
+        295,
+        7617,
+        13,
+        51690
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6138044230143229,
+      "compression_ratio": 1.6206896551724137,
+      "no_speech_prob": 4.751548460246724e-11
+    }
+  ],
+  "language": "en"
+}

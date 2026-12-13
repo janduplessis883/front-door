@@ -1,0 +1,272 @@
+{
+  "text": " 12th of the day moon Sort of lake moon We can get to wake that four wings 4th of that Christmas Closed Captions is done of the taking part just about moviesелrei overkewiek Now let's observe Our 옛 windows Skop The emergency home Was eradicated",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.64,
+      "end": 1.6400000000000001,
+      "text": " 12th of the day moon",
+      "tokens": [
+        50397,
+        2272,
+        392,
+        295,
+        264,
+        786,
+        7135,
+        50447
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.449534926303597,
+      "compression_ratio": 1.3138297872340425,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.76,
+      "end": 2.88,
+      "text": " Sort of lake moon",
+      "tokens": [
+        50453,
+        26149,
+        295,
+        11001,
+        7135,
+        50509
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.449534926303597,
+      "compression_ratio": 1.3138297872340425,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 2.94,
+      "end": 5.58,
+      "text": " We can get to wake that four wings",
+      "tokens": [
+        50512,
+        492,
+        393,
+        483,
+        281,
+        6634,
+        300,
+        1451,
+        11405,
+        50644
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.449534926303597,
+      "compression_ratio": 1.3138297872340425,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 5.92,
+      "end": 7.84,
+      "text": " 4th of that Christmas",
+      "tokens": [
+        50661,
+        1017,
+        392,
+        295,
+        300,
+        5272,
+        50757
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.449534926303597,
+      "compression_ratio": 1.3138297872340425,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 9.120000000000001,
+      "end": 11.36,
+      "text": " Closed Captions is done",
+      "tokens": [
+        50821,
+        2033,
+        1744,
+        9480,
+        626,
+        307,
+        1096,
+        50933
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.449534926303597,
+      "compression_ratio": 1.3138297872340425,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 11.64,
+      "end": 11.9,
+      "text": " of the taking part",
+      "tokens": [
+        50947,
+        295,
+        264,
+        1940,
+        644,
+        50960
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.449534926303597,
+      "compression_ratio": 1.3138297872340425,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 12.280000000000001,
+      "end": 14.6,
+      "text": " just about movies",
+      "tokens": [
+        50979,
+        445,
+        466,
+        6233,
+        51095
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.449534926303597,
+      "compression_ratio": 1.3138297872340425,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 15.5,
+      "end": 16.44,
+      "text": "елrei",
+      "tokens": [
+        51140,
+        1414,
+        10271,
+        51187
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.449534926303597,
+      "compression_ratio": 1.3138297872340425,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 16.8,
+      "end": 18.900000000000002,
+      "text": " overkewiek",
+      "tokens": [
+        51205,
+        670,
+        330,
+        44674,
+        51310
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.449534926303597,
+      "compression_ratio": 1.3138297872340425,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 19.46,
+      "end": 20.5,
+      "text": " Now let's observe",
+      "tokens": [
+        51338,
+        823,
+        718,
+        311,
+        11441,
+        51390
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.449534926303597,
+      "compression_ratio": 1.3138297872340425,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 20.8,
+      "end": 22.62,
+      "text": " Our 옛 windows",
+      "tokens": [
+        51405,
+        2621,
+        44298,
+        9309,
+        51496
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.449534926303597,
+      "compression_ratio": 1.3138297872340425,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 23.04,
+      "end": 23.8,
+      "text": " Skop",
+      "tokens": [
+        51517,
+        7324,
+        404,
+        51555
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.449534926303597,
+      "compression_ratio": 1.3138297872340425,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 12,
+      "seek": 0,
+      "start": 25.36,
+      "end": 26.84,
+      "text": " The emergency home",
+      "tokens": [
+        51633,
+        440,
+        7473,
+        1280,
+        51707
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.449534926303597,
+      "compression_ratio": 1.3138297872340425,
+      "no_speech_prob": 8.711977667053006e-11
+    },
+    {
+      "id": 13,
+      "seek": 0,
+      "start": 27.16,
+      "end": 28.76,
+      "text": " Was eradicated",
+      "tokens": [
+        51723,
+        3027,
+        33078,
+        3587,
+        51803
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.449534926303597,
+      "compression_ratio": 1.3138297872340425,
+      "no_speech_prob": 8.711977667053006e-11
+    }
+  ],
+  "language": "en"
+}

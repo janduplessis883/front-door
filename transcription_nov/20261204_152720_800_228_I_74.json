@@ -1,0 +1,24 @@
+{
+  "text": " Paging.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 0.68,
+      "text": " Paging.",
+      "tokens": [
+        50365,
+        430,
+        3568,
+        13,
+        50399
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5740035772323608,
+      "compression_ratio": 0.4666666666666667,
+      "no_speech_prob": 8.565451820041758e-11
+    }
+  ],
+  "language": "en"
+}

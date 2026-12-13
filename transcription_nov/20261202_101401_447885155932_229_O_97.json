@@ -1,0 +1,49 @@
+{
+  "text": " to the O2 messaging service. The person you are calling...",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.8,
+      "text": " to the O2 messaging service.",
+      "tokens": [
+        50365,
+        281,
+        264,
+        422,
+        17,
+        21812,
+        2643,
+        13,
+        50455
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5403876834445529,
+      "compression_ratio": 0.90625,
+      "no_speech_prob": 8.614518126615067e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.12,
+      "end": 3.48,
+      "text": " The person you are calling...",
+      "tokens": [
+        50471,
+        440,
+        954,
+        291,
+        366,
+        5141,
+        485,
+        50539
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5403876834445529,
+      "compression_ratio": 0.90625,
+      "no_speech_prob": 8.614518126615067e-11
+    }
+  ],
+  "language": "en"
+}

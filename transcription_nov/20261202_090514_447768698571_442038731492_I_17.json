@@ -1,0 +1,371 @@
+{
+  "text": " Morning, Stenhart, New South Wales, George speaking. Oh, yes, hello. It's Joe Sheridan. I'm leaving on Friday. I've got a urine infection, and I wondered if a doctor could prescribe me my date of birth, 2812, 1945. Okay, what is it you want them to prescribe? A nitrofurotone. Is it for UCI? Exactly. Okay, they'll call you back this morning. Thank you so much. Thank you. All right. Okay, then. Bye.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.22,
+      "text": " Morning, Stenhart, New South Wales, George speaking.",
+      "tokens": [
+        50365,
+        17967,
+        11,
+        745,
+        268,
+        42535,
+        11,
+        1873,
+        4242,
+        16495,
+        11,
+        7136,
+        4124,
+        13,
+        50476
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.47187720897585844,
+      "compression_ratio": 1.3214285714285714,
+      "no_speech_prob": 1.999231292668102e-12
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.6,
+      "end": 4.7,
+      "text": " Oh, yes, hello.",
+      "tokens": [
+        50545,
+        876,
+        11,
+        2086,
+        11,
+        7751,
+        13,
+        50600
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.47187720897585844,
+      "compression_ratio": 1.3214285714285714,
+      "no_speech_prob": 1.999231292668102e-12
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 4.94,
+      "end": 6.12,
+      "text": " It's Joe Sheridan.",
+      "tokens": [
+        50612,
+        467,
+        311,
+        6807,
+        11789,
+        31675,
+        13,
+        50671
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.47187720897585844,
+      "compression_ratio": 1.3214285714285714,
+      "no_speech_prob": 1.999231292668102e-12
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 7.0600000000000005,
+      "end": 8.540000000000001,
+      "text": " I'm leaving on Friday.",
+      "tokens": [
+        50718,
+        286,
+        478,
+        5012,
+        322,
+        6984,
+        13,
+        50792
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.47187720897585844,
+      "compression_ratio": 1.3214285714285714,
+      "no_speech_prob": 1.999231292668102e-12
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 9.58,
+      "end": 12.16,
+      "text": " I've got a urine infection,",
+      "tokens": [
+        50844,
+        286,
+        600,
+        658,
+        257,
+        27638,
+        11764,
+        11,
+        50973
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.47187720897585844,
+      "compression_ratio": 1.3214285714285714,
+      "no_speech_prob": 1.999231292668102e-12
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 12.96,
+      "end": 18.38,
+      "text": " and I wondered if a doctor could prescribe me",
+      "tokens": [
+        51013,
+        293,
+        286,
+        17055,
+        498,
+        257,
+        4631,
+        727,
+        49292,
+        385,
+        51284
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.47187720897585844,
+      "compression_ratio": 1.3214285714285714,
+      "no_speech_prob": 1.999231292668102e-12
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 18.38,
+      "end": 25.0,
+      "text": " my date of birth, 2812, 1945.",
+      "tokens": [
+        51284,
+        452,
+        4002,
+        295,
+        3965,
+        11,
+        7562,
+        4762,
+        11,
+        28253,
+        13,
+        51615
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.47187720897585844,
+      "compression_ratio": 1.3214285714285714,
+      "no_speech_prob": 1.999231292668102e-12
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 25.7,
+      "end": 27.900000000000002,
+      "text": " Okay, what is it you want them to prescribe?",
+      "tokens": [
+        51650,
+        1033,
+        11,
+        437,
+        307,
+        309,
+        291,
+        528,
+        552,
+        281,
+        49292,
+        30,
+        51760
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.47187720897585844,
+      "compression_ratio": 1.3214285714285714,
+      "no_speech_prob": 1.999231292668102e-12
+    },
+    {
+      "id": 8,
+      "seek": 2790,
+      "start": 27.9,
+      "end": 30.86,
+      "text": " A nitrofurotone.",
+      "tokens": [
+        50365,
+        316,
+        10900,
+        340,
+        48057,
+        310,
+        546,
+        13,
+        50513
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3292550884309362,
+      "compression_ratio": 1.206896551724138,
+      "no_speech_prob": 1.0426696398641022e-12
+    },
+    {
+      "id": 9,
+      "seek": 2790,
+      "start": 31.08,
+      "end": 32.92,
+      "text": " Is it for UCI?",
+      "tokens": [
+        50524,
+        1119,
+        309,
+        337,
+        14079,
+        40,
+        30,
+        50616
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3292550884309362,
+      "compression_ratio": 1.206896551724138,
+      "no_speech_prob": 1.0426696398641022e-12
+    },
+    {
+      "id": 10,
+      "seek": 2790,
+      "start": 33.56,
+      "end": 34.08,
+      "text": " Exactly.",
+      "tokens": [
+        50648,
+        7587,
+        13,
+        50674
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3292550884309362,
+      "compression_ratio": 1.206896551724138,
+      "no_speech_prob": 1.0426696398641022e-12
+    },
+    {
+      "id": 11,
+      "seek": 2790,
+      "start": 34.339999999999996,
+      "end": 36.18,
+      "text": " Okay, they'll call you back this morning.",
+      "tokens": [
+        50687,
+        1033,
+        11,
+        436,
+        603,
+        818,
+        291,
+        646,
+        341,
+        2446,
+        13,
+        50779
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3292550884309362,
+      "compression_ratio": 1.206896551724138,
+      "no_speech_prob": 1.0426696398641022e-12
+    },
+    {
+      "id": 12,
+      "seek": 2790,
+      "start": 36.92,
+      "end": 37.839999999999996,
+      "text": " Thank you so much.",
+      "tokens": [
+        50816,
+        1044,
+        291,
+        370,
+        709,
+        13,
+        50862
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3292550884309362,
+      "compression_ratio": 1.206896551724138,
+      "no_speech_prob": 1.0426696398641022e-12
+    },
+    {
+      "id": 13,
+      "seek": 2790,
+      "start": 37.92,
+      "end": 38.46,
+      "text": " Thank you.",
+      "tokens": [
+        50866,
+        1044,
+        291,
+        13,
+        50893
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3292550884309362,
+      "compression_ratio": 1.206896551724138,
+      "no_speech_prob": 1.0426696398641022e-12
+    },
+    {
+      "id": 14,
+      "seek": 2790,
+      "start": 38.64,
+      "end": 38.96,
+      "text": " All right.",
+      "tokens": [
+        50902,
+        1057,
+        558,
+        13,
+        50918
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3292550884309362,
+      "compression_ratio": 1.206896551724138,
+      "no_speech_prob": 1.0426696398641022e-12
+    },
+    {
+      "id": 15,
+      "seek": 2790,
+      "start": 39.18,
+      "end": 39.6,
+      "text": " Okay, then.",
+      "tokens": [
+        50929,
+        1033,
+        11,
+        550,
+        13,
+        50950
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3292550884309362,
+      "compression_ratio": 1.206896551724138,
+      "no_speech_prob": 1.0426696398641022e-12
+    },
+    {
+      "id": 16,
+      "seek": 2790,
+      "start": 39.82,
+      "end": 40.1,
+      "text": " Bye.",
+      "tokens": [
+        50961,
+        4621,
+        13,
+        50975
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3292550884309362,
+      "compression_ratio": 1.206896551724138,
+      "no_speech_prob": 1.0426696398641022e-12
+    }
+  ],
+  "language": "en"
+}

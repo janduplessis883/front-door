@@ -1,0 +1,366 @@
+{
+  "text": " I hope surgery happens. Hello, Madam. Doctor called me. My phone was not working. It's working now. Can you tell her, please? Can I tell who? Doctor, they sent me an email today. I have a bone marrow cancer. Can I have your date for birth, please? 2-11-62. And your name? I have one ounce. Okay. I would ask the doctor if she could give you a call back, okay? Yeah, thank you. Okay, no worries.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 2.16,
+      "text": " I hope surgery happens.",
+      "tokens": [
+        50365,
+        286,
+        1454,
+        7930,
+        2314,
+        13,
+        50473
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4935856134119168,
+      "compression_ratio": 1.361842105263158,
+      "no_speech_prob": 2.7027572888083107e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.22,
+      "end": 4.0600000000000005,
+      "text": " Hello, Madam.",
+      "tokens": [
+        50526,
+        2425,
+        11,
+        18490,
+        13,
+        50568
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4935856134119168,
+      "compression_ratio": 1.361842105263158,
+      "no_speech_prob": 2.7027572888083107e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 5.22,
+      "end": 7.38,
+      "text": " Doctor called me.",
+      "tokens": [
+        50626,
+        10143,
+        1219,
+        385,
+        13,
+        50734
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4935856134119168,
+      "compression_ratio": 1.361842105263158,
+      "no_speech_prob": 2.7027572888083107e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 8.22,
+      "end": 10.34,
+      "text": " My phone was not working.",
+      "tokens": [
+        50776,
+        1222,
+        2593,
+        390,
+        406,
+        1364,
+        13,
+        50882
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4935856134119168,
+      "compression_ratio": 1.361842105263158,
+      "no_speech_prob": 2.7027572888083107e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 11.16,
+      "end": 12.88,
+      "text": " It's working now.",
+      "tokens": [
+        50923,
+        467,
+        311,
+        1364,
+        586,
+        13,
+        51009
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4935856134119168,
+      "compression_ratio": 1.361842105263158,
+      "no_speech_prob": 2.7027572888083107e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 14.88,
+      "end": 17.28,
+      "text": " Can you tell her, please?",
+      "tokens": [
+        51109,
+        1664,
+        291,
+        980,
+        720,
+        11,
+        1767,
+        30,
+        51229
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4935856134119168,
+      "compression_ratio": 1.361842105263158,
+      "no_speech_prob": 2.7027572888083107e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 18.240000000000002,
+      "end": 19.32,
+      "text": " Can I tell who?",
+      "tokens": [
+        51277,
+        1664,
+        286,
+        980,
+        567,
+        30,
+        51331
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4935856134119168,
+      "compression_ratio": 1.361842105263158,
+      "no_speech_prob": 2.7027572888083107e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 20.56,
+      "end": 25.12,
+      "text": " Doctor, they sent me an email today.",
+      "tokens": [
+        51393,
+        10143,
+        11,
+        436,
+        2279,
+        385,
+        364,
+        3796,
+        965,
+        13,
+        51621
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4935856134119168,
+      "compression_ratio": 1.361842105263158,
+      "no_speech_prob": 2.7027572888083107e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 25.96,
+      "end": 28.72,
+      "text": " I have a bone marrow cancer.",
+      "tokens": [
+        51663,
+        286,
+        362,
+        257,
+        9026,
+        47739,
+        5592,
+        13,
+        51801
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4935856134119168,
+      "compression_ratio": 1.361842105263158,
+      "no_speech_prob": 2.7027572888083107e-11
+    },
+    {
+      "id": 9,
+      "seek": 3000,
+      "start": 30.0,
+      "end": 31.98,
+      "text": " Can I have your date for birth, please?",
+      "tokens": [
+        50365,
+        1664,
+        286,
+        362,
+        428,
+        4002,
+        337,
+        3965,
+        11,
+        1767,
+        30,
+        50464
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.41698826381138393,
+      "compression_ratio": 1.3006993006993006,
+      "no_speech_prob": 2.4999780891266088e-12
+    },
+    {
+      "id": 10,
+      "seek": 3000,
+      "start": 32.46,
+      "end": 34.74,
+      "text": " 2-11-62.",
+      "tokens": [
+        50488,
+        568,
+        12,
+        5348,
+        12,
+        28052,
+        13,
+        50602
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.41698826381138393,
+      "compression_ratio": 1.3006993006993006,
+      "no_speech_prob": 2.4999780891266088e-12
+    },
+    {
+      "id": 11,
+      "seek": 3000,
+      "start": 36.0,
+      "end": 36.52,
+      "text": " And your name?",
+      "tokens": [
+        50665,
+        400,
+        428,
+        1315,
+        30,
+        50691
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.41698826381138393,
+      "compression_ratio": 1.3006993006993006,
+      "no_speech_prob": 2.4999780891266088e-12
+    },
+    {
+      "id": 12,
+      "seek": 3000,
+      "start": 37.5,
+      "end": 39.46,
+      "text": " I have one ounce.",
+      "tokens": [
+        50740,
+        286,
+        362,
+        472,
+        29860,
+        13,
+        50838
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.41698826381138393,
+      "compression_ratio": 1.3006993006993006,
+      "no_speech_prob": 2.4999780891266088e-12
+    },
+    {
+      "id": 13,
+      "seek": 3000,
+      "start": 40.84,
+      "end": 41.24,
+      "text": " Okay.",
+      "tokens": [
+        50907,
+        1033,
+        13,
+        50927
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.41698826381138393,
+      "compression_ratio": 1.3006993006993006,
+      "no_speech_prob": 2.4999780891266088e-12
+    },
+    {
+      "id": 14,
+      "seek": 3000,
+      "start": 41.42,
+      "end": 43.58,
+      "text": " I would ask the doctor if she could give you a call back, okay?",
+      "tokens": [
+        50936,
+        286,
+        576,
+        1029,
+        264,
+        4631,
+        498,
+        750,
+        727,
+        976,
+        291,
+        257,
+        818,
+        646,
+        11,
+        1392,
+        30,
+        51044
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.41698826381138393,
+      "compression_ratio": 1.3006993006993006,
+      "no_speech_prob": 2.4999780891266088e-12
+    },
+    {
+      "id": 15,
+      "seek": 3000,
+      "start": 44.5,
+      "end": 45.3,
+      "text": " Yeah, thank you.",
+      "tokens": [
+        51090,
+        865,
+        11,
+        1309,
+        291,
+        13,
+        51130
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.41698826381138393,
+      "compression_ratio": 1.3006993006993006,
+      "no_speech_prob": 2.4999780891266088e-12
+    },
+    {
+      "id": 16,
+      "seek": 3000,
+      "start": 45.3,
+      "end": 46.32,
+      "text": " Okay, no worries.",
+      "tokens": [
+        51130,
+        1033,
+        11,
+        572,
+        16340,
+        13,
+        51181
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.41698826381138393,
+      "compression_ratio": 1.3006993006993006,
+      "no_speech_prob": 2.4999780891266088e-12
+    }
+  ],
+  "language": "en"
+}

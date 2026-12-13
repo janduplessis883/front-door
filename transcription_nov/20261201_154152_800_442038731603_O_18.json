@@ -1,0 +1,48 @@
+{
+  "text": " All samples to reception, please. All samples to reception.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.0200000000000005,
+      "text": " All samples to reception, please.",
+      "tokens": [
+        50365,
+        1057,
+        10938,
+        281,
+        21682,
+        11,
+        1767,
+        13,
+        50566
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32350671992582436,
+      "compression_ratio": 1.3111111111111111,
+      "no_speech_prob": 6.867341417748918e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.1,
+      "end": 5.14,
+      "text": " All samples to reception.",
+      "tokens": [
+        50570,
+        1057,
+        10938,
+        281,
+        21682,
+        13,
+        50622
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32350671992582436,
+      "compression_ratio": 1.3111111111111111,
+      "no_speech_prob": 6.867341417748918e-11
+    }
+  ],
+  "language": "en"
+}

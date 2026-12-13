@@ -1,0 +1,32 @@
+{
+  "text": " I know that feeling. I put on two stones.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.9,
+      "text": " I know that feeling. I put on two stones.",
+      "tokens": [
+        50365,
+        286,
+        458,
+        300,
+        2633,
+        13,
+        286,
+        829,
+        322,
+        732,
+        14083,
+        13,
+        50660
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5082338537488665,
+      "compression_ratio": 0.8367346938775511,
+      "no_speech_prob": 4.1073908163546946e-11
+    }
+  ],
+  "language": "en"
+}

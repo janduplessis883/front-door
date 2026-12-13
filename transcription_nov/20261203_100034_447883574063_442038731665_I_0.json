@@ -1,0 +1,484 @@
+{
+  "text": " Good morning, Sajalina speaking. Hi. Good morning. How can I help? Good morning. I needed one. I don't know how can I make a sick note, please? I'm sorry? I needed one sick note. I need to. Let me double check if you name. If there's a space. What's your date of birth? Sent it 50489. Name? Valiana Lushnilko. Right. Put your name in the list. The GP will call you back. Okay? Okay. Perfect. Thank you. Nice.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.0,
+      "text": " Good morning, Sajalina speaking.",
+      "tokens": [
+        50365,
+        2205,
+        2446,
+        11,
+        318,
+        1805,
+        304,
+        1426,
+        4124,
+        13,
+        50415
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49280321425285895,
+      "compression_ratio": 1.545045045045045,
+      "no_speech_prob": 9.707648573886729e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 1.78,
+      "end": 2.16,
+      "text": " Hi.",
+      "tokens": [
+        50454,
+        2421,
+        13,
+        50473
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49280321425285895,
+      "compression_ratio": 1.545045045045045,
+      "no_speech_prob": 9.707648573886729e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 2.98,
+      "end": 3.84,
+      "text": " Good morning.",
+      "tokens": [
+        50514,
+        2205,
+        2446,
+        13,
+        50557
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49280321425285895,
+      "compression_ratio": 1.545045045045045,
+      "no_speech_prob": 9.707648573886729e-11
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 3.98,
+      "end": 4.76,
+      "text": " How can I help?",
+      "tokens": [
+        50564,
+        1012,
+        393,
+        286,
+        854,
+        30,
+        50603
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49280321425285895,
+      "compression_ratio": 1.545045045045045,
+      "no_speech_prob": 9.707648573886729e-11
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 5.0600000000000005,
+      "end": 5.72,
+      "text": " Good morning.",
+      "tokens": [
+        50618,
+        2205,
+        2446,
+        13,
+        50651
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49280321425285895,
+      "compression_ratio": 1.545045045045045,
+      "no_speech_prob": 9.707648573886729e-11
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 6.140000000000001,
+      "end": 6.96,
+      "text": " I needed one.",
+      "tokens": [
+        50672,
+        286,
+        2978,
+        472,
+        13,
+        50713
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49280321425285895,
+      "compression_ratio": 1.545045045045045,
+      "no_speech_prob": 9.707648573886729e-11
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 7.18,
+      "end": 9.68,
+      "text": " I don't know how can I make a sick note, please?",
+      "tokens": [
+        50724,
+        286,
+        500,
+        380,
+        458,
+        577,
+        393,
+        286,
+        652,
+        257,
+        4998,
+        3637,
+        11,
+        1767,
+        30,
+        50849
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49280321425285895,
+      "compression_ratio": 1.545045045045045,
+      "no_speech_prob": 9.707648573886729e-11
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 10.48,
+      "end": 10.88,
+      "text": " I'm sorry?",
+      "tokens": [
+        50889,
+        286,
+        478,
+        2597,
+        30,
+        50909
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49280321425285895,
+      "compression_ratio": 1.545045045045045,
+      "no_speech_prob": 9.707648573886729e-11
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 11.56,
+      "end": 13.14,
+      "text": " I needed one sick note.",
+      "tokens": [
+        50943,
+        286,
+        2978,
+        472,
+        4998,
+        3637,
+        13,
+        51022
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49280321425285895,
+      "compression_ratio": 1.545045045045045,
+      "no_speech_prob": 9.707648573886729e-11
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 13.72,
+      "end": 14.26,
+      "text": " I need to.",
+      "tokens": [
+        51051,
+        286,
+        643,
+        281,
+        13,
+        51078
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49280321425285895,
+      "compression_ratio": 1.545045045045045,
+      "no_speech_prob": 9.707648573886729e-11
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 14.4,
+      "end": 17.18,
+      "text": " Let me double check if you name.",
+      "tokens": [
+        51085,
+        961,
+        385,
+        3834,
+        1520,
+        498,
+        291,
+        1315,
+        13,
+        51224
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49280321425285895,
+      "compression_ratio": 1.545045045045045,
+      "no_speech_prob": 9.707648573886729e-11
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 17.44,
+      "end": 18.580000000000002,
+      "text": " If there's a space.",
+      "tokens": [
+        51237,
+        759,
+        456,
+        311,
+        257,
+        1901,
+        13,
+        51294
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49280321425285895,
+      "compression_ratio": 1.545045045045045,
+      "no_speech_prob": 9.707648573886729e-11
+    },
+    {
+      "id": 12,
+      "seek": 0,
+      "start": 18.7,
+      "end": 19.8,
+      "text": " What's your date of birth?",
+      "tokens": [
+        51300,
+        708,
+        311,
+        428,
+        4002,
+        295,
+        3965,
+        30,
+        51355
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49280321425285895,
+      "compression_ratio": 1.545045045045045,
+      "no_speech_prob": 9.707648573886729e-11
+    },
+    {
+      "id": 13,
+      "seek": 0,
+      "start": 20.22,
+      "end": 22.28,
+      "text": " Sent it 50489.",
+      "tokens": [
+        51376,
+        23652,
+        309,
+        2625,
+        13318,
+        24,
+        13,
+        51479
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49280321425285895,
+      "compression_ratio": 1.545045045045045,
+      "no_speech_prob": 9.707648573886729e-11
+    },
+    {
+      "id": 14,
+      "seek": 0,
+      "start": 24.42,
+      "end": 24.900000000000002,
+      "text": " Name?",
+      "tokens": [
+        51586,
+        13866,
+        30,
+        51610
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49280321425285895,
+      "compression_ratio": 1.545045045045045,
+      "no_speech_prob": 9.707648573886729e-11
+    },
+    {
+      "id": 15,
+      "seek": 0,
+      "start": 25.68,
+      "end": 26.72,
+      "text": " Valiana Lushnilko.",
+      "tokens": [
+        51649,
+        7188,
+        8497,
+        441,
+        1498,
+        77,
+        388,
+        4093,
+        13,
+        51701
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49280321425285895,
+      "compression_ratio": 1.545045045045045,
+      "no_speech_prob": 9.707648573886729e-11
+    },
+    {
+      "id": 16,
+      "seek": 0,
+      "start": 27.48,
+      "end": 27.84,
+      "text": " Right.",
+      "tokens": [
+        51739,
+        1779,
+        13,
+        51757
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49280321425285895,
+      "compression_ratio": 1.545045045045045,
+      "no_speech_prob": 9.707648573886729e-11
+    },
+    {
+      "id": 17,
+      "seek": 0,
+      "start": 28.12,
+      "end": 29.26,
+      "text": " Put your name in the list.",
+      "tokens": [
+        51771,
+        4935,
+        428,
+        1315,
+        294,
+        264,
+        1329,
+        13,
+        51828
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.49280321425285895,
+      "compression_ratio": 1.545045045045045,
+      "no_speech_prob": 9.707648573886729e-11
+    },
+    {
+      "id": 18,
+      "seek": 2926,
+      "start": 29.26,
+      "end": 30.580000000000002,
+      "text": " The GP will call you back.",
+      "tokens": [
+        50365,
+        440,
+        26039,
+        486,
+        818,
+        291,
+        646,
+        13,
+        50431
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.45893936772500316,
+      "compression_ratio": 0.9846153846153847,
+      "no_speech_prob": 5.556929482536388e-12
+    },
+    {
+      "id": 19,
+      "seek": 2926,
+      "start": 30.66,
+      "end": 30.900000000000002,
+      "text": " Okay?",
+      "tokens": [
+        50435,
+        1033,
+        30,
+        50447
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.45893936772500316,
+      "compression_ratio": 0.9846153846153847,
+      "no_speech_prob": 5.556929482536388e-12
+    },
+    {
+      "id": 20,
+      "seek": 2926,
+      "start": 31.18,
+      "end": 31.46,
+      "text": " Okay.",
+      "tokens": [
+        50461,
+        1033,
+        13,
+        50475
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.45893936772500316,
+      "compression_ratio": 0.9846153846153847,
+      "no_speech_prob": 5.556929482536388e-12
+    },
+    {
+      "id": 21,
+      "seek": 2926,
+      "start": 31.64,
+      "end": 31.92,
+      "text": " Perfect.",
+      "tokens": [
+        50484,
+        10246,
+        13,
+        50498
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.45893936772500316,
+      "compression_ratio": 0.9846153846153847,
+      "no_speech_prob": 5.556929482536388e-12
+    },
+    {
+      "id": 22,
+      "seek": 2926,
+      "start": 31.96,
+      "end": 32.54,
+      "text": " Thank you.",
+      "tokens": [
+        50500,
+        1044,
+        291,
+        13,
+        50529
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.45893936772500316,
+      "compression_ratio": 0.9846153846153847,
+      "no_speech_prob": 5.556929482536388e-12
+    },
+    {
+      "id": 23,
+      "seek": 2926,
+      "start": 33.32,
+      "end": 33.56,
+      "text": " Nice.",
+      "tokens": [
+        50568,
+        5490,
+        13,
+        50580
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.45893936772500316,
+      "compression_ratio": 0.9846153846153847,
+      "no_speech_prob": 5.556929482536388e-12
+    }
+  ],
+  "language": "en"
+}
