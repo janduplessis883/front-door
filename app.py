@@ -1,9 +1,21 @@
 """Front-Door dashboard: classifier results and surgery appointment uploads."""
 
 from pathlib import Path
+from threading import Lock
+
+import gspread
 
 import pandas as pd
 import streamlit as st
+
+from typing import get_args
+
+from front_door.primary_care_categories import (
+    Destination,
+    Intent,
+    PRESENTING_COMPLAINTS,
+    Urgency,
+)
 
 DATA_DIR = Path(__file__).with_name("data")
 JUNE_CSV = DATA_DIR / "jun_classification_results.csv"
@@ -137,6 +149,362 @@ def highlight_negative(val):
     if isinstance(val, (int, float)) and pd.notna(val) and val < 0:
         return "background-color: orange"
     return ""
+
+
+TRANSCRIPTS_DIR = Path(__file__).with_name("transcripts")
+
+
+@st.cache_data(show_spinner=False)
+def load_manifest() -> pd.DataFrame:
+    return pd.read_csv(TRANSCRIPTS_DIR / "manifest.csv")
+
+
+@st.cache_data(show_spinner=False)
+def load_transcript_text(month: str, audio: str) -> str:
+    path = TRANSCRIPTS_DIR / f"{month}_{audio}.txt"
+    return path.read_text(encoding="utf-8") if path.exists() else "(transcript file not found)"
+
+
+CORRECTION_OPTIONS = {
+    "presenting_complaint": sorted(PRESENTING_COMPLAINTS),
+    "clinical_urgency": sorted(get_args(Urgency)),
+    "appropriate_destination": sorted(get_args(Destination)),
+    "intent": sorted(get_args(Intent)),
+}
+
+REVIEW_FIELDS = [
+    ("presenting_complaint", "Presenting complaint"),
+    ("clinical_urgency", "Clinical urgency"),
+    ("appropriate_destination", "Appropriate destination"),
+    ("intent", "Intent"),
+]
+REVIEW_OUT = DATA_DIR / "human_review.csv"
+
+
+@st.cache_resource
+def review_spreadsheet():
+    config = st.secrets["connections"]["gsheets"]
+    client = gspread.service_account_from_dict(dict(config))
+    target = config["spreadsheet"]
+    if target.startswith("https://"):
+        return client.open_by_url(target)
+    return client.open(target)
+
+
+@st.cache_resource
+def review_write_lock():
+    return Lock()
+
+
+def sheet_error(exc: Exception) -> str:
+    response = getattr(exc, "response", None)
+    status = getattr(response, "status_code", None)
+    detail = f"HTTP {status}" if status else type(exc).__name__
+    return (
+        f"Google Sheets request failed ({detail}). Check the spreadsheet in "
+        "connections.gsheets, Google Sheets API access, and the service account's Editor permission."
+    )
+
+
+class ReviewHeaderError(ValueError):
+    pass
+
+
+def save_review_to_sheet(rec: dict):
+    book = review_spreadsheet()
+    try:
+        sheet = book.worksheet("reviews")
+    except gspread.WorksheetNotFound:
+        sheet = book.add_worksheet(title="reviews", rows=1000, cols=len(rec))
+
+    rows = sheet.get_all_values()
+    if not rows:
+        sheet.update("A1", [list(rec), list(rec.values())])
+        return
+    header = rows[0]
+    if set(header) != set(rec) or len(header) != len(rec):
+        raise ReviewHeaderError("The reviews worksheet headers must match reviews_template.csv.")
+
+    values = [rec[col] for col in header]
+    month_col, audio_col = header.index("month"), header.index("audio")
+    for number, existing in enumerate(rows[1:], start=2):
+        if (existing[month_col], existing[audio_col]) == (rec["month"], rec["audio"]):
+            sheet.update(f"A{number}", [values])
+            return
+    sheet.append_row(values)
+
+
+def load_reviews() -> pd.DataFrame | None:
+    try:
+        sheet = review_spreadsheet().worksheet("reviews")
+        records = sheet.get_all_records(numericise_ignore=["all"], value_render_option="UNFORMATTED_VALUE")
+        if records:
+            df = pd.DataFrame(records)
+            for field, _ in REVIEW_FIELDS:
+                col = f"{field}_correct"
+                if col in df:
+                    df[col] = df[col].astype(str).str.lower().eq("true")
+            return df
+    except gspread.WorksheetNotFound:
+        pass
+    except Exception as exc:
+        st.warning(sheet_error(exc) + " Showing locally available reviews.")
+    if REVIEW_OUT.exists():
+        return pd.read_csv(REVIEW_OUT)
+    return None
+
+
+def save_review(row: pd.Series):
+    m = row["month"]
+    audio = row["audio"]
+    rec = {"month": m, "audio": audio}
+    for field, _ in REVIEW_FIELDS:
+        predicted = row.get(field, "")
+        correct = bool(st.session_state.get(f"hr_{field}_{m}_{audio}", True))
+        corrected = st.session_state.get(f"hr_fix_{field}_{m}_{audio}")
+        rec[field] = predicted
+        rec[f"{field}_correct"] = correct
+        rec[f"{field}_actual"] = predicted if correct else (corrected or "")
+    with review_write_lock():
+        try:
+            save_review_to_sheet({k: "" if pd.isna(v) else v for k, v in rec.items()})
+        except Exception as exc:
+            st.error(str(exc) if isinstance(exc, ReviewHeaderError) else sheet_error(exc))
+            synced = False
+        else:
+            synced = True
+            st.toast("Review saved to Google Sheets.", icon=":material/cloud_done:")
+
+        try:
+            out = pd.DataFrame([rec])
+            if REVIEW_OUT.exists():
+                prev = pd.read_csv(REVIEW_OUT)
+                prev = prev[~((prev["month"] == m) & (prev["audio"] == audio))]
+                out = pd.concat([prev, out], ignore_index=True)
+            temp = REVIEW_OUT.with_suffix(".csv.tmp")
+            out.to_csv(temp, index=False)
+            temp.replace(REVIEW_OUT)
+        except OSError:
+            st.warning("The local review copy could not be written.")
+            if not synced:
+                st.toast("Review could not be saved. Please retry.", icon=":material/error:")
+        else:
+            if not synced:
+                st.toast("Review saved locally. Submit again to retry Google Sheets.", icon=":material/warning:")
+    return synced
+
+
+@st.dialog("Reset human review?")
+def confirm_review_reset():
+    st.warning(
+        "All human review data for every transcript and reviewer will be deleted "
+        "from Google Sheets and the local backup. This cannot be undone."
+    )
+    with st.container(horizontal=True):
+        if st.button("Cancel"):
+            st.rerun()
+        confirmed = st.button("Delete all human reviews", type="primary")
+    if not confirmed:
+        return
+
+    with review_write_lock():
+        try:
+            sheet = review_spreadsheet().worksheet("reviews")
+            if sheet.row_count > 1:
+                sheet.batch_clear([f"2:{sheet.row_count}"])
+        except gspread.WorksheetNotFound:
+            pass
+        except Exception as exc:
+            st.error(sheet_error(exc) + " The local backup was retained.")
+            return
+        try:
+            REVIEW_OUT.with_suffix(".csv.tmp").unlink(missing_ok=True)
+            REVIEW_OUT.unlink(missing_ok=True)
+        except OSError:
+            st.error("Google Sheets is clear, but the local backup could not be deleted. Retry the reset.")
+            return
+
+    for key in list(st.session_state):
+        if key.startswith("hr_") and key != "hr_month":
+            del st.session_state[key]
+    st.session_state["review_reset_complete"] = True
+    st.rerun()
+
+
+def render_human_review():
+    manifest_path = TRANSCRIPTS_DIR / "manifest.csv"
+    if not manifest_path.exists():
+        st.info("No review set yet. Run the sampling script to select 100 June + 100 November transcripts.")
+        return
+    manifest = load_manifest()
+
+    st.markdown("""
+**How the scores work**
+
+- **Accuracy** — the share of transcripts where the LLM's classification is correct.
+- **Precision** — of all the calls the model assigned to a class, the share that really belong there. High precision means few false alarms.
+- **Recall** — of all the calls that really belong to a class, the share the model found. High recall means few misses.
+- **F1** — the harmonic mean of precision and recall: a single balanced score that punishes doing badly on either.
+""")
+
+    saved = {}
+    corrected = {}
+    prev = load_reviews()
+    if prev is not None and all(f"{f}_correct" in prev.columns for f, _ in REVIEW_FIELDS):
+        for _, r in prev.iterrows():
+            for field, _ in REVIEW_FIELDS:
+                saved[(r["month"], r["audio"], field)] = bool(r[f"{field}_correct"])
+                actual = r.get(f"{field}_actual")
+                if not saved[(r["month"], r["audio"], field)] and pd.notna(actual) and actual:
+                    corrected[(r["month"], r["audio"], field)] = actual
+    for _, row in manifest.iterrows():
+        for field, _ in REVIEW_FIELDS:
+            m, audio = row["month"], row["audio"]
+            key = f"hr_{field}_{m}_{audio}"
+            if key not in st.session_state:
+                st.session_state[key] = saved.get((m, audio, field), True)
+            fix_key = f"hr_fix_{field}_{m}_{audio}"
+            if fix_key not in st.session_state:
+                st.session_state[fix_key] = corrected.get((m, audio, field))
+
+    month = st.segmented_control("Month", ["June", "Nov"], default="June", key="hr_month")
+    sub = manifest[manifest["month"] == month] if month else manifest
+    st.caption("Classifications are correct by default — untick any that are wrong, then submit.")
+    for n, (_, row) in enumerate(sub.iterrows(), start=1):
+        m, audio = row["month"], row["audio"]
+        header = (
+            f"**{n:03d}** — {row.get('topic', '')} | "
+            f"{row.get('clinical_urgency', '')} | {row.get('appropriate_destination', '')}"
+        )
+        with st.expander(header, icon=":material/call:"):
+            changed = False
+            missing_correction = False
+            for field, label in REVIEW_FIELDS:
+                cb_key = f"hr_{field}_{m}_{audio}"
+                checked = st.checkbox(
+                    f"**{label}:** {row.get(field, '')}",
+                    key=cb_key,
+                )
+                review_key = (m, audio, field)
+                if checked != saved.get(review_key, True):
+                    changed = True
+                if not checked:
+                    actual = st.selectbox(
+                        f"Correct {label.lower()}",
+                        CORRECTION_OPTIONS[field],
+                        index=None,
+                        placeholder="Select the correct label",
+                        key=f"hr_fix_{field}_{m}_{audio}",
+                    )
+                    if actual != corrected.get(review_key):
+                        changed = True
+                    if actual is None:
+                        st.warning("Required field")
+                        missing_correction = True
+                    st.divider()
+            retry_key = f"hr_retry_{m}_{audio}"
+            if changed or st.session_state.get(retry_key):
+                submit = st.empty()
+                if submit.button("Submit review", key=f"hr_submit_{m}_{audio}", type="primary", icon=":material/cloud_upload:"):
+                    if missing_correction:
+                        st.toast("Select a correction for each unchecked field.", icon=":material/warning:")
+                    else:
+                        synced = save_review(row)
+                        st.session_state[retry_key] = not synced
+                        if synced:
+                            submit.empty()
+                        prev = load_reviews()
+            st.markdown(f"### {row.get('summary', '')}")
+            st.divider()
+            st.text(load_transcript_text(m, audio))
+
+    st.divider()
+    if prev is not None and all(f"{f}_correct" in prev.columns for f, _ in REVIEW_FIELDS):
+        report_review_metrics(prev)
+
+
+def report_review_metrics(out: pd.DataFrame):
+    rows = []
+    for field, label in REVIEW_FIELDS:
+        flagged = out[f"{field}_correct"]
+        accuracy = round(flagged.mean(), 3)
+        # single-label classification: micro precision = micro recall = accuracy
+        rows.append({"field": label, "accuracy": accuracy, "precision": accuracy, "recall": accuracy})
+    st.dataframe(pd.DataFrame(rows), alt="Review metrics per classification field")
+
+    st.caption("Per-class precision/recall from corrections — TP = predicted and confirmed, FP = predicted but corrected, FN = corrected to this class from another. Small samples: treat as triage, not final scores.")
+    rows = []
+    for field, label in REVIEW_FIELDS:
+        actual_col = f"{field}_actual"
+        if actual_col not in out:
+            continue
+        sub = out[[field, f"{field}_correct", actual_col]].copy()
+        sub[actual_col] = sub[actual_col].fillna("").replace("", pd.NA)
+        # actual = prediction when confirmed correct, else the correction (may be unknown/NA)
+        sub["actual"] = sub[field].where(sub[f"{field}_correct"], sub[actual_col])
+        sub["wrong"] = ~sub[f"{field}_correct"]
+        classes = sorted(set(sub[field]) | set(sub["actual"].dropna()))
+        for c in classes:
+            tp = int(((sub[field] == c) & (sub["actual"] == c)).sum())
+            # FP: predicted c but reviewer said wrong, whether or not a correction was given
+            fp = int(((sub[field] == c) & sub["wrong"]).sum())
+            fn = int(((sub["actual"] == c) & (sub[field] != c)).sum())
+            if tp + fp + fn == 0:
+                continue
+            precision = tp / (tp + fp) if tp + fp else None
+            recall = tp / (tp + fn) if tp + fn else None
+            f1 = (
+                2 * precision * recall / (precision + recall)
+                if precision is not None and recall is not None and (precision + recall)
+                else None
+            )
+            rows.append({
+                "field": label, "class": c, "TP": tp, "FP": fp, "FN": fn,
+                "precision": round(precision, 3) if precision is not None else None,
+                "recall": round(recall, 3) if recall is not None else None,
+                "F1": round(f1, 3) if f1 is not None else None,
+            })
+    if rows:
+        st.dataframe(pd.DataFrame(rows), height=400, alt="Per-class precision, recall and F1 from corrections")
+
+    # --- Confusion matrix (rows with a known actual label) ---
+    field_label = st.selectbox(
+        "Confusion matrix field",
+        [label for _, label in REVIEW_FIELDS],
+        key="hr_cm_field",
+    )
+    field = dict((label, field) for field, label in REVIEW_FIELDS)[field_label]
+    sub = out[[field, f"{field}_actual"]].copy()
+    sub[f"{field}_actual"] = sub[f"{field}_actual"].fillna("").replace("", pd.NA)
+    sub = sub.dropna(subset=[f"{field}_actual"])
+    if sub.empty:
+        st.info("No corrected labels yet — untick a classification and pick the correct one to build the confusion matrix.")
+        return
+    classes = sorted(set(sub[field]) | set(sub[f"{field}_actual"]))
+    cm = pd.crosstab(sub[f"{field}_actual"], sub[field]).reindex(index=classes, columns=classes, fill_value=0)
+    data = [
+        [pred, act, int(cm.loc[act, pred])]
+        for act in classes
+        for pred in classes
+    ]
+    height = 60 + 24 * len(classes)
+    st.echarts_chart(
+        {
+            "tooltip": {"position": "top", "formatter": "actual {@[1]} predicted {@[0]}: {@[2]}"},
+            "grid": {"left": "26%", "right": "6%", "top": 24, "bottom": 110},
+            "xAxis": {"type": "category", "data": classes, "name": "Predicted", "nameLocation": "middle", "nameGap": 90, "axisLabel": {"rotate": 45}},
+            "yAxis": {"type": "category", "data": classes, "inverse": True, "name": "Actual", "nameLocation": "middle", "nameGap": 170},
+            "visualMap": {"min": 0, "max": int(cm.values.max()) or 1, "orient": "horizontal", "left": "center", "bottom": 0, "textStyle": {"fontSize": 11}},
+            "series": [{
+                "type": "heatmap",
+                "data": data,
+                "label": {"show": True, "fontSize": 9},
+                "emphasis": {"itemStyle": {"shadowBlur": 8, "shadowColor": "rgba(0,0,0,0.3)"}},
+            }],
+        },
+        height=height,
+        alt=f"Confusion matrix for {field_label}: actual vs predicted class counts",
+    )
 
 
 def render_dashboard(show_systemone: bool, june: pd.DataFrame, nov: pd.DataFrame, uploaded: dict):
@@ -308,6 +676,14 @@ def main():
                 st.metric("Rows", f"{len(df):,}")
                 st.dataframe(df, width="stretch", alt=f"{label} surgery appointment data")
 
+        st.divider()
+        reset_requested = st.button("Reset human review", icon=":material/delete:")
+
+    if reset_requested:
+        confirm_review_reset()
+    if st.session_state.pop("review_reset_complete", False):
+        st.toast("All human reviews deleted.")
+
     june = load_csv(str(JUNE_CSV))
     nov = load_csv(str(NOV_CSV))
 
@@ -318,10 +694,13 @@ def main():
         c3.metric("June classified OK", f"{(june['status'] == 'ok').sum():,}")
         c4.metric("November classified OK", f"{(nov['status'] == 'ok').sum():,}")
 
-    tab_dashboard, tab_method = st.tabs(["Dashboard", "Method"])
+    tab_dashboard, tab_review, tab_method = st.tabs(["Dashboard", "Human Review", "Method"])
 
     with tab_dashboard:
         render_dashboard(show_systemone, june, nov, uploaded)
+
+    with tab_review:
+        render_human_review()
 
     with tab_method:
         render_method()
