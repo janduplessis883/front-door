@@ -121,6 +121,98 @@ def main():
 def render_dashboard(show_systemone: bool, june: pd.DataFrame, nov: pd.DataFrame):
     # --- Classifier comparisons ---
     metric_data = []
+
+
+
+def paired_counts(frame: pd.DataFrame, llm_col: str, sys_col: str) -> pd.DataFrame:
+    """Count paired LLM/System One labels, ignoring blank/unpaired rows."""
+    cols = [llm_col, sys_col]
+    paired = frame[cols].replace(r"^\s*$", pd.NA, regex=True).dropna()
+    counts = paired.apply(lambda col: col.value_counts()).fillna(0).astype(int)
+    counts.columns = ["LLM", "System One"]
+    return counts
+
+
+def metric_order(counts_by_month: dict[str, pd.DataFrame], show_systemone: bool) -> list[str]:
+    totals = pd.concat(counts_by_month.values()).groupby(level=0).sum()
+    cols = ["LLM", "System One"] if show_systemone else ["LLM"]
+    return totals.sort_values(cols, ascending=False).index.tolist()
+
+
+def metric_chart(order: list[str], counts_by_month: dict[str, pd.DataFrame], show_systemone: bool):
+    cols = ["LLM", "System One"] if show_systemone else ["LLM"]
+    series = []
+    for month in MONTHS:
+        counts = counts_by_month.get(month)
+        for col in cols:
+            values = (
+                counts[col].reindex(order, fill_value=0).tolist()
+                if counts is not None and col in counts
+                else [0] * len(order)
+            )
+            series.append({"name": f"{month} — {col}", "type": "bar", "data": values})
+    return {
+        "tooltip": {"trigger": "axis", "axisPointer": {"type": "shadow"}},
+        "legend": {"top": 0, "left": "center", "type": "scroll"},
+        "grid": {"left": "22%", "right": "8%", "top": 56, "bottom": 24},
+        "xAxis": {"type": "value", "name": "Number of calls", "nameLocation": "middle", "nameGap": 28},
+        "yAxis": {"type": "category", "inverse": True, "data": order},
+        "series": series,
+    }
+
+
+def chart_height(n_categories: int) -> int:
+    return 60 + 22 * n_categories
+
+
+def main():
+    st.set_page_config(page_title="Front-Door", page_icon=":material/local_hospital:", layout="wide")
+
+    st.title(":material/local_hospital: Front-Door")
+    st.caption(
+        "Classifier results for June and November 2026 GP surgery calls, "
+        "compared across the LLM classifier and System One (BioJev System One)."
+    )
+
+    with st.sidebar:
+        st.header(":material/settings: Settings")
+        st.image('images/logo.png')
+        show_systemone = st.toggle("Show System One data", value=False)
+        st.divider()
+        st.subheader("Appointment data")
+        st.caption(
+            "Upload the real surgery appointment data for June 2026 and November 2026. "
+            "Preview only — analysis will be added later."
+        )
+        for label in ["June 2026", "November 2026"]:
+            file = st.file_uploader(label, type=["csv"], key=f"upload_{label}")
+            if file is not None:
+                df = pd.read_csv(file)
+                st.metric("Rows", f"{len(df):,}")
+                st.dataframe(df, width="stretch", alt=f"{label} surgery appointment data")
+
+    june = load_csv(str(JUNE_CSV))
+    nov = load_csv(str(NOV_CSV))
+
+    with st.container(border=True):
+        c1, c2, c3, c4 = st.columns(4)
+        c1.metric("June calls", f"{len(june):,}")
+        c2.metric("November calls", f"{len(nov):,}")
+        c3.metric("June classified OK", f"{(june['status'] == 'ok').sum():,}")
+        c4.metric("November classified OK", f"{(nov['status'] == 'ok').sum():,}")
+
+    tab_dashboard, tab_method = st.tabs(["Dashboard", "Method"])
+
+    with tab_dashboard:
+        render_dashboard(show_systemone, june, nov)
+
+    with tab_method:
+        render_method()
+
+
+def render_dashboard(show_systemone: bool, june: pd.DataFrame, nov: pd.DataFrame):
+    # --- Classifier comparisons ---
+    metric_data = []
         for title, llm_col, sys_col in METRICS:
             counts = {m: paired_counts(f, llm_col, sys_col) for m, f in [("June", june), ("November", nov)]}
             metric_data.append((title, counts, metric_order(counts, show_systemone)))
