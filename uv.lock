@@ -513,6 +513,7 @@ name = "front-door"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "jinja2" },
     { name = "librosa" },
     { name = "notebook" },
     { name = "numpy" },
@@ -525,6 +526,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
+    { name = "jinja2", specifier = ">=3.1.6" },
     { name = "librosa", specifier = ">=1.0.1" },
     { name = "notebook", specifier = ">=7.6.6" },
     { name = "numpy", specifier = ">=2.5.5" },

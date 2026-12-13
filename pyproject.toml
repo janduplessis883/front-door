@@ -8,6 +8,7 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "jinja2>=3.1.6",
     "librosa>=1.0.1",
     "notebook>=7.6.6",
     "numpy>=2.5.5",

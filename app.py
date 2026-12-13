@@ -133,6 +133,12 @@ def chart_height(n_categories: int) -> int:
     return 60 + 22 * n_categories
 
 
+def highlight_negative(val):
+    if isinstance(val, (int, float)) and pd.notna(val) and val < 0:
+        return "background-color: orange"
+    return ""
+
+
 def render_dashboard(show_systemone: bool, june: pd.DataFrame, nov: pd.DataFrame, uploaded: dict):
     # --- Classifier comparisons ---
     metric_data = []
@@ -171,7 +177,30 @@ def render_dashboard(show_systemone: bool, june: pd.DataFrame, nov: pd.DataFrame
                                 "November LLM": counts["November"]["LLM"].reindex(order, fill_value=0).tolist(),
                             }
                         )
-                    st.dataframe(df, alt=f"{title} LLM data, June vs November")
+                    if title == "Appropriate destination":
+                        st.dataframe(df.style.map(highlight_negative), alt="Appropriate destination data, June vs November")
+                    else:
+                        st.dataframe(df, alt=f"{title} LLM data, June vs November")
+                    if title == "Appropriate destination":
+                        chart_df = df.dropna(subset=["June True Apps", "June LLM"])
+                        if not chart_df.empty:
+                            st.echarts_chart(
+                                {
+                                    "tooltip": {"trigger": "axis", "axisPointer": {"type": "shadow"}},
+                                    "legend": {"top": 0, "left": "center", "type": "scroll"},
+                                    "grid": {"left": "18%", "right": "6%", "top": 56, "bottom": 40},
+                                    "xAxis": {"type": "value", "name": "Calls", "nameLocation": "middle", "nameGap": 30},
+                                    "yAxis": {"type": "category", "inverse": True, "data": chart_df["LLM Classification"].tolist()},
+                                    "series": [
+                                        {"name": "June LLM", "type": "bar", "data": chart_df["June LLM"].tolist()},
+                                        {"name": "June True Apps", "type": "bar", "data": chart_df["June True Apps"].tolist()},
+                                        {"name": "Nov LLM", "type": "bar", "data": chart_df["Nov LLM"].tolist()},
+                                        {"name": "Nov True Apps", "type": "bar", "data": chart_df["Nov True Apps"].tolist()},
+                                    ],
+                                },
+                                height=50 + 40 * len(chart_df),
+                                alt="Appropriate destination: June/November LLM vs True Appointments per category",
+                            )
 
     # --- Confidence ---
     with st.expander("Confidence", icon=":material/monitoring:"):
