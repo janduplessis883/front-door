@@ -18,3 +18,6 @@ Nov,20261118_083204_447747872494_442078350400_I_35,musculoskeletal problems and 
 Nov,20261117_153224_447774491173_207_O_76,general symptoms and medical advice,False,tests and results,routine,True,routine,clinical review,False,healthcare assistant,request,True,request
 Nov,20261118_090046_447542447372_442038731603_I_5,"screening, health checks and long-term condition reviews",True,"screening, health checks and long-term condition reviews",routine,True,routine,routine GP,True,routine GP,request,True,request
 Nov,20261117_083442_447825861992_442078350400_I_40,digestive and bowel problems,True,digestive and bowel problems,urgent same day,True,urgent same day,duty GP,True,duty GP,request,True,request
+Nov,20261116_143032_447415891455_442078350400_I_73,"diabetes, thyroid, nutrition and weight",True,"diabetes, thyroid, nutrition and weight",routine,True,routine,duty GP,False,healthcare assistant,request,False,information
+Nov,20261116_113501_442073514957_442038731596_I_81,"urinary, kidney and sexual health",True,"urinary, kidney and sexual health",routine,True,routine,duty GP,False,clinical review,request,True,request
+June,20260615_174501_447815905824_442038731603_I_82,prescriptions and medication,False,eyes and vision,routine,False,non-clinical,prescription team,True,prescription team,request,True,request

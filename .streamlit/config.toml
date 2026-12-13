@@ -17,7 +17,7 @@ baseFontSize = 13
 baseFontWeight = 400
 headingFontSizes = ["48px", "32px", "24px", "20px", "17px", "14px"]
 headingFontWeights = [900, 900, 900, 900, 900, 900]
-chartCategoricalColors = ["#ec5d4b", "#459bce", "#ea39af", "#fae44c", "#ea3c34", "#f3f8f3", "#0c1722", "#5d6770", "#8fa6b1"]
+chartCategoricalColors = ["#ec5d4b", "#5d6770", "#459bce", "#ea39af", "#fae44c", "#ea3c34", "#f3f8f3", "#0c1722", "#8fa6b1"]
 
 redColor = "#ec5d4b"
 orangeColor = "#ec5d4b"

@@ -234,7 +234,8 @@ def save_review_to_sheet(rec: dict):
     sheet.append_row(values)
 
 
-def load_reviews() -> pd.DataFrame | None:
+def load_reviews() -> tuple[pd.DataFrame | None, set[tuple[str, str]] | None]:
+    sheet_keys = set()
     try:
         sheet = review_spreadsheet().worksheet("reviews")
         records = sheet.get_all_records(numericise_ignore=["all"], value_render_option="UNFORMATTED_VALUE")
@@ -244,14 +245,15 @@ def load_reviews() -> pd.DataFrame | None:
                 col = f"{field}_correct"
                 if col in df:
                     df[col] = df[col].astype(str).str.lower().eq("true")
-            return df
+            return df, set(zip(df["month"], df["audio"]))
     except gspread.WorksheetNotFound:
         pass
     except Exception as exc:
+        sheet_keys = None
         st.warning(sheet_error(exc) + " Showing locally available reviews.")
     if REVIEW_OUT.exists():
-        return pd.read_csv(REVIEW_OUT)
-    return None
+        return pd.read_csv(REVIEW_OUT), sheet_keys
+    return None, sheet_keys
 
 
 def save_review(row: pd.Series):
@@ -350,7 +352,7 @@ def render_human_review():
     saved = {}
     corrected = {}
     reviewed = set()
-    prev = load_reviews()
+    prev, sheet_keys = load_reviews()
     if prev is not None and all(f"{f}_correct" in prev.columns for f, _ in REVIEW_FIELDS):
         for _, r in prev.iterrows():
             reviewed.add((r["month"], r["audio"]))
@@ -370,78 +372,90 @@ def render_human_review():
                 st.session_state[fix_key] = corrected.get((m, audio, field))
 
     month = st.segmented_control("Month", ["June", "Nov"], default="June", key="hr_month")
+    progress_slot = st.empty()
     sub = manifest[manifest["month"] == month] if month else manifest
-    st.caption("Submit each transcript to confirm all classifications are correct, or untick a classification and select its correction before submitting.")
-    for n, (_, row) in enumerate(sub.iterrows(), start=1):
-        m, audio = row["month"], row["audio"]
-        header = (
-            f"**{n:03d}** — {row.get('topic', '')} | "
-            f"{row.get('clinical_urgency', '')} | {row.get('appropriate_destination', '')}"
-        )
-        with st.expander(header, icon=":material/call:"):
-            changed = False
-            missing_correction = False
-            for field, label in REVIEW_FIELDS:
-                cb_key = f"hr_{field}_{m}_{audio}"
-                checked = st.checkbox(
-                    f"**{label}:** {row.get(field, '')}",
-                    key=cb_key,
-                )
-                review_key = (m, audio, field)
-                if checked != saved.get(review_key, True):
-                    changed = True
-                if not checked:
-                    actual = st.selectbox(
-                        f"Correct {label.lower()}",
-                        CORRECTION_OPTIONS[field],
-                        index=None,
-                        placeholder="Select the correct label",
-                        key=f"hr_fix_{field}_{m}_{audio}",
+    with st.expander(f"Review transcripts ({len(sub)})", expanded=True):
+        st.caption("Submit each transcript to confirm all classifications are correct, or untick a classification and select its correction before submitting.")
+        for n, (_, row) in enumerate(sub.iterrows(), start=1):
+            m, audio = row["month"], row["audio"]
+            header = (
+                f"**{n:03d}** — {row.get('topic', '')} | "
+                f"{row.get('clinical_urgency', '')} | {row.get('appropriate_destination', '')}"
+            )
+            with st.expander(header, icon=":material/call:"):
+                changed = False
+                missing_correction = False
+                for field, label in REVIEW_FIELDS:
+                    cb_key = f"hr_{field}_{m}_{audio}"
+                    checked = st.checkbox(
+                        f"**{label}:** {row.get(field, '')}",
+                        key=cb_key,
                     )
-                    if actual != corrected.get(review_key):
+                    review_key = (m, audio, field)
+                    if checked != saved.get(review_key, True):
                         changed = True
-                    if actual is None:
-                        st.warning("Required field")
-                        missing_correction = True
-                    st.divider()
-            retry_key = f"hr_retry_{m}_{audio}"
-            if (m, audio) not in reviewed or changed or st.session_state.get(retry_key):
-                submit = st.empty()
-                if submit.button("Submit review", key=f"hr_submit_{m}_{audio}", type="primary", icon=":material/cloud_upload:"):
-                    if missing_correction:
-                        st.toast("Select a correction for each unchecked field.", icon=":material/warning:")
-                    else:
-                        synced = save_review(row)
-                        st.session_state[retry_key] = not synced
-                        if synced:
-                            submit.empty()
-                        prev = load_reviews()
-            st.markdown(f"### {row.get('summary', '')}")
-            st.divider()
-            st.text(load_transcript_text(m, audio))
+                    if not checked:
+                        actual = st.selectbox(
+                            f"Correct {label.lower()}",
+                            CORRECTION_OPTIONS[field],
+                            index=None,
+                            placeholder="Select the correct label",
+                            key=f"hr_fix_{field}_{m}_{audio}",
+                        )
+                        if actual != corrected.get(review_key):
+                            changed = True
+                        if actual is None:
+                            st.warning("Required field")
+                            missing_correction = True
+                        st.divider()
+                retry_key = f"hr_retry_{m}_{audio}"
+                if (m, audio) not in reviewed or changed or st.session_state.get(retry_key):
+                    submit = st.empty()
+                    if submit.button("Submit review", key=f"hr_submit_{m}_{audio}", type="primary", icon=":material/cloud_upload:"):
+                        if missing_correction:
+                            st.toast("Select a correction for each unchecked field.", icon=":material/warning:")
+                        else:
+                            synced = save_review(row)
+                            st.session_state[retry_key] = not synced
+                            if synced:
+                                submit.empty()
+                            prev, sheet_keys = load_reviews()
+                st.markdown(f"### {row.get('summary', '')}")
+                st.divider()
+                st.text(load_transcript_text(m, audio))
+
+    if sheet_keys is None:
+        progress_slot.caption("Review progress unavailable while Google Sheets is unreachable.")
+    else:
+        sample = set(zip(sub["month"], sub["audio"]))
+        completed = len(sample & sheet_keys)
+        total = len(sample)
+        progress_slot.progress(
+            completed / total if total else 0.0,
+            text=f"{completed} of {total} transcripts reviewed · {month or 'All months'}",
+        )
 
     st.divider()
     if prev is not None and all(f"{f}_correct" in prev.columns for f, _ in REVIEW_FIELDS):
-        report_review_metrics(prev)
-        render_review_roc(prev, manifest)
+        report_review_metrics(prev, manifest)
 
 
-def render_review_roc(reviews: pd.DataFrame, manifest: pd.DataFrame):
-    st.subheader("Can confidence identify calls needing correction?")
-    st.caption("Each point represents a confidence cutoff. Calls at or below it are flagged for review.")
+def render_review_roc(reviews: pd.DataFrame, manifest: pd.DataFrame, field: str, field_label: str):
+    st.subheader(f"Can confidence identify {field_label.lower()} errors?")
+    st.caption("Each point represents a cutoff for overall call confidence. Calls at or below it are flagged for review.")
     keys = ["month", "audio"]
-    flags = [f"{field}_correct" for field, _ in REVIEW_FIELDS]
+    flag = f"{field}_correct"
     scored = reviews.drop_duplicates(keys, keep="last").merge(
         manifest[keys + ["confidence"]], on=keys, how="left", validate="one_to_one"
     )
     scored["confidence"] = pd.to_numeric(scored["confidence"], errors="coerce")
-    scored = scored[scored["confidence"].between(0, 1)].dropna(subset=flags)
-    needs_fix = ~scored[flags].all(axis=1)
+    scored = scored[scored["confidence"].between(0, 1)].dropna(subset=[flag])
+    needs_fix = scored[flag].eq(False)
     positives = int(needs_fix.sum())
     negatives = len(scored) - positives
-    st.caption(f"Scored reviews: {positives} needing correction and {negatives} fully correct.")
+    st.caption(f"Of the scored {field_label.lower()} predictions, reviewers corrected {positives} and accepted {negatives}.")
     if not positives or not negatives:
-        st.info("The ROC curve needs at least one fully correct review and one review with a correction, each with a valid confidence score.")
+        st.info("The ROC curve needs at least one accepted and one corrected prediction for this field, each with a valid confidence score.")
         return
 
     counts = needs_fix.groupby(scored["confidence"], sort=True).agg(["sum", "count"])
@@ -449,19 +463,25 @@ def render_review_roc(reviews: pd.DataFrame, manifest: pd.DataFrame):
     fpr = (counts["count"] - counts["sum"]).cumsum() / negatives
     points = [[0.0, 0.0], *map(list, zip(fpr, tpr))]
     auc = sum((x2 - x1) * (y1 + y2) / 2 for (x1, y1), (x2, y2) in zip(points, points[1:]))
-    st.metric("ROC AUC for detecting review errors", f"{auc:.3f}")
+    st.metric(f"ROC AUC for {field_label.lower()} errors", f"{auc:.3f}")
+    st.caption(
+        f"Across pairs of corrected and accepted {field_label.lower()} predictions, "
+        f"lower confidence ranked the corrected prediction first {auc:.1%} of the time, "
+        "counting ties as half. A value of 50% corresponds to chance ranking."
+    )
     st.echarts_chart({
         "grid": {"left": 75, "bottom": 65},
         "xAxis": {"type": "value", "min": 0, "max": 1, "name": "False positive rate", "nameLocation": "middle", "nameGap": 35},
         "yAxis": {"type": "value", "min": 0, "max": 1, "name": "True positive rate", "nameLocation": "middle", "nameGap": 40},
         "series": [
             {"type": "line", "data": [[0, 0], [1, 1]], "symbol": "none", "lineStyle": {"type": "dashed", "color": "#888"}},
-            {"type": "line", "data": points, "symbolSize": 5},
+            {"type": "line", "data": points, "symbolSize": 5,
+             "lineStyle": {"color": "#ec5d4b"}, "itemStyle": {"color": "#ec5d4b"}},
         ],
-    }, height=350, alt=f"ROC curve for detecting transcripts needing correction, AUC {auc:.3f}. The dashed diagonal represents chance ranking.")
+    }, height=350, alt=f"ROC curve for detecting {field_label.lower()} errors, AUC {auc:.3f}. The dashed diagonal represents chance ranking.")
 
 
-def report_review_metrics(out: pd.DataFrame):
+def report_review_metrics(out: pd.DataFrame, manifest: pd.DataFrame):
     rows = []
     for field, label in REVIEW_FIELDS:
         flagged = out[f"{field}_correct"]
@@ -506,12 +526,19 @@ def report_review_metrics(out: pd.DataFrame):
         st.dataframe(pd.DataFrame(rows), height=400, alt="Per-class precision, recall and F1 from corrections")
 
     # --- Confusion matrix (rows with a known actual label) ---
+    st.divider()
+    st.header("Confusion matrix")
     field_label = st.selectbox(
-        "Confusion matrix field",
+        "Field for confusion matrix and ROC curve",
         [label for _, label in REVIEW_FIELDS],
         key="hr_cm_field",
     )
     field = dict((label, field) for field, label in REVIEW_FIELDS)[field_label]
+    render_confusion_matrix(out, field, field_label)
+    render_review_roc(out, manifest, field, field_label)
+
+
+def render_confusion_matrix(out: pd.DataFrame, field: str, field_label: str):
     sub = out[[field, f"{field}_actual"]].copy()
     sub[f"{field}_actual"] = sub[f"{field}_actual"].fillna("").replace("", pd.NA)
     sub = sub.dropna(subset=[f"{field}_actual"])
@@ -525,11 +552,15 @@ def report_review_metrics(out: pd.DataFrame):
         for act in classes
         for pred in classes
     ]
-    height = 60 + 24 * len(classes)
+    # Reserve space for the rotated labels, axis title and legend separately from the cells.
+    grid_top = 24
+    row_height = 16 if field == "presenting_complaint" else 32
+    grid_height = row_height * len(classes)
+    height = grid_top + grid_height + 165
     st.echarts_chart(
         {
             "tooltip": {"position": "top", "formatter": "actual {@[1]} predicted {@[0]}: {@[2]}"},
-            "grid": {"left": "26%", "right": "6%", "top": 24, "bottom": 110},
+            "grid": {"left": "26%", "right": "6%", "top": grid_top, "height": grid_height, "outerBoundsMode": "none"},
             "xAxis": {"type": "category", "data": classes, "name": "Predicted", "nameLocation": "middle", "nameGap": 90, "axisLabel": {"rotate": 45}},
             "yAxis": {"type": "category", "data": classes, "inverse": True, "name": "Actual", "nameLocation": "middle", "nameGap": 170},
             "visualMap": {"min": 0, "max": int(cm.values.max()) or 1, "orient": "horizontal", "left": "center", "bottom": 0, "textStyle": {"fontSize": 11}},
@@ -700,9 +731,16 @@ Read each score alongside its counts. For example, finding 4 of 5 calls and find
 
 ### Using confidence to prioritise reviews
 
-The ROC curve shows how well lower LLM confidence identifies a transcript with at least one reviewer correction. Moving the confidence cutoff changes both the fraction of calls needing correction that are flagged (true positive rate) and the fraction of fully correct calls that are also flagged (false positive rate). Points closer to the top left catch more errors for fewer unnecessary checks.
+The ROC curve uses the field selected above the confusion matrix. For example, when you select Intent, a call counts as an error only if the reviewer marked its intent prediction incorrect. Every field uses the same overall call confidence score. The curve shows how many errors a low-confidence cutoff catches (true positive rate) and what fraction of accepted predictions it also flags (false positive rate).
 
-The area under the curve (AUC) measures ranking across all cutoffs. An AUC of 0.80 means that, in 80% of comparisons between a call needing correction and a fully correct call, the confidence scores put the call needing correction first, counting ties as half a success. The dashed diagonal corresponds to chance ranking (AUC 0.50). Values below 0.50 indicate that lower-confidence calls tended to be correct more often in those pairwise comparisons. Check the counts above the chart, especially when few reviewed calls needed correction.
+| Selected field | What a higher AUC means on the reviewed calls |
+| --- | --- |
+| Presenting complaint | Lower-confidence calls tend to come first when the model misidentifies the reason for the call. |
+| Clinical urgency | Lower confidence helps identify incorrect urgency ratings. This includes both underestimating and overestimating urgency. Use the confusion matrix to distinguish the two. |
+| Appropriate destination | Lower confidence helps identify calls assigned to the wrong team or service. The confusion matrix shows which destinations were confused. |
+| Intent | Lower confidence helps identify mistakes about what the caller was trying to do, such as confusing a request with a question. |
+
+An AUC of 0.80 means that a corrected prediction for the selected field ranks ahead of an accepted one in 80% of pairs when prioritising lower-confidence calls, counting ties as half. The dashed diagonal represents chance ranking (AUC 0.50). Below 0.50, the corrected prediction more often has higher confidence. Check the counts above the chart when interpreting fields with few corrections.
 
 ## Critique of the implementation
 
@@ -715,9 +753,9 @@ The area under the curve (AUC) measures ranking across all cutoffs. An AUC of 0.
 
 
 def main():
-    st.set_page_config(page_title="Front-Door", page_icon=":material/local_hospital:", layout="wide")
+    st.set_page_config(page_title="Front-Door Demand Analysis", page_icon=":material/local_hospital:", layout="wide")
 
-    st.title(":material/local_hospital: Front-Door")
+    st.title(":material/local_hospital: Front-Door Demand Analysis ")
     st.caption(
         "**Front-Door Surgery Demand Analysis** analyses recorded GP surgery telephone calls to help practices predict incoming demand and identify opportunities to signpost patients."
         " Transcription and model inference run on the practice computer. Recordings, transcripts and call-level results stay on that computer or a locally attached drive."
