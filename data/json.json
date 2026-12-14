@@ -1,0 +1,1120 @@
+{
+	"Root": {
+		"SlotType": [
+			{
+				"_Name": "* Pre-bookable AF Slot",
+				"_Letter": "CL",
+				"_Colour": "-13108",
+				"_KeyPcNationalSlotType": "374840"
+			},
+			{
+				"_Name": "*Book on the day (F2F)",
+				"_Letter": "HW",
+				"_Flags": "64",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Clinician to book only",
+				"_Letter": "BP",
+				"_Colour": "-16711936",
+				"_Flags": "4611686018427387904",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359864"
+			},
+			{
+				"_Name": "*Diabetes VGC",
+				"_Letter": "K",
+				"_PatientsPerSlot": "12",
+				"_KeyPcNationalSlotType": "359862"
+			},
+			{
+				"_Name": "*Duty doctor",
+				"_Letter": "HA",
+				"_Flags": "16384",
+				"_KeyPcNationalSlotType": "359864"
+			},
+			{
+				"_Name": "*Embargo (F2F)",
+				"_Letter": "EM",
+				"_Colour": "-23552",
+				"_EmbargoExpiryColour": "-1256020",
+				"_Flags": "256",
+				"_IsEmbargo": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359864"
+			},
+			{
+				"_Name": "*Face to face",
+				"_ToolTip": "Clinician use only",
+				"_Letter": "GT",
+				"_Colour": "-6697729",
+				"_EmbargoExpiryColour": "-6697729",
+				"_Flags": "549755813888",
+				"_IsEmbargo": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*GP to book only (F2F)",
+				"_Letter": "BY",
+				"_Colour": "-3342388",
+				"_Flags": "8",
+				"_KeyPcNationalSlotType": "359864"
+			},
+			{
+				"_Name": "*Home visit",
+				"_Letter": "BM",
+				"_Flags": "1073741824",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374843"
+			},
+			{
+				"_Name": "*NHS 111/IUC Face to Face",
+				"_Letter": "BV",
+				"_Flags": "2",
+				"_KeyPcNationalSlotType": "359864"
+			},
+			{
+				"_Name": "*NHS 111/IUC Telephone",
+				"_Letter": "GJ",
+				"_Colour": "-26113",
+				"_Flags": "130",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_KeyPcNationalSlotType": "359864"
+			},
+			{
+				"_Name": "*Nurse triage telephone",
+				"_Letter": "CB",
+				"_Colour": "-3355648",
+				"_Flags": "128",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359860"
+			},
+			{
+				"_Name": "*Online consultation",
+				"_Letter": "AV",
+				"_Colour": "-9331770",
+				"_Flags": "8796093022208",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_KeyPcNationalSlotType": "359864"
+			},
+			{
+				"_Name": "*Pre Bookable (F2F) Antenatal & Baby",
+				"_Letter": "Q",
+				"_Colour": "-256",
+				"_Flags": "65536",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable (CRM)  F2F",
+				"_ToolTip": "CRM Discussion Appoitment with Clinician",
+				"_Letter": "CP",
+				"_Colour": "-1122195",
+				"_Flags": "65536",
+				"_DisableSms": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable (F2F Minor surgery",
+				"_Letter": "GR",
+				"_Flags": "18014398509547520",
+				"_KeyPcNationalSlotType": "359867"
+			},
+			{
+				"_Name": "*Pre-bookable (F2F)",
+				"_Letter": "HY",
+				"_Colour": "-1",
+				"_Flags": "65536",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable (F2F) 6 week check",
+				"_Letter": "F",
+				"_Colour": "-6684673",
+				"_Flags": "65536",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable (F2F) ABPM",
+				"_Letter": "HN",
+				"_Colour": "-13369549",
+				"_Flags": "65536",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable (F2F) Adult vaccination",
+				"_Letter": "BL",
+				"_Colour": "-5139087",
+				"_Flags": "65536",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable (F2F) asthma review",
+				"_Letter": "DI",
+				"_Colour": "-13421569",
+				"_Flags": "65536",
+				"_Sms": "1",
+				"_SmsCancellation": "1",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable (F2F) BP review",
+				"_Letter": "CV",
+				"_Colour": "-3355393",
+				"_Flags": "65536",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable (F2F) COPD",
+				"_Letter": "CM",
+				"_Flags": "65536",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable (F2F) Cryotherapy",
+				"_Letter": "BT",
+				"_Colour": "-39169",
+				"_Flags": "65536",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable (F2F) diabetes review",
+				"_Letter": "BS",
+				"_Colour": "-3355444",
+				"_Flags": "65536",
+				"_Sms": "1",
+				"_SmsCancellation": "1",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable (F2F) ECG ONLY SLOT",
+				"_Letter": "P",
+				"_Colour": "-10053121",
+				"_Flags": "65536",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-Bookable (F2F) Flu",
+				"_Letter": "C",
+				"_Colour": "-28271",
+				"_Flags": "65536",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable (F2F) IUD Fitting",
+				"_Letter": "AP",
+				"_Colour": "-6711040",
+				"_Flags": "65536",
+				"_DisableSms": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable (F2F) Mental health review nurse",
+				"_Letter": "DW",
+				"_Colour": "-3368704",
+				"_Flags": "65536",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable (F2F) Nurse cholesterol review",
+				"_Letter": "BQ",
+				"_Colour": "-2431504",
+				"_Flags": "65536",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable (F2F) Nurse FLU - 2/3 year old",
+				"_Letter": "L",
+				"_Colour": "-10027009",
+				"_Flags": "65536",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-Bookable (F2F) RSV Vaccination",
+				"_ToolTip": "RSV vaccination ",
+				"_Letter": "BI",
+				"_Colour": "-5120108",
+				"_Flags": "65536",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable CEV Patients Only",
+				"_Letter": "AC",
+				"_Colour": "-13408513",
+				"_Flags": "65536",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable Eden Plaza patients",
+				"_Letter": "CO",
+				"_Colour": "-13369396",
+				"_Flags": "65536",
+				"_DisableSms": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable F2F Cholesterol Review",
+				"_Letter": "CA",
+				"_Colour": "-16711783",
+				"_Flags": "65536",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable HCA (F2F)",
+				"_Letter": "BK",
+				"_Colour": "-4395028",
+				"_KeyPcNationalSlotType": "374766"
+			},
+			{
+				"_Name": "*Pre-Bookable Mental Health (F2F) GP slots",
+				"_Letter": "HR",
+				"_Colour": "-256",
+				"_Flags": "65536",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-Bookable Mental Health telephone GP Slots",
+				"_Letter": "HU",
+				"_Colour": "-26215",
+				"_Flags": "65664",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable Nurse (F2F)",
+				"_Letter": "EZ",
+				"_Colour": "-1",
+				"_Flags": "65536",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable pharmacist slot (F2F)",
+				"_Letter": "HB",
+				"_Colour": "-6750055",
+				"_Flags": "65536",
+				"_Sms": "1",
+				"_SmsCancellation": "1",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Pre-bookable Smear (F2F)",
+				"_Letter": "CS",
+				"_Colour": "-6710887",
+				"_Flags": "65536",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Remote appointment",
+				"_Letter": "HS",
+				"_Flags": "9007199254740992",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Same day telephone",
+				"_Letter": "HO",
+				"_Flags": "4503599627370496",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Telephone appointment ",
+				"_Letter": "H",
+				"_Colour": "-3355393",
+				"_Flags": "128",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Telephone appointment Nurse",
+				"_Letter": "DK",
+				"_Colour": "-6710785",
+				"_Flags": "128",
+				"_Sms": "1",
+				"_SmsCancellation": "1",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Telephone appointment pre-bookable Pharmacist",
+				"_Letter": "DM",
+				"_Colour": "-26164",
+				"_Flags": "128",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "*Triage outcome (F2F)",
+				"_Letter": "HM",
+				"_Flags": "16",
+				"_KeyPcNationalSlotType": "359864"
+			},
+			{
+				"_Name": "*Urgent (F2F)",
+				"_ToolTip": "Bookable slot",
+				"_Letter": "HP",
+				"_Colour": "-16724788",
+				"_Flags": "1048576",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359864"
+			},
+			{
+				"_Name": "*Urgent (Telephone)",
+				"_ToolTip": "Bookable Slot",
+				"_Letter": "CJ",
+				"_Colour": "-5510169",
+				"_Flags": "1048704",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359864"
+			},
+			{
+				"_Name": "*Walk-in (F2F)",
+				"_Letter": "HL",
+				"_Colour": "-23552",
+				"_EmbargoExpiryColour": "-1256020",
+				"_Flags": "262144",
+				"_IsEmbargo": "y",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374842"
+			},
+			{
+				"_Name": "ABPM SLOT",
+				"_Letter": "W",
+				"_Colour": "-13369549",
+				"_KeyPcNationalSlotType": "359866"
+			},
+			{
+				"_Name": "AD HOC ACTIVITY",
+				"_Letter": "BU",
+				"_Colour": "-16737793",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359860"
+			},
+			{
+				"_Name": "Admin ",
+				"_Letter": "CE",
+				"_Colour": "-16711732",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374784"
+			},
+			{
+				"_Name": "Atrial Fibrillation",
+				"_Letter": "HE",
+				"_Colour": "-65332",
+				"_DisableSms": "y",
+				"_KeyPcNationalSlotType": "374786"
+			},
+			{
+				"_Name": "Bloods",
+				"_Letter": "AK",
+				"_Colour": "-3355393",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359866"
+			},
+			{
+				"_Name": "BLS TRAINING 12-2PM",
+				"_Letter": "AR",
+				"_Colour": "-6684673",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359840"
+			},
+			{
+				"_Name": "BREAK",
+				"_ToolTip": "BREAK",
+				"_Letter": "A",
+				"_Colour": "-23552",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359843"
+			},
+			{
+				"_Name": "Cancer Audit",
+				"_Letter": "CX",
+				"_Colour": "-6684673",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374784"
+			},
+			{
+				"_Name": "CHECK FOR URGENT AND UNASSIGNED RESULTS",
+				"_Letter": "AL",
+				"_Colour": "-256",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359842"
+			},
+			{
+				"_Name": "CHECK WITH TRACY FOR REPORTS",
+				"_Letter": "AJ",
+				"_Colour": "-26215",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374752"
+			},
+			{
+				"_Name": "CLINICAL MEETING 8.30AM",
+				"_Letter": "CG",
+				"_Colour": "-3407668",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374784"
+			},
+			{
+				"_Name": "CLINICAL ROOMS",
+				"_Letter": "AG",
+				"_Colour": "-154",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374784"
+			},
+			{
+				"_Name": "COPD review",
+				"_Letter": "BW",
+				"_Colour": "-13057",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359863"
+			},
+			{
+				"_Name": "Covid19 Vaccination",
+				"_Letter": "CI",
+				"_Colour": "-1750153",
+				"_Flags": "17592186044416",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_KeyPcNationalSlotType": "374786"
+			},
+			{
+				"_Name": "Daily Admin Checks",
+				"_Letter": "I",
+				"_Colour": "-52",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374841"
+			},
+			{
+				"_Name": "Debrief ",
+				"_Letter": "R",
+				"_Colour": "-16711681",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359842"
+			},
+			{
+				"_Name": "DR MAINI PATIENT ",
+				"_Letter": "AA",
+				"_Colour": "-6684673",
+				"_EmbargoExpiryColour": "-1",
+				"_IsEmbargo": "y",
+				"_KeyPcNationalSlotType": "359866"
+			},
+			{
+				"_Name": "ECG ADMIN SLOT",
+				"_Letter": "AF",
+				"_Colour": "-10027162",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374841"
+			},
+			{
+				"_Name": "Empty bins",
+				"_Letter": "CH",
+				"_Colour": "-26215",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374760"
+			},
+			{
+				"_Name": "ENHANCED SERVICE MEETING 1.30-3PM",
+				"_Letter": "CC",
+				"_Colour": "-6711040",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374784"
+			},
+			{
+				"_Name": "Extended hours admin/catch-up",
+				"_Letter": "FC",
+				"_Colour": "-65536",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374788"
+			},
+			{
+				"_Name": "Extended hours embargo",
+				"_ToolTip": "Host practice only",
+				"_Letter": "HQ",
+				"_Colour": "-6697729",
+				"_EmbargoExpiryColour": "-6697729",
+				"_IsEmbargo": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374803"
+			},
+			{
+				"_Name": "Extended hours GP no referrals or diagnostics",
+				"_ToolTip": "Reserved for non spoke practices, can be booked by hosting practice if not used 48 hours beforehand",
+				"_Letter": "HX",
+				"_Colour": "-6684775",
+				"_Flags": "64",
+				"_KeyPcNationalSlotType": "374803"
+			},
+			{
+				"_Name": "Extended hours normal appointment",
+				"_ToolTip": "Host practice only",
+				"_Letter": "HZ",
+				"_Colour": "-1",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374803"
+			},
+			{
+				"_Name": "Extended hours Nurse no smears or phlebotomy",
+				"_ToolTip": "Reserved for non spoke practices, can be booked by hosting practice if not used 48 hours beforehand",
+				"_Letter": "HV",
+				"_Colour": "-6684775",
+				"_Flags": "64",
+				"_KeyPcNationalSlotType": "374803"
+			},
+			{
+				"_Name": "Extended hours telephone consultation",
+				"_ToolTip": "Host practice only",
+				"_Letter": "HT",
+				"_Colour": "-3368449",
+				"_DisableSms": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374803"
+			},
+			{
+				"_Name": "F2F Catch UP",
+				"_Letter": "BD",
+				"_KeyPcNationalSlotType": "359866"
+			},
+			{
+				"_Name": "FLU PATIENTS",
+				"_Letter": "O",
+				"_Colour": "-205",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359867"
+			},
+			{
+				"_Name": "FRIDGE CHECK",
+				"_Letter": "CZ",
+				"_Colour": "-6750157",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374760"
+			},
+			{
+				"_Name": "GP F2F",
+				"_Letter": "AZ",
+				"_Colour": "-3342388",
+				"_EmbargoExpiryColour": "-1256020",
+				"_IsEmbargo": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359866"
+			},
+			{
+				"_Name": "HCA appointment",
+				"_Letter": "BC",
+				"_KeyPcNationalSlotType": "359866"
+			},
+			{
+				"_Name": "HCA HRDM / SMI / Health Check",
+				"_ToolTip": "HealtCareAssistant - High Risk DM checks / SMI Health Checks / Carer Health Checks / New Patient Health Check",
+				"_Letter": "BN",
+				"_Colour": "-1385912",
+				"_Flags": "562949953421312",
+				"_DisableSms": "y",
+				"_KeyPcNationalSlotType": "374780"
+			},
+			{
+				"_Name": "HCA Training (Inj/Wound/NDHG)",
+				"_Letter": "CF",
+				"_Colour": "-3342388",
+				"_DisableSms": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359867"
+			},
+			{
+				"_Name": "JOINT INJECTION",
+				"_ToolTip": "Imran / Shuman Joint Injection Slot",
+				"_Letter": "M",
+				"_Colour": "-10066177",
+				"_Flags": "17592186044416",
+				"_KeyPcNationalSlotType": "359867"
+			},
+			{
+				"_Name": "Joint Injection Only",
+				"_Letter": "AY",
+				"_Sms": "1",
+				"_SmsCancellation": "1",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374778"
+			},
+			{
+				"_Name": "MCMW Frailty MDT Abingdon",
+				"_Letter": "AO",
+				"_Colour": "-3342337",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_KeyPcNationalSlotType": "374813"
+			},
+			{
+				"_Name": "MCMW Frailty MDT Chelsea Practice",
+				"_Letter": "BH",
+				"_Colour": "-39322",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_KeyPcNationalSlotType": "374813"
+			},
+			{
+				"_Name": "MCMW Frailty MDT Earls Court",
+				"_Letter": "BA",
+				"_Colour": "-13159",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_KeyPcNationalSlotType": "374813"
+			},
+			{
+				"_Name": "MCMW Frailty MDT Emperors Gate",
+				"_Letter": "AU",
+				"_Colour": "-13057",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_KeyPcNationalSlotType": "374813"
+			},
+			{
+				"_Name": "MCMW Frailty MDT Good Practice",
+				"_Letter": "BF",
+				"_Colour": "-10053121",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_KeyPcNationalSlotType": "374813"
+			},
+			{
+				"_Name": "MCMW Frailty MDT Kensington Park",
+				"_Letter": "AX",
+				"_Colour": "-3342388",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_KeyPcNationalSlotType": "374813"
+			},
+			{
+				"_Name": "MCMW Frailty MDT Knightsbridge",
+				"_Letter": "AT",
+				"_Colour": "-3355393",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_KeyPcNationalSlotType": "374813"
+			},
+			{
+				"_Name": "MCMW Frailty MDT Redcliffe",
+				"_Letter": "AM",
+				"_Colour": "-3355444",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_KeyPcNationalSlotType": "374813"
+			},
+			{
+				"_Name": "MCMW Frailty MDT Royal Hospital",
+				"_Letter": "BE",
+				"_Colour": "-52",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_KeyPcNationalSlotType": "374813"
+			},
+			{
+				"_Name": "MCMW Frailty MDT Scarsdale",
+				"_Letter": "BG",
+				"_Colour": "-39220",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_KeyPcNationalSlotType": "374813"
+			},
+			{
+				"_Name": "MCMW Frailty MDT Stanhope",
+				"_Letter": "AQ",
+				"_Colour": "-1",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_KeyPcNationalSlotType": "374813"
+			},
+			{
+				"_Name": "MCMW Home Visits",
+				"_Letter": "Z",
+				"_Colour": "-6684673",
+				"_DisableSms": "y",
+				"_KeyPcNationalSlotType": "374843"
+			},
+			{
+				"_Name": "MDT MEETING",
+				"_Letter": "AH",
+				"_Colour": "-39169",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374832"
+			},
+			{
+				"_Name": "MDT MEETING AT 12.45PM",
+				"_Letter": "AS",
+				"_Colour": "-39169",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374832"
+			},
+			{
+				"_Name": "MEDICAL STUDENT BLOCK",
+				"_Letter": "U",
+				"_Colour": "-16738048",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359843"
+			},
+			{
+				"_Name": "Navigator",
+				"_Letter": "DD",
+				"_Colour": "-4085107",
+				"_Flags": "128",
+				"_KeyPcNationalSlotType": "374766"
+			},
+			{
+				"_Name": "NHS HC CALIBRATION",
+				"_Letter": "CR",
+				"_Colour": "-16737895",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374841"
+			},
+			{
+				"_Name": "NHS Health Check",
+				"_Letter": "AW",
+				"_Colour": "-6750055",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359865"
+			},
+			{
+				"_Name": "NHS Health Check RESULTS (Tel)",
+				"_ToolTip": "HCA Follow-up appointment to discuss blood results with NHS Health Check Pts",
+				"_Letter": "BO",
+				"_Colour": "-3394561",
+				"_EmbargoExpiryColour": "-1256020",
+				"_Flags": "2251799813685376",
+				"_IsEmbargo": "y",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_SmsCancellation": "2",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374764"
+			},
+			{
+				"_Name": "NO MORE PTs UNLESS D/W URGENT GP",
+				"_Letter": "BB",
+				"_Colour": "-65383",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_Sms": "2",
+				"_DisableSmsDna": "y",
+				"_SmsCancellation": "2",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359842"
+			},
+			{
+				"_Name": "NO PRACTICE MEETING TODAY",
+				"_Letter": "BZ",
+				"_Colour": "-16711681",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374760"
+			},
+			{
+				"_Name": "Nurses Meeting",
+				"_Letter": "Y",
+				"_Colour": "-16751002",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374784"
+			},
+			{
+				"_Name": "ONLY FOR eCONSULT",
+				"_Letter": "V",
+				"_Colour": "-13108",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359866"
+			},
+			{
+				"_Name": "OOH SESSION",
+				"_Letter": "AD",
+				"_Colour": "-39271",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359866"
+			},
+			{
+				"_Name": "Ordering",
+				"_Letter": "DB",
+				"_Colour": "-16737895",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374784"
+			},
+			{
+				"_Name": "Organise delivery boxes ",
+				"_Letter": "BX",
+				"_Colour": "-6684673",
+				"_DisableSms": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359842"
+			},
+			{
+				"_Name": "PLEASE CHECK THAT ALL ECG TASKS HAVE BEEN SENT",
+				"_Letter": "BR",
+				"_Colour": "-39424",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374786"
+			},
+			{
+				"_Name": "Polio Vaccination",
+				"_Letter": "AE",
+				"_Colour": "-16724839",
+				"_KeyPcNationalSlotType": "374784"
+			},
+			{
+				"_Name": "Practice Meeting",
+				"_Letter": "J",
+				"_Colour": "-10027009",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359841"
+			},
+			{
+				"_Name": "Pre-Bookable (F2F) Stop Smoking ",
+				"_Letter": "CD",
+				"_Colour": "-16724737",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374804"
+			},
+			{
+				"_Name": "Process ABPMs",
+				"_Letter": "CT",
+				"_Colour": "-6723841",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374764"
+			},
+			{
+				"_Name": "Stock clinical rooms",
+				"_Letter": "AB",
+				"_Colour": "-3355393",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_SmsCancellation": "2",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359842"
+			},
+			{
+				"_Name": "Telephone Catch Up ",
+				"_Letter": "BJ",
+				"_Flags": "128",
+				"_KeyPcNationalSlotType": "359866"
+			},
+			{
+				"_Name": "Tier 2 ECG slot",
+				"_Letter": "X",
+				"_Colour": "-6697729",
+				"_EmbargoExpiryColour": "-1256020",
+				"_IsEmbargo": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359866"
+			},
+			{
+				"_Name": "TRAINEE BLOCK",
+				"_Letter": "D",
+				"_Colour": "-3355393",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359843"
+			},
+			{
+				"_Name": "Training Slot",
+				"_Letter": "CK",
+				"_Colour": "-3342388",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359840"
+			},
+			{
+				"_Name": "TRIAGE",
+				"_Letter": "N",
+				"_Colour": "-103",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359860"
+			},
+			{
+				"_Name": "Tutorial",
+				"_Letter": "G",
+				"_Colour": "-23552",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359840"
+			},
+			{
+				"_Name": "URGENT TRIAGE ONLY NOW",
+				"_Letter": "AI",
+				"_Colour": "-205",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359860"
+			},
+			{
+				"_Name": "Urgents",
+				"_Letter": "DA",
+				"_Colour": "-65536",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "374764"
+			},
+			{
+				"_Name": "Vaccine Recall",
+				"_Letter": "AN",
+				"_Colour": "-16737793",
+				"_IsBlock": "y",
+				"_DisableSms": "y",
+				"_DisableSmsDna": "y",
+				"_CanBeRemoteBooked": "n",
+				"_KeyPcNationalSlotType": "359866"
+			}
+		]
+	}
+}

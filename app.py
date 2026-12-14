@@ -1,5 +1,7 @@
 """Front-Door dashboard: classifier results and surgery appointment uploads."""
 
+import csv
+import re
 from pathlib import Path
 from threading import Lock
 
@@ -20,6 +22,16 @@ from front_door.primary_care_categories import (
 DATA_DIR = Path(__file__).with_name("data")
 JUNE_CSV = DATA_DIR / "jun_classification_results.csv"
 NOV_CSV = DATA_DIR / "nov_classification_results.csv"
+TRUE_APPOINTMENTS_CSV = DATA_DIR / "true_apppointments.csv"
+TRUE_APPOINTMENT_FIELDS = (
+    "GP acute available",
+    "GP acute booked",
+    "GP routine available",
+    "GP routine booked",
+    "Online available",
+    "Online booked",
+)
+WEEK_ID_PATTERN = re.compile(r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)_[0-9]{2}")
 
 MONTHS = ["June", "November"]
 
@@ -84,8 +96,8 @@ def build_destination_table(counts, order, june_file, nov_file) -> pd.DataFrame:
             continue
         j_llm = int(june_llm.get(cat, 0))
         n_llm = int(nov_llm.get(cat, 0))
-        j_true = int(june_rota[cls]) if june_file is not None else None
-        n_true = int(nov_rota[cls]) if nov_file is not None else None
+        j_true = int(june_rota.get(cls, 0)) if june_file is not None else None
+        n_true = int(nov_rota.get(cls, 0)) if nov_file is not None else None
         rows.append(
             {
                 "LLM Classification": cat,
@@ -208,6 +220,77 @@ def sheet_error(exc: Exception) -> str:
 
 class ReviewHeaderError(ValueError):
     pass
+
+
+class TrueAppointmentLayoutError(ValueError):
+    pass
+
+
+def true_appointment_values(week_id: str | None = None, counts: list[int] | None = None):
+    with TRUE_APPOINTMENTS_CSV.open(encoding="utf-8-sig", newline="") as source:
+        header, *metrics = csv.reader(source)
+
+    labels = [row[0] for row in metrics]
+    with review_write_lock():
+        book = review_spreadsheet()
+        try:
+            sheet = book.worksheet("True_appointments")
+        except gspread.WorksheetNotFound:
+            sheet = book.add_worksheet(title="True_appointments", rows=100, cols=26)
+
+        rows = sheet.get_all_values()
+        if not rows:
+            sheet.update("A1", [header, *[[label, *map(int, values)] for label, *values in metrics]])
+            rows = [header, *metrics]
+        elif len(rows) != len(labels) + 1 or [row[0] for row in rows[1:]] != labels:
+            raise TrueAppointmentLayoutError("The True_appointments worksheet must use the same metric rows as the seed CSV.")
+
+        if week_id is not None and counts is not None:
+            header = rows[0]
+            column = header.index(week_id) + 1 if week_id in header else len(header) + 1
+            if column > sheet.col_count:
+                sheet.resize(cols=column)
+            values = [week_id, *map(str, counts)]
+            sheet.update(gspread.utils.rowcol_to_a1(1, column), [[week_id], *[[count] for count in counts]])
+            if column > len(header):
+                for row, value in zip(rows, values):
+                    row.append(value)
+            else:
+                for row, value in zip(rows, values):
+                    row[column - 1] = value
+    return rows
+
+
+def render_true_appointments():
+    with st.form("true_appointments"):
+        week_id = st.text_input(
+            "Week identifier",
+            placeholder="jun_26",
+            help="Use the three-letter month abbreviation, an underscore, and the two-digit year.",
+        ).strip().lower()
+        fields = [
+            st.number_input(label, min_value=0, step=1, value=None)
+            for label in TRUE_APPOINTMENT_FIELDS
+        ]
+        st.caption("Submitting an existing week identifier updates that column.")
+        submitted = st.form_submit_button("Submit")
+
+    valid = submitted and WEEK_ID_PATTERN.fullmatch(week_id) and None not in fields
+    if submitted and not valid:
+        st.error("Enter a week identifier like jun_26 and fill in all six counts.")
+
+    try:
+        rows = true_appointment_values(week_id, fields) if valid else true_appointment_values()
+    except TrueAppointmentLayoutError as exc:
+        st.error(str(exc))
+        return
+    except Exception as exc:
+        st.error(sheet_error(exc))
+        return
+
+    if valid:
+        st.success(f"Saved {week_id} to True_appointments.")
+    st.dataframe(pd.DataFrame(rows[1:], columns=["Metric", *rows[0][1:]]), hide_index=True)
 
 
 def save_review_to_sheet(rec: dict):
@@ -799,13 +882,19 @@ def main():
         c3.metric("June classified OK", f"{(june['status'] == 'ok').sum():,}")
         c4.metric("November classified OK", f"{(nov['status'] == 'ok').sum():,}")
 
-    tab_dashboard, tab_review, tab_method = st.tabs(["Dashboard", "Human Review", "Method"])
+    tab_dashboard, tab_review, tab_appointments, tab_method = st.tabs(
+        ["Dashboard", "Human Review", "True Appointments", "Method"], on_change="rerun"
+    )
 
     with tab_dashboard:
         render_dashboard(show_systemone, june, nov, uploaded)
 
     with tab_review:
         render_human_review()
+
+    with tab_appointments:
+        if tab_appointments.open:
+            render_true_appointments()
 
     with tab_method:
         render_method()
