@@ -29,6 +29,12 @@ The project uses Python 3.12 and `uv`. From the repository root, run `uv sync` t
 
 ### Run the audio pipeline
 
+Start the dashboard locally with `uv run streamlit run app.py --server.address localhost`. In **True Appointments**, select a month to review its six counts, or choose **Create a week**. You can enter the counts or import a CSV in the worksheet layout, then select **Save week**. Each month represents one sampled week. The identifier uses a three-letter month and two-digit year, for example `jan_27`.
+
+In **Pipeline**, enter the week title, such as `jan_27`, and confirm the recordings folder with **Create or open week folders**. The tab creates `../front-door-data/jan_27/` with four folders. Put recordings in `audio/`, or select an existing source folder to copy the selected originals into `audio/` at startup. The file count includes recordings of at least 70,000 bytes. **Start pipeline** deletes smaller recordings from the week’s `audio/` folder before normalization, including files outside the selected batch. If you selected a separate source folder, only eligible recordings are copied from it. The two progress bars track preprocessing and transcription, including progress for individual recordings. Successful runs publish WAVs in `normalized_audio/`, TXT and JSON transcripts in `transcriptions/`, and the output CSV in `csv/jan_27.csv`. Reopen the same week to check a background run. Existing completed batches retain their original paths.
+
+For December 2026, enter `dec_26` in **Pipeline** and choose **Process December transcripts with Inkling**. This stage reads the existing `transcriptions/*.txt` files and uses `Inkling-2-Mini-4bit` on the local server at `127.0.0.1:8000`. It shows the batch count and individual transcript statuses, and saves `csv/dec_26_inkling_classifications.csv`. Running the stage again retries failed files and processes new or changed transcripts.
+
 The pipeline combines the pre-processing and transcription notebooks into one command. You can run it directly from the terminal.
 
 Install FFmpeg (on macOS, `brew install ffmpeg`), then run the following from the repository root with your recordings folder and a fresh batch output folder.

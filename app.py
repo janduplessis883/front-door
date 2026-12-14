@@ -1,9 +1,11 @@
 """Front-Door dashboard: classifier results and surgery appointment uploads."""
 
 import csv
-import re
+from calendar import month_name
+from io import StringIO
 from pathlib import Path
 from threading import Lock
+from urllib.parse import urlsplit
 
 import gspread
 
@@ -19,22 +21,9 @@ from front_door.primary_care_categories import (
     Urgency,
 )
 
-DATA_DIR = Path(__file__).with_name("data")
-JUNE_CSV = DATA_DIR / "jun_classification_results.csv"
-NOV_CSV = DATA_DIR / "nov_classification_results.csv"
-TRUE_APPOINTMENTS_CSV = DATA_DIR / "true_apppointments.csv"
-TRUE_APPOINTMENT_FIELDS = (
-    "GP acute available",
-    "GP acute booked",
-    "GP routine available",
-    "GP routine booked",
-    "Online available",
-    "Online booked",
-)
-WEEK_ID_PATTERN = re.compile(r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)_[0-9]{2}")
+from front_door.appointment_weeks import FIELDS, WEEK_ID, read_columns, week_order
 
-MONTHS = ["June", "November"]
-
+DATA_DIR = Path(__file__).resolve().with_name("data")
 METRICS = [
     ("Presenting complaint", "presenting_complaint", "systemone_presenting_complaint"),
     ("Clinical urgency", "clinical_urgency", "systemone_clinical_urgency"),
@@ -43,17 +32,34 @@ METRICS = [
 ]
 
 
-@st.cache_data(show_spinner=False)
-def load_csv(path: str) -> pd.DataFrame:
-    return pd.read_csv(path)
+def dashboard_sources(root, data_dir):
+    sources = {week: path for week, path in (
+        ("jun_26", data_dir / "jun_classification_results.csv"),
+        ("nov_26", data_dir / "nov_classification_results.csv"),
+    ) if path.is_file()}
+    for folder in root.glob("*"):
+        week = folder.name
+        if folder.is_dir() and WEEK_ID.fullmatch(week):
+            candidates = [folder / "csv" / f"{week}_inkling_classifications.csv",
+                          folder / "csv" / f"{week}.csv"]
+            sources[week] = next((p for p in candidates if p.is_file()), None)
+    return dict(sorted(sources.items(), key=lambda item: week_order(item[0])))
+
+
+def month_label(week):
+    year, month = week_order(week)
+    return f"{month_name[month]} {2000 + year}"
 
 
 @st.cache_data(show_spinner=False)
-def load_destination_table() -> pd.DataFrame:
-    df = pd.read_csv(Path(__file__).with_name("destinationtable.csv"))
-    for col in ["June LLM", "June True Apps", "June Diff", "Nov LLM", "Nov True Apps", "Nov Diff"]:
-        df[col] = df[col].astype("Int64")
-    return df
+def load_classifications(path, modified_ns):
+    columns = ["status", "confidence", "systemone_status", "systemone_urgent_today_probability"]
+    for _, llm, systemone in METRICS:
+        columns.extend([llm, systemone])
+    frame = pd.read_csv(path, usecols=lambda name: name in columns)
+    if not {"status", *(llm for _, llm, _ in METRICS)}.issubset(frame.columns):
+        return None
+    return frame
 
 
 ROTA_TYPE_MAP = {
@@ -83,66 +89,22 @@ def rota_counts(df: pd.DataFrame | None) -> dict:
     return mapped.value_counts().to_dict()
 
 
-def build_destination_table(counts, order, june_file, nov_file) -> pd.DataFrame:
-    mapping = load_mapping()
-    june_rota = rota_counts(june_file)
-    nov_rota = rota_counts(nov_file)
-    june_llm = counts["June"]["LLM"]
-    nov_llm = counts["November"]["LLM"]
-    rows = []
-    for cat in order:
-        cls = mapping.get(cat, "")
-        if not cls:
-            continue
-        j_llm = int(june_llm.get(cat, 0))
-        n_llm = int(nov_llm.get(cat, 0))
-        j_true = int(june_rota.get(cls, 0)) if june_file is not None else None
-        n_true = int(nov_rota.get(cls, 0)) if nov_file is not None else None
-        rows.append(
-            {
-                "LLM Classification": cat,
-                "True Appointment classes": cls,
-                "June LLM": j_llm,
-                "June True Apps": j_true,
-                "June Diff": abs(j_true - j_llm) if j_true is not None else None,
-                "Nov LLM": n_llm,
-                "Nov True Apps": n_true,
-                "Nov Diff": abs(n_true - n_llm) if n_true is not None else None,
-            }
-        )
-    df = pd.DataFrame(rows)
-    for col in ["June LLM", "June True Apps", "June Diff", "Nov LLM", "Nov True Apps", "Nov Diff"]:
-        df[col] = df[col].astype("Int64")
-    return df
+def metric_counts(frame, llm, systemone, compare):
+    if compare and systemone in frame:
+        labels = frame[[llm, systemone]].replace(r"^\s*$", pd.NA, regex=True).dropna()
+        return pd.DataFrame({"LLM": labels[llm].value_counts(),
+                             "System One": labels[systemone].value_counts()}).fillna(0).astype(int)
+    return frame[llm].replace(r"^\s*$", pd.NA, regex=True).value_counts().to_frame("LLM")
 
 
-def paired_counts(frame: pd.DataFrame, llm_col: str, sys_col: str) -> pd.DataFrame:
-    """Count paired LLM/System One labels, ignoring blank/unpaired rows."""
-    cols = [llm_col, sys_col]
-    paired = frame[cols].replace(r"^\s*$", pd.NA, regex=True).dropna()
-    counts = paired.apply(lambda col: col.value_counts()).fillna(0).astype(int)
-    counts.columns = ["LLM", "System One"]
-    return counts
-
-
-def metric_order(counts_by_month: dict[str, pd.DataFrame], show_systemone: bool) -> list[str]:
-    totals = pd.concat(counts_by_month.values()).groupby(level=0).sum()
-    cols = ["LLM", "System One"] if show_systemone else ["LLM"]
-    return totals.sort_values(cols, ascending=False).index.tolist()
-
-
-def metric_chart(order: list[str], counts_by_month: dict[str, pd.DataFrame], show_systemone: bool):
-    cols = ["LLM", "System One"] if show_systemone else ["LLM"]
+def metric_chart(order, counts_by_month):
     series = []
-    for month in MONTHS:
-        counts = counts_by_month.get(month)
-        for col in cols:
-            values = (
-                counts[col].reindex(order, fill_value=0).tolist()
-                if counts is not None and col in counts
-                else [0] * len(order)
-            )
-            series.append({"name": f"{month} — {col}", "type": "bar", "data": values})
+    for month, counts in counts_by_month.items():
+        for col in counts:
+            values = counts[col].reindex(order, fill_value=0)
+            label = month if col == "LLM" else f"{month} — {col}"
+            series.append({"name": label, "type": "bar",
+                           "data": [None if pd.isna(v) else int(v) for v in values]})
     return {
         "tooltip": {"trigger": "axis", "axisPointer": {"type": "shadow"}},
         "legend": {"top": 0, "left": "center", "type": "scroll"},
@@ -155,12 +117,6 @@ def metric_chart(order: list[str], counts_by_month: dict[str, pd.DataFrame], sho
 
 def chart_height(n_categories: int) -> int:
     return 60 + 22 * n_categories
-
-
-def highlight_negative(val):
-    if isinstance(val, (int, float)) and pd.notna(val) and val < 0:
-        return "background-color: orange"
-    return ""
 
 
 TRANSCRIPTS_DIR = Path(__file__).with_name("transcripts")
@@ -222,75 +178,246 @@ class ReviewHeaderError(ValueError):
     pass
 
 
-class TrueAppointmentLayoutError(ValueError):
-    pass
+def appointment_columns():
+    sheet = review_spreadsheet().worksheet("true_appointments")
+    offset, columns = read_columns(sheet.get_all_values())
+    return sheet, offset, columns
 
 
-def true_appointment_values(week_id: str | None = None, counts: list[int] | None = None):
-    with TRUE_APPOINTMENTS_CSV.open(encoding="utf-8-sig", newline="") as source:
-        header, *metrics = csv.reader(source)
+@st.cache_data(ttl=60, show_spinner=False)
+def dashboard_appointment_counts():
+    try:
+        return appointment_columns()[2], "True Appointments worksheet"
+    except Exception:
+        snapshot = DATA_DIR / "true_apppointments.csv"
+        if snapshot.is_file():
+            with snapshot.open(encoding="utf-8-sig", newline="") as source:
+                return read_columns(list(csv.reader(source)))[1], "local True Appointments snapshot (worksheet unavailable)"
+        return {}, "True Appointments unavailable"
 
-    labels = [row[0] for row in metrics]
+
+def save_appointments(week, counts, previous):
     with review_write_lock():
-        book = review_spreadsheet()
-        try:
-            sheet = book.worksheet("True_appointments")
-        except gspread.WorksheetNotFound:
-            sheet = book.add_worksheet(title="True_appointments", rows=100, cols=26)
+        sheet, offset, columns = appointment_columns()
+        if columns.get(week) != previous:
+            raise ValueError("This week changed in the sheet. Reload it before saving.")
+        weeks = list(columns)
+        column = offset + (weeks.index(week) if week in columns else len(weeks)) + 1
+        if column > sheet.col_count:
+            sheet.add_cols(column - sheet.col_count)
+        sheet.update(gspread.utils.rowcol_to_a1(1, column), [[week], *[[n] for n in counts]])
+        dashboard_appointment_counts.clear()
 
-        rows = sheet.get_all_values()
-        if not rows:
-            sheet.update("A1", [header, *[[label, *map(int, values)] for label, *values in metrics]])
-            rows = [header, *metrics]
-        elif len(rows) != len(labels) + 1 or [row[0] for row in rows[1:]] != labels:
-            raise TrueAppointmentLayoutError("The True_appointments worksheet must use the same metric rows as the seed CSV.")
 
-        if week_id is not None and counts is not None:
-            header = rows[0]
-            column = header.index(week_id) + 1 if week_id in header else len(header) + 1
-            if column > sheet.col_count:
-                sheet.resize(cols=column)
-            values = [week_id, *map(str, counts)]
-            sheet.update(gspread.utils.rowcol_to_a1(1, column), [[week_id], *[[count] for count in counts]])
-            if column > len(header):
-                for row, value in zip(rows, values):
-                    row.append(value)
-            else:
-                for row, value in zip(rows, values):
-                    row[column - 1] = value
-    return rows
+def submit_appointment_form(week, previous, keys):
+    counts = [st.session_state[key] for key in keys]
+    if None in counts:
+        st.session_state["appointment_error"] = "Fill in all six counts."
+        return
+    try:
+        save_appointments(week, counts, previous)
+    except Exception as exc:
+        st.session_state["appointment_error"] = str(exc) if isinstance(exc, ValueError) else sheet_error(exc)
+        return
+    st.session_state["appointment_saved"] = week
 
 
 def render_true_appointments():
-    with st.form("true_appointments"):
-        week_id = st.text_input(
-            "Week identifier",
-            placeholder="jun_26",
-            help="Use the three-letter month abbreviation, an underscore, and the two-digit year.",
-        ).strip().lower()
-        fields = [
-            st.number_input(label, min_value=0, step=1, value=None)
-            for label in TRUE_APPOINTMENT_FIELDS
-        ]
-        st.caption("Submitting an existing week identifier updates that column.")
-        submitted = st.form_submit_button("Submit")
-
-    valid = submitted and WEEK_ID_PATTERN.fullmatch(week_id) and None not in fields
-    if submitted and not valid:
-        st.error("Enter a week identifier like jun_26 and fill in all six counts.")
-
     try:
-        rows = true_appointment_values(week_id, fields) if valid else true_appointment_values()
-    except TrueAppointmentLayoutError as exc:
-        st.error(str(exc))
-        return
+        _, _, columns = appointment_columns()
     except Exception as exc:
-        st.error(sheet_error(exc))
+        st.error(str(exc) if isinstance(exc, ValueError) else sheet_error(exc))
         return
+    if error := st.session_state.pop("appointment_error", None):
+        st.error(error)
+    if saved := st.session_state.pop("appointment_saved", None):
+        st.success(f"Saved {saved} to true_appointments.")
+        st.session_state["appointment_selection"] = saved
 
-    if valid:
-        st.success(f"Saved {week_id} to True_appointments.")
-    st.dataframe(pd.DataFrame(rows[1:], columns=["Metric", *rows[0][1:]]), hide_index=True)
+    new = "Create a week"
+    choice = st.selectbox("Appointment week", [*sorted(columns, key=week_order), new],
+                          key="appointment_selection")
+    week = choice
+    if choice == new:
+        week = st.text_input("New week identifier", placeholder="jan_27").strip().lower()
+        if not WEEK_ID.fullmatch(week):
+            st.caption("Enter a three-letter month and two-digit year, for example jan_27.")
+            return
+        if week in columns:
+            st.info("Select this existing week above to edit its counts.")
+            return
+
+    original = columns.get(week)
+    values = original or [None] * len(FIELDS)
+    upload = st.file_uploader("Import counts for this week (optional CSV)", type="csv", key=f"csv_{week}",
+                              help="Use month headers such as jun_26 followed by the six count rows.")
+    if upload:
+        try:
+            _, imported = read_columns(list(csv.reader(StringIO(upload.getvalue().decode("utf-8-sig")))))
+            values = imported[week]
+        except (ValueError, KeyError) as exc:
+            st.error(f"CSV must include {week} in the appointment sheet layout. {exc}")
+            return
+
+    # Include the source snapshot so external edits and replacement uploads refresh the form.
+    form_key = f"appointments_{week}_{original}_{values}"
+    keys = [f"{form_key}_{field}" for field in FIELDS]
+    with st.form(form_key):
+        for field, value, key in zip(FIELDS, values, keys):
+            st.number_input(field, min_value=0, step=1, value=value, key=key)
+        st.form_submit_button("Save week", on_click=submit_appointment_form,
+                              args=(week, original, keys))
+
+
+def render_december_llm(folder):
+    from front_door import december_llm
+
+    processing = december_llm.running(folder)
+
+    @st.fragment(run_every="2s" if processing else None)
+    def show_llm():
+        if december_llm.running(folder) != processing:
+            st.rerun()
+        files = december_llm.inputs(folder)
+        states = december_llm.snapshot(folder)
+        st.markdown("#### 3. Classify December transcripts with Inkling")
+        rows = []
+        for file in files:
+            state = states.get(file.name, "Waiting")
+            if not processing and state in ("Queued", "Processing"):
+                state = "Interrupted"
+            steps = 1 if state == "Processing" else 0 if state in ("Waiting", "Queued", "Interrupted") else 2
+            rows.append({"Transcript": file.name, "Status": state, "Steps": steps})
+        finished = sum(row["Steps"] == 2 for row in rows)
+        st.progress(finished / len(rows) if rows else 0.0,
+                    text=f"{finished} of {len(rows)} transcripts processed")
+        if rows:
+            st.dataframe(rows, hide_index=True, alt="Inkling progress for each December transcript",
+                         column_config={"Steps": st.column_config.ProgressColumn(
+                             "Progress", min_value=0, max_value=2, format="%d / 2")})
+        if st.button("Process December transcripts with Inkling", disabled=processing or not files):
+            december_llm.start(folder)
+            st.rerun()
+        if not processing and (folder / "csv" / december_llm.CSV_NAME).is_file():
+            st.caption(f"Classification CSV · {folder / 'csv' / december_llm.CSV_NAME}")
+        if not processing and any(row["Status"] not in december_llm.FINISHED | {"Waiting"} for row in rows):
+            st.warning("Some transcripts need another attempt. Check the local Inkling server and run the stage again.")
+
+    show_llm()
+
+
+def render_pipeline():
+    from front_door import local_pipeline
+
+    loopback = ("localhost", "127.0.0.1", "::1")
+    local = (st.get_option("server.address") in loopback
+             or (urlsplit(st.context.url or "").hostname in loopback and st.context.ip_address is None))
+    root = DATA_DIR.parent.parent / "front-door-data"
+    title = st.text_input("Week title", placeholder="jan_27",
+                          help="Use a three-letter month and two-digit year.", key="pipeline_title")
+    week = title.strip().lower()
+    folder = local_pipeline.batch_folder(root, week) if WEEK_ID.fullmatch(week) else None
+    if title and folder is None:
+        st.error("Enter a week title such as jan_27.")
+    if not local:
+        st.info("Open the dashboard on the practice computer at localhost to create folders and process recordings.")
+    opened = st.session_state.get("pipeline_open_week")
+    source = None
+    if folder:
+        default_source = folder / "audio"
+        if local and not default_source.exists() and (folder / "recordings").is_dir():
+            default_source = folder / "recordings"
+        with st.form(f"pipeline_setup_{week}"):
+            source_text = st.text_input("Recordings folder for this week", value=str(default_source),
+                                        help="Use the proposed audio folder or enter a folder containing the original recordings.")
+            st.caption(f"Week folder · {folder}")
+            create = st.form_submit_button("Create or open week folders", disabled=not local)
+        if create:
+            try:
+                source = Path(source_text.strip()).expanduser()
+                if not source_text.strip() or (source != folder / "audio" and not source.is_dir()):
+                    raise ValueError("Enter an existing recordings folder or use the proposed audio folder.")
+                local_pipeline.create_week(root, week)
+                opened = (week, str(source))
+                st.session_state["pipeline_open_week"] = opened
+            except (OSError, ValueError) as exc:
+                opened = None
+                st.session_state.pop("pipeline_open_week", None)
+                st.error(str(exc))
+    active = bool(local and folder and opened and opened[0] == week)
+    state = "Waiting for week setup"
+    selected = []
+    cleanup_needed = False
+    preview = []
+    try:
+        if active:
+            source = Path(opened[1])
+            state = local_pipeline.status(folder)
+            st.caption("Week folders · audio/ · normalized_audio/ · transcriptions/ · csv/")
+            if state not in ("Running", "Complete"):
+                files = local_pipeline.eligible_recordings(source) if source.is_dir() else []
+                audio = folder / "audio"
+                small = sum(p.stat().st_size < local_pipeline.MIN_AUDIO_BYTES
+                            for p in local_pipeline.recordings_in(audio))
+                cleanup_needed = small > 0
+                st.caption(f"{len(files)} eligible recordings. Starting the pipeline deletes {small} "
+                           "recordings smaller than 70,000 bytes from this week’s audio folder.")
+                if files:
+                    count = st.number_input("Number of recordings", min_value=1, max_value=len(files),
+                                            value=len(files), help="Takes the first files in filename order.")
+                    selected = files[:count]
+                    preview = [dict(name=p.name, prepare="Waiting", transcribe="Waiting") for p in selected]
+                else:
+                    st.info(f"Add recordings to {source}, then refresh the file count.")
+                    st.button("Refresh file count")
+        if st.button("Start pipeline", type="primary", disabled=not (selected or cleanup_needed)):
+            message = local_pipeline.start(folder, source, selected)
+            if message:
+                st.session_state["audio_cleanup_message"] = message
+            st.rerun()
+
+        if message := st.session_state.pop("audio_cleanup_message", None):
+            st.success(message)
+
+        @st.fragment(run_every="2s" if state == "Running" else None)
+        def show_progress():
+            current = local_pipeline.status(folder) if active else state
+            if current != state:
+                st.rerun()
+            rows = (local_pipeline.read_progress(folder) if active else []) or preview
+            st.write(f"Status · {current}")
+            for stage, heading, milestones in (
+                ("prepare", "1. Preprocess audio", {"Decoded": 1, "Normalized": 2, "Done": 3}),
+                ("transcribe", "2. Transcribe audio", {"Saving": 99, "Done": 100}),
+            ):
+                st.markdown(f"#### {heading}")
+                finished = sum(row[stage] in ("Done", "Failed", "Skipped") for row in rows)
+                st.progress(finished / len(rows) if rows else float(current == "Complete"),
+                            text=f"{finished} of {len(rows)} recordings processed" if rows else current)
+                if rows:
+                    table = []
+                    for row in rows:
+                        value = row[stage]
+                        table.append({
+                            "Recording": row["name"],
+                            "Status": "Transcribing" if isinstance(value, int) else value,
+                            "Progress": value if isinstance(value, int) else milestones.get(value, 0),
+                        })
+                    limit = milestones["Done"]
+                    st.dataframe(table, hide_index=True, alt=f"{heading} progress for each recording",
+                                 column_config={"Progress": st.column_config.ProgressColumn(
+                                     "Progress", min_value=0, max_value=limit,
+                                     format="%d%%" if stage == "transcribe" else f"%d / {limit}")})
+            if current == "Stopped or failed":
+                st.error(f"Run stopped. See {folder / 'pipeline.log'} for details before retrying.")
+            if current == "Complete":
+                st.caption(f"Results CSV · {local_pipeline.output_csv(folder)}")
+
+        show_progress()
+        if local and week == "dec_26":
+            render_december_llm(folder)
+    except (OSError, ValueError) as exc:
+        st.error(str(exc))
 
 
 def save_review_to_sheet(rec: dict):
@@ -659,130 +786,161 @@ def render_confusion_matrix(out: pd.DataFrame, field: str, field_label: str):
     )
 
 
-def render_dashboard(show_systemone: bool, june: pd.DataFrame, nov: pd.DataFrame, uploaded: dict):
-    # --- Classifier comparisons ---
-    metric_data = {}
-    for title, llm_col, sys_col in METRICS:
-        counts = {m: paired_counts(f, llm_col, sys_col) for m, f in [("June", june), ("November", nov)]}
-        metric_data[title] = counts, metric_order(counts, show_systemone)
+def render_dashboard(show_systemone):
+    sources = dashboard_sources(DATA_DIR.parent.parent / "front-door-data", DATA_DIR)
+    st.markdown("**Each month represents one sampled week.** Call counts and appointment figures cover that week only.")
+    weeks = st.multiselect("Months to compare", options=list(sources), default=list(sources),
+                           format_func=month_label, key="dashboard_months")
+    if not weeks:
+        st.info("Select one or more months to see their results." if sources else "No sampled months found.")
+        return
 
-    for title, (counts, order) in metric_data.items():
+    months = {}
+    actuals = {}
+    for week in sorted(weeks, key=week_order):
+        name = month_label(week)
+        path = sources[week]
+        try:
+            frame = load_classifications(path, path.stat().st_mtime_ns) if path else None
+        except (OSError, ValueError) as exc:
+            st.warning(f"Could not load {name} classifications: {exc}")
+            continue
+        if frame is None or frame.empty:
+            st.info(f"{name} has no classification results yet.")
+            continue
+        months[name] = frame
+        upload = st.sidebar.file_uploader(f"{name} appointment rota", type="csv", key=f"upload_{week}")
+        if upload:
+            try:
+                rota = pd.read_csv(upload, usecols=["Rota type"])
+                actuals[name] = rota_counts(rota)
+            except ValueError:
+                st.sidebar.error(f"The {name} rota needs a Rota type column.")
+        elif week in ("jun_26", "nov_26"):
+            filename = "true_apps_june_26.csv" if week == "jun_26" else "true_apps_nov_26.csv"
+            if (DATA_DIR / filename).is_file():
+                actuals[name] = rota_counts(pd.read_csv(DATA_DIR / filename, usecols=["Rota type"]))
+    if not months:
+        return
+    with st.container(horizontal=True):
+        for name, frame in months.items():
+            st.metric(f"{name} calls", f"{len(frame):,}", help=f"{frame.status.eq('ok').sum():,} classified OK")
+    st.caption("Classified OK · " + " · ".join(f"{name}: {f.status.eq('ok').sum():,}" for name, f in months.items()))
+
+    for title, llm, systemone in METRICS:
+        counts = {m: metric_counts(f, llm, systemone, show_systemone) for m, f in months.items()}
+        totals = pd.concat(counts.values()).groupby(level=0).sum()
+        order = totals.sort_values("LLM", ascending=False).index.tolist()
         with st.container(border=True):
             st.subheader(title)
-            st.caption(
-                "Paired LLM / System One labels, counted per call."
-                if show_systemone
-                else "LLM labels, counted per call."
-            )
-            st.echarts_chart(
-                metric_chart(order, counts, show_systemone),
-                height=chart_height(len(order)),
-                alt=f"{title}: calls per category, June vs November, LLM"
-                + (" vs System One" if show_systemone else ""),
-            )
+            st.caption("Paired labels where System One is available. Other months show LLM labels."
+                       if show_systemone else "LLM labels, counted per call.")
+            st.echarts_chart(metric_chart(order, counts), height=chart_height(len(order)),
+                             alt=f"{title} for {', '.join(months)}")
             if title == "Presenting complaint":
-                with st.expander("LLM data — June vs November", icon=":material/data_table:"):
-                    df = pd.DataFrame(
-                        {
-                            "Category": order,
-                            "June LLM": counts["June"]["LLM"].reindex(order, fill_value=0).tolist(),
-                            "November LLM": counts["November"]["LLM"].reindex(order, fill_value=0).tolist(),
-                        }
-                    )
-                    st.dataframe(df, alt=f"{title} LLM data, June vs November")
+                with st.expander("LLM counts by month"):
+                    st.dataframe(pd.DataFrame({m: c.LLM.reindex(order, fill_value=0) for m, c in counts.items()}),
+                                 alt="Presenting complaint counts by selected month")
+    with st.container(border=True):
+        st.subheader("Demand / Actual Appointment Analysis")
+        mapping = load_mapping()
+        tables = {}
+        for name, frame in months.items():
+            demand = frame["appropriate_destination"].map(mapping).replace("", pd.NA).value_counts()
+            tables[name] = demand.to_frame("Demand")
+        classes = sorted({v for v in mapping.values() if v})
+        for name, table in tables.items():
+            tables[name] = table.reindex(classes, fill_value=0)
+            if name in actuals:
+                tables[name]["Actual appointments"] = [actuals[name].get(c, 0) for c in classes]
+        if classes:
+            booked, source_label = dashboard_appointment_counts()
+            st.caption(f"Demand is grouped by the call’s clinical urgency and suggested appointment class. "
+                       f"Actuals use GP routine and GP acute appointments used from the {source_label}. "
+                       "Other appointment classes have no recorded urgency breakdown.")
+            for urgency, field in (("routine", "GP routine used"), ("urgent same day", "GP acute used")):
+                by_month = {}
+                for week in weeks:
+                    name = month_label(week)
+                    if name not in months:
+                        continue
+                    frame = months[name]
+                    destinations = frame.loc[frame["clinical_urgency"].eq(urgency), "appropriate_destination"]
+                    demand = destinations.map(mapping).value_counts().reindex(classes, fill_value=0)
+                    table = demand.to_frame("Demand")
+                    if week in booked and booked[week][FIELDS.index(field)] is not None:
+                        table["Actual"] = pd.Series(
+                            {"GP": booked[week][FIELDS.index(field)]}, dtype="Int64"
+                        )
+                    by_month[name] = table
+                title = urgency.capitalize()
+                st.markdown(f"#### {title}")
+                chart = metric_chart(classes, by_month)
+                chart["xAxis"]["name"] = "Calls / appointments"
+                st.echarts_chart(chart, height=max(260, 55 * len(classes)), key=f"demand_{urgency}",
+                                 alt=f"{title} demand by appointment class and recorded GP appointments used")
+            st.markdown("#### All urgencies combined")
+            for table in tables.values():
+                if "Actual appointments" not in table:
+                    table["Actual appointments"] = pd.Series(pd.NA, index=table.index, dtype="Int64")
+                table["Diff"] = table["Demand"] - table["Actual appointments"]
+            st.dataframe(pd.concat(tables, axis=1).rename_axis("Appointment class"),
+                         alt="Demand and available actual appointments for the selected months")
+        missing = [m for m in months if m not in actuals]
+        if missing:
+            st.caption("Appointment rota unavailable for " + ", ".join(missing) + ".")
 
-    with st.expander("Demand / Actual Appointment Analysis", icon=":material/data_table:"):
-        counts, order = metric_data["Appropriate destination"]
-        june_file = uploaded.get("June 2026")
-        nov_file = uploaded.get("November 2026")
-        if june_file is not None or nov_file is not None:
-            df = build_destination_table(counts, order, june_file, nov_file)
-        else:
-            df = load_destination_table()
-        appointment_table = df.rename(columns={
-            "June LLM": "June Demand",
-            "June True Apps": "June Actual Appointments",
-            "Nov LLM": "Nov Demand",
-            "Nov True Apps": "Nov Actual Appointments",
-        })
-        st.dataframe(appointment_table.style.map(highlight_negative), alt="Appropriate destination data, June vs November")
-        chart_df = df.dropna(subset=["June True Apps", "June LLM"])
-        if not chart_df.empty:
-            st.echarts_chart(
-                {
-                    "tooltip": {"trigger": "axis", "axisPointer": {"type": "shadow"}},
-                    "legend": {"top": 0, "left": "center", "type": "scroll"},
-                    "grid": {"left": "18%", "right": "6%", "top": 56, "bottom": 40},
-                    "xAxis": {"type": "value", "name": "Calls", "nameLocation": "middle", "nameGap": 30},
-                    "yAxis": {"type": "category", "inverse": True, "data": chart_df["LLM Classification"].tolist()},
-                    "series": [
-                        {"name": "June LLM", "type": "bar", "data": chart_df["June LLM"].tolist()},
-                        {"name": "June True Apps", "type": "bar", "data": chart_df["June True Apps"].tolist()},
-                        {"name": "Nov LLM", "type": "bar", "data": chart_df["Nov LLM"].tolist()},
-                        {"name": "Nov True Apps", "type": "bar", "data": chart_df["Nov True Apps"].tolist()},
-                    ],
-                },
-                height=50 + 40 * len(chart_df),
-                alt="Appropriate destination: June/November LLM vs True Appointments per category",
-            )
-
-    # --- Confidence ---
     with st.expander("Confidence", icon=":material/monitoring:"):
         bands = [f"{i / 10:.1f}–{(i + 1) / 10:.1f}" for i in range(10)]
-
-        paired = june.loc[
-            june["status"].eq("ok") & june["systemone_status"].eq("ok"),
-            ["presenting_complaint", "confidence", "systemone_urgent_today_probability"],
-        ].copy()
-        for col in ["confidence", "systemone_urgent_today_probability"]:
-            paired[col] = pd.to_numeric(paired[col], errors="coerce")
-        paired = paired.loc[
-            paired["presenting_complaint"].notna()
-            & paired["confidence"].between(0, 1)
-            & paired["systemone_urgent_today_probability"].between(0, 1)
-        ]
-
-        if paired.empty:
-            st.warning("No calls have OK status from both classifiers; heatmap skipped.")
-        else:
-            st.markdown("**Share of calls within complaint (June, both classifiers OK)**")
+        panels = [("confidence", "LLM confidence", "Confidence")]
+        if show_systemone:
+            panels.append(("systemone_urgent_today_probability", "System One probability of urgency today", "Urgency probability"))
+        for score_col, title, xlabel in panels:
+            samples = {}
+            for name, frame in months.items():
+                status_col = "status" if score_col == "confidence" else "systemone_status"
+                if score_col in frame and status_col in frame:
+                    subset = frame.loc[frame[status_col].eq("ok"), ["presenting_complaint", score_col]].dropna().copy()
+                    subset[score_col] = pd.to_numeric(subset[score_col], errors="coerce")
+                    subset = subset.loc[subset[score_col].between(0, 1)]
+                    if not subset.empty:
+                        samples[name] = subset
+            if not samples:
+                st.caption(f"No valid {title.lower()} scores for the selected months.")
+                continue
+            paired = pd.concat(samples.values())
+            st.caption(f"{title} · {', '.join(samples)} · share of calls within each complaint")
             complaint_order = paired["presenting_complaint"].value_counts().index.tolist()
-            panels = [("confidence", "LLM confidence", "Confidence")]
-            if show_systemone:
-                panels.append(("systemone_urgent_today_probability", "System One probability of urgency today", "Urgency probability"))
-            cols = st.columns(len(panels))
-            for col, (score_col, title, xlabel) in zip(cols, panels):
-                with col:
-                    band_edges = [i / 10 for i in range(11)]
-                    heat = pd.cut(paired[score_col], bins=band_edges, labels=bands, include_lowest=True)
-                    heat_counts = pd.crosstab(paired["presenting_complaint"], heat, normalize="index") * 100
-                    heat_counts = heat_counts.reindex(index=complaint_order, columns=bands, fill_value=0)
-                    data = [
-                        [band, c, round(heat_counts.loc[c, band], 1)]
-                        for c in complaint_order
-                        for band in bands
-                    ]
-                    height = 50 + 18 * len(complaint_order)
-                    st.echarts_chart(
+            band_edges = [i / 10 for i in range(11)]
+            heat = pd.cut(paired[score_col], bins=band_edges, labels=bands, include_lowest=True)
+            heat_counts = pd.crosstab(paired["presenting_complaint"], heat, normalize="index") * 100
+            heat_counts = heat_counts.reindex(index=complaint_order, columns=bands, fill_value=0)
+            data = [
+                [band, c, round(heat_counts.loc[c, band], 1)]
+                for c in complaint_order
+                for band in bands
+            ]
+            height = 50 + 18 * len(complaint_order)
+            st.echarts_chart(
+                {
+                    "tooltip": {"position": "top", "formatter": "{@[1]} ({@[0]}): {@[2]}%"},
+                    "grid": {"left": "28%", "right": "4%", "top": 40, "bottom": 70},
+                    "xAxis": {"type": "category", "data": bands, "name": xlabel, "nameLocation": "middle", "nameGap": 30, "axisLabel": {"rotate": 45}},
+                    "yAxis": {"type": "category", "data": complaint_order, "inverse": True},
+                    "visualMap": {"min": 0, "max": 100, "orient": "horizontal", "left": "center", "bottom": 0, "text": ["100%", "0%"], "textStyle": {"fontSize": 11}},
+                    "series": [
                         {
-                            "tooltip": {"position": "top", "formatter": "{@[1]} ({@[0]}): {@[2]}%"},
-                            "grid": {"left": "28%", "right": "4%", "top": 40, "bottom": 70},
-                            "xAxis": {"type": "category", "data": bands, "name": xlabel, "nameLocation": "middle", "nameGap": 30, "axisLabel": {"rotate": 45}},
-                            "yAxis": {"type": "category", "data": complaint_order, "inverse": True},
-                            "visualMap": {"min": 0, "max": 100, "orient": "horizontal", "left": "center", "bottom": 0, "text": ["100%", "0%"], "textStyle": {"fontSize": 11}},
-                            "series": [
-                                {
-                                    "type": "heatmap",
-                                    "data": data,
-                                    "label": {"show": False},
-                                    "emphasis": {"itemStyle": {"shadowBlur": 8, "shadowColor": "rgba(0,0,0,0.3)"}},
-                                }
-                            ],
-                            "title": {"text": title, "left": "center", "textStyle": {"fontSize": 16}},
-                        },
-                        height=height,
-                        alt=f"Heatmap: share of {title.lower()} within each presenting complaint, June OK calls",
-                    )
+                            "type": "heatmap",
+                            "data": data,
+                            "label": {"show": False},
+                            "emphasis": {"itemStyle": {"shadowBlur": 8, "shadowColor": "rgba(0,0,0,0.3)"}},
+                        }
+                    ],
+                    "title": {"text": title, "left": "center", "textStyle": {"fontSize": 16}},
+                },
+                height=height,
+                alt=f"Heatmap: share of {title.lower()} within each presenting complaint, selected months",
+            )
 
 
 def render_method():
@@ -850,21 +1008,6 @@ def main():
         st.image('images/frontdoorlogo.png')
         show_systemone = st.toggle("Show System One data", value=False)
         st.divider()
-        st.subheader("Appointment data")
-        st.caption(
-            "Upload the real surgery appointment data for June 2026 and November 2026. "
-            "Preview only — analysis will be added later."
-        )
-        uploaded = {}
-        for label in ["June 2026", "November 2026"]:
-            file = st.file_uploader(label, type=["csv"], key=f"upload_{label}")
-            if file is not None:
-                df = pd.read_csv(file)
-                uploaded[label] = df
-                st.metric("Rows", f"{len(df):,}")
-                st.dataframe(df, width="stretch", alt=f"{label} surgery appointment data")
-
-        st.divider()
         reset_requested = st.button("Reset human review", icon=":material/delete:")
 
     if reset_requested:
@@ -872,25 +1015,21 @@ def main():
     if st.session_state.pop("review_reset_complete", False):
         st.toast("All human reviews deleted.")
 
-    june = load_csv(str(JUNE_CSV))
-    nov = load_csv(str(NOV_CSV))
-
-    with st.container(border=True):
-        c1, c2, c3, c4 = st.columns(4)
-        c1.metric("June calls", f"{len(june):,}")
-        c2.metric("November calls", f"{len(nov):,}")
-        c3.metric("June classified OK", f"{(june['status'] == 'ok').sum():,}")
-        c4.metric("November classified OK", f"{(nov['status'] == 'ok').sum():,}")
-
-    tab_dashboard, tab_review, tab_appointments, tab_method = st.tabs(
-        ["Dashboard", "Human Review", "True Appointments", "Method"], on_change="rerun"
+    tab_dashboard, tab_review, tab_appointments, tab_pipeline, tab_method = st.tabs(
+        ["Dashboard", "Human Review", "True Appointments", "Pipeline", "Method"], on_change="rerun"
     )
 
+    with tab_pipeline:
+        if tab_pipeline.open:
+            render_pipeline()
+
     with tab_dashboard:
-        render_dashboard(show_systemone, june, nov, uploaded)
+        if tab_dashboard.open:
+            render_dashboard(show_systemone)
 
     with tab_review:
-        render_human_review()
+        if tab_review.open:
+            render_human_review()
 
     with tab_appointments:
         if tab_appointments.open:
