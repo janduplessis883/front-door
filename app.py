@@ -756,6 +756,7 @@ def main():
     st.set_page_config(page_title="Front-Door Demand Analysis", page_icon=":material/local_hospital:", layout="wide")
 
     st.title(":material/local_hospital: Front-Door Demand Analysis ")
+    st.logo('images/latent.png', size='large')
     st.caption(
         "**Front-Door Surgery Demand Analysis** analyses recorded GP surgery telephone calls to help practices predict incoming demand and identify opportunities to signpost patients."
         " Transcription and model inference run on the practice computer. Recordings, transcripts and call-level results stay on that computer or a locally attached drive."
@@ -808,6 +809,7 @@ def main():
 
     with tab_method:
         render_method()
+        st.image("images/latent.png", width=300)
 
 
 if __name__ == "__main__":

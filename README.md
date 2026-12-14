@@ -9,10 +9,9 @@
 
 ## How the analysis works
 
-1. Prepare the audio files using the [pre-processing notebook](notebooks/pre-process.ipynb).
-2. Transcribe the recordings locally with Whisper using the [transcription notebook](notebooks/transcribe.ipynb). Each recording produces a text transcript for classification.
-3. Analyse the transcripts with the [local LLM classifier](src/front_door/classify_llm.py) or the [JEV (BioJev System One) classifier](src/front_door/classify_systemone.py). Both label the reason for contact, urgency, suggested destination, sentiment and caller intent.
-4. Review the CSV results in a spreadsheet or dataframe. Each batch also produces JSONL for more detailed inspection. Use aggregated counts for service planning and review a sample of transcripts to check how accurately the labels reflect the calls.
+1. Prepare recordings and transcribe them locally with the [audio pipeline](src/front_door/transcribe.py). Each recording produces a text transcript for classification.
+2. Analyse the transcripts with the [local LLM classifier](src/front_door/classify_llm.py) or the [JEV (BioJev System One) classifier](src/front_door/classify_systemone.py). Both label the reason for contact, urgency, suggested destination, sentiment and caller intent.
+3. Review the CSV results in a spreadsheet or dataframe. Each batch also produces JSONL for more detailed inspection. Use aggregated counts for service planning and review a sample of transcripts to check how accurately the labels reflect the calls.
 
 The current workflow produces retrospective classifications. Demand forecasting and evaluation of signposting opportunities are downstream analysis goals. A suggested destination is a model judgement for audit and needs staff review before it can inform practice policy.
 
@@ -28,6 +27,31 @@ Use `other` when the caller gives a clear reason outside the list and `unknown` 
 
 The project uses Python 3.12 and `uv`. From the repository root, run `uv sync` to install the declared notebook dependencies and `uv run jupyter notebook` to open the notebooks. Set input and output paths to your local data folders before running any cells.
 
-The audio notebooks also import `librosa`, `soundfile`, `numpy` and OpenAI Whisper. The classifiers require `httpx` and `pydantic`, and the LLM classifier uses the `openai` Python client to reach a model served on the same machine. See the [System One setup notes](src/front_door/README_systemone.md) for local model configuration.
+### Run the audio pipeline
+
+The pipeline combines the pre-processing and transcription notebooks into one command. You can run it directly from the terminal.
+
+Install FFmpeg (on macOS, `brew install ffmpeg`), then run the following from the repository root with your recordings folder and a fresh batch output folder.
+
+```sh
+uv run --with openai-whisper python src/front_door/transcribe.py ../front-door-data/nov ../front-door-data/nov-output
+```
+
+The pipeline reads MP3, WAV, M4A, FLAC and OGG files directly inside the input folder. It saves 16 kHz mono PCM WAVs in `wav/` after removing DC offset, trimming silence and normalising peaks. Whisper defaults to English and the `turbo` model. Use `--language` or `--model` to change either. The first run downloads the model if needed.
+
+For a recording named `call-001.mp3`, the example command writes the following files under `nov-output/`.
+
+| File | Contents |
+|---|---|
+| `wav/call-001.wav` | Prepared audio used by Whisper |
+| `transcripts/call-001.txt` | Plain-text transcript for classification |
+| `transcripts/call-001.json` | Full Whisper result, including timestamped segments |
+| `transcripts/transcriptions.csv` | Batch summary with one row per recording |
+
+If a recording fails, the pipeline writes the error to the CSV’s `status` column and continues with the next recording. The command exits with a nonzero status if any recording failed. This behaviour was verified with the cached `turbo` model using synthetic audio and a deliberately invalid recording.
+
+### Run the classifiers
+
+The classifiers require `httpx` and `pydantic`, and the LLM classifier uses the `openai` Python client to reach a model served on the same machine. See the [System One setup notes](src/front_door/README_systemone.md) for local model configuration.
 
 Keep patient data outside the Git working tree, including transcript filenames, CSV exports and saved notebook outputs that may contain identifying details.
