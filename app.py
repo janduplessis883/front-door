@@ -269,6 +269,89 @@ def render_true_appointments():
                               args=(week, original, keys))
 
 
+TRIAGE_TITLE = "Accurex Patient Triage"
+TRIAGE_TEAMS = ("GP", "Pharmacist", "Nurse", "Admin")
+TRIAGE_HEADER = ["Week", *TRIAGE_TEAMS]
+
+
+def triage_records():
+    book = review_spreadsheet()
+    try:
+        sheet = book.worksheet(TRIAGE_TITLE)
+    except gspread.WorksheetNotFound:
+        sheet = book.add_worksheet(title=TRIAGE_TITLE, rows=100, cols=len(TRIAGE_HEADER))
+    rows = sheet.get_all_values()
+    if not rows:
+        sheet.update("A1:E1", [TRIAGE_HEADER])
+        rows = [TRIAGE_HEADER]
+    if rows[0] != TRIAGE_HEADER:
+        raise ValueError("Expected worksheet columns Week, GP, Pharmacist, Nurse and Admin.")
+    records = {}
+    for number, row in enumerate(rows[1:], start=2):
+        if not any(row):
+            continue
+        week = row[0].strip().lower()
+        if not WEEK_ID.fullmatch(week) or week in records or len(row) > len(TRIAGE_HEADER):
+            raise ValueError(f"Check the week identifier and columns in worksheet row {number}.")
+        counts = []
+        for cell in (row[1:] + [""] * len(TRIAGE_TEAMS))[:len(TRIAGE_TEAMS)]:
+            if cell and not cell.isdecimal():
+                raise ValueError(f"Expected a whole-number count in worksheet row {number}.")
+            counts.append(int(cell) if cell else None)
+        records[week] = (number, counts)
+    return sheet, records
+
+
+def save_triage_counts(week, previous, keys):
+    counts = [st.session_state[key] for key in keys]
+    try:
+        if any(value is None or value < 0 for value in counts):
+            raise ValueError("Enter all four weekly counts. Use zero if a team received no requests.")
+        with review_write_lock():
+            sheet, records = triage_records()
+            current = records.get(week)
+            if (current[1] if current else None) != previous:
+                raise ValueError("This week changed in the worksheet. Review its latest counts before saving.")
+            if current:
+                sheet.update(f"B{current[0]}:E{current[0]}", [counts])
+            else:
+                sheet.append_row([week, *counts], table_range="A1:E1")
+        st.session_state["triage_saved"] = week
+    except Exception as exc:
+        st.session_state["triage_error"] = str(exc) if isinstance(exc, ValueError) else sheet_error(exc)
+
+
+def render_triage():
+    st.subheader(TRIAGE_TITLE)
+    st.caption("Enter the number of online appointment requests routed to each team during the sampled week.")
+    try:
+        with review_write_lock():
+            _, records = triage_records()
+    except Exception as exc:
+        st.error(str(exc) if isinstance(exc, ValueError) else sheet_error(exc))
+        return
+    if error := st.session_state.pop("triage_error", None):
+        st.error(error)
+    if saved := st.session_state.pop("triage_saved", None):
+        st.session_state["triage_week"] = saved
+        st.success(f"Saved the weekly triage counts for {saved}.")
+    weeks = set(records) | set(dashboard_sources(DATA_DIR.parent.parent / "front-door-data", DATA_DIR))
+    week = st.selectbox("Sampled week", sorted(weeks, key=week_order), accept_new_options=True,
+                        placeholder="Select or enter a week, for example dec_26", key="triage_week")
+    week = (week or "").strip().lower()
+    if not WEEK_ID.fullmatch(week):
+        if week:
+            st.error("Use a three-letter month and two-digit year, for example dec_26.")
+        return
+    previous = records[week][1] if week in records else None
+    form_key = f"triage_{week}_{previous}"
+    keys = [f"{form_key}_{team}" for team in TRIAGE_TEAMS]
+    with st.form(form_key):
+        for team, key, value in zip(TRIAGE_TEAMS, keys, previous or [None] * len(TRIAGE_TEAMS)):
+            st.number_input(team, min_value=0, step=1, value=value, key=key)
+        st.form_submit_button("Save weekly counts", on_click=save_triage_counts, args=(week, previous, keys))
+
+
 def render_december_llm(folder):
     from front_door import december_llm
 
@@ -1015,8 +1098,8 @@ def main():
     if st.session_state.pop("review_reset_complete", False):
         st.toast("All human reviews deleted.")
 
-    tab_dashboard, tab_review, tab_appointments, tab_pipeline, tab_method = st.tabs(
-        ["Dashboard", "Human Review", "True Appointments", "Pipeline", "Method"], on_change="rerun"
+    tab_dashboard, tab_review, tab_appointments, tab_triage, tab_pipeline, tab_method = st.tabs(
+        ["Dashboard", "Human Review", "True Appointments", TRIAGE_TITLE, "Pipeline", "Method"], on_change="rerun"
     )
 
     with tab_pipeline:
@@ -1034,6 +1117,10 @@ def main():
     with tab_appointments:
         if tab_appointments.open:
             render_true_appointments()
+
+    with tab_triage:
+        if tab_triage.open:
+            render_triage()
 
     with tab_method:
         render_method()
