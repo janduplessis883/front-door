@@ -18,7 +18,26 @@ MIN_AUDIO_BYTES = 70_000
 
 
 def eligible_recordings(source):
-    return [p for p in recordings_in(source) if p.stat().st_size >= MIN_AUDIO_BYTES]
+    return [p for p in recordings_in(source) if "O" not in p.name and p.stat().st_size >= MIN_AUDIO_BYTES]
+
+
+def delete_outgoing_and_wave_files(folder):
+    audio = folder / "audio"
+    if folder.is_symlink() or audio.is_symlink():
+        raise ValueError("Cleanup requires the week's own audio folder.")
+    with (folder / "pipeline.lock").open("ab") as lock:
+        if busy(lock) or output_csv(folder).is_file():
+            raise ValueError("This week is already running or complete.")
+        removed = 0
+        for path in audio.iterdir():
+            if "O" in path.name and path.is_file():
+                path.unlink()
+                removed += 1
+        for path in audio.iterdir():
+            if path.suffix.lower() in {".wav", ".wave"} and path.is_file():
+                path.unlink()
+                removed += 1
+        return removed, sum(path.is_file() for path in audio.iterdir())
 
 
 def clean_audio(folder):

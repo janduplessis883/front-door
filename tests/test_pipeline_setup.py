@@ -31,6 +31,38 @@ class PipelineSetupTest(unittest.TestCase):
                 self.assertFalse(next(b for b in ui.button if b.label == "Start pipeline").disabled)
                 self.assertEqual(ui.number_input[0].value, 1)
 
+                audio = week / "audio"
+                (audio / "call_I.WAV").touch()
+                (audio / "another.wave").touch()
+                (audio / "call_I.mp3").write_bytes(bytes(70_000))
+                (audio / "call_O.mp3").touch()
+                (audio / "call_O.wav").write_bytes(bytes(70_000))
+                (audio / "other_o.mp3").touch()
+                (audio / "nested_O").mkdir()
+                (audio / "nested_O/call_O.wav").touch()
+                ui.button(key="delete_o_and_wav_jan_27").click().run()
+                self.assertFalse(ui.exception)
+                self.assertEqual(ui.success[0].value,
+                                 "Files deleted: 5. Files remaining in this week’s audio folder: 2.")
+                self.assertFalse((audio / "call_O.wav").exists())
+                self.assertFalse((audio / "call_I.WAV").exists())
+                self.assertTrue((audio / "call_I.mp3").exists())
+                self.assertTrue((audio / "other_o.mp3").exists())
+                self.assertTrue((audio / "nested_O/call_O.wav").exists())
+                self.assertEqual(ui.number_input[0].value, 1)
+
+                label = "Classify with LLM (Inkling)"
+                self.assertTrue(next(b for b in ui.button if b.label == label).disabled)
+                (week / "transcriptions/call_I.txt").write_text("example")
+                (week / "csv/jan_27.csv").touch()
+                ui.run()
+                classify = next(b for b in ui.button if b.label == label)
+                self.assertFalse(classify.disabled)
+                with patch("front_door.december_llm.start") as start:
+                    classify.click().run()
+                    start.assert_called_once_with(week)
+                self.assertFalse(ui.exception)
+
     def test_successful_run_publishes_into_week_folders(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

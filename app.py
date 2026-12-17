@@ -352,7 +352,7 @@ def render_triage():
         st.form_submit_button("Save weekly counts", on_click=save_triage_counts, args=(week, previous, keys))
 
 
-def render_december_llm(folder):
+def render_week_llm(folder):
     from front_door import december_llm
 
     processing = december_llm.running(folder)
@@ -363,7 +363,7 @@ def render_december_llm(folder):
             st.rerun()
         files = december_llm.inputs(folder)
         states = december_llm.snapshot(folder)
-        st.markdown("#### 3. Classify December transcripts with Inkling")
+        st.markdown("#### 3. Classify transcripts with LLM")
         rows = []
         for file in files:
             state = states.get(file.name, "Waiting")
@@ -375,14 +375,14 @@ def render_december_llm(folder):
         st.progress(finished / len(rows) if rows else 0.0,
                     text=f"{finished} of {len(rows)} transcripts processed")
         if rows:
-            st.dataframe(rows, hide_index=True, alt="Inkling progress for each December transcript",
+            st.dataframe(rows, hide_index=True, alt="Inkling progress for each transcript",
                          column_config={"Steps": st.column_config.ProgressColumn(
                              "Progress", min_value=0, max_value=2, format="%d / 2")})
-        if st.button("Process December transcripts with Inkling", disabled=processing or not files):
+        if st.button("Classify with LLM (Inkling)", disabled=processing or not files):
             december_llm.start(folder)
             st.rerun()
-        if not processing and (folder / "csv" / december_llm.CSV_NAME).is_file():
-            st.caption(f"Classification CSV · {folder / 'csv' / december_llm.CSV_NAME}")
+        if not processing and december_llm.output_csv(folder).is_file():
+            st.caption(f"Classification CSV · {december_llm.output_csv(folder)}")
         if not processing and any(row["Status"] not in december_llm.FINISHED | {"Waiting"} for row in rows):
             st.warning("Some transcripts need another attempt. Check the local Inkling server and run the stage again.")
 
@@ -438,8 +438,13 @@ def render_pipeline():
             state = local_pipeline.status(folder)
             st.caption("Week folders · audio/ · normalized_audio/ · transcriptions/ · csv/")
             if state not in ("Running", "Complete"):
-                files = local_pipeline.eligible_recordings(source) if source.is_dir() else []
                 audio = folder / "audio"
+                if st.button("Delete files with a capital O and all WAV files", key=f"delete_o_and_wav_{week}",
+                             help=f"Permanently deletes files directly in {audio} with an uppercase O in the name, "
+                                  "then deletes all remaining .wav and .wave files, including those marked I."):
+                    removed, remaining = local_pipeline.delete_outgoing_and_wave_files(folder)
+                    st.success(f"Files deleted: {removed}. Files remaining in this week’s audio folder: {remaining}.")
+                files = local_pipeline.eligible_recordings(source) if source.is_dir() else []
                 small = sum(p.stat().st_size < local_pipeline.MIN_AUDIO_BYTES
                             for p in local_pipeline.recordings_in(audio))
                 cleanup_needed = small > 0
@@ -497,8 +502,8 @@ def render_pipeline():
                 st.caption(f"Results CSV · {local_pipeline.output_csv(folder)}")
 
         show_progress()
-        if local and week == "dec_26":
-            render_december_llm(folder)
+        if local and folder and folder.is_dir():
+            render_week_llm(folder)
     except (OSError, ValueError) as exc:
         st.error(str(exc))
 

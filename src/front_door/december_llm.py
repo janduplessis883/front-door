@@ -1,4 +1,4 @@
-"""Run the local Inkling classifier on the December 2026 transcript batch."""
+"""Run the local Inkling classifier on a weekly transcript batch."""
 
 import hashlib
 import json
@@ -12,13 +12,14 @@ from front_door import classify_llm
 from front_door.classification_checkpoint import save_results
 from front_door.local_pipeline import busy
 
-CSV_NAME = "dec_26_inkling_classifications.csv"
 FINISHED = {"ok", "review_prescription_timing", "skipped_empty"}
 
 
+def output_csv(folder):
+    return folder / "csv" / f"{folder.name}_inkling_classifications.csv"
+
+
 def inputs(folder):
-    if folder.name != "dec_26":
-        raise ValueError("Inkling processing is configured for December 2026.")
     return sorted((folder / "transcriptions").glob("*.txt"))
 
 
@@ -44,10 +45,10 @@ def publish_state(folder, states):
 def start(folder):
     files = inputs(folder)
     if not files:
-        raise ValueError("No December transcript text files found.")
+        raise ValueError("No transcript text files found.")
     with (folder / "inkling.lock").open("ab") as lock:
         if busy(lock):
-            raise ValueError("Inkling is already processing December.")
+            raise ValueError("Inkling is already processing this week.")
         publish_state(folder, {path.name: "Queued" for path in files})
         with (folder / "inkling.log").open("w") as log:
             return subprocess.Popen(
@@ -90,7 +91,7 @@ def run(folder):
             publish_state(folder, states)
     # Regenerate from the checkpoint even after an interrupted final publication.
     save_results(pd.DataFrame([rows[p.stem] for p in files]), work, csv_columns=classify_llm.COLUMNS)
-    (work / "classification_results.csv").replace(csv_dir / CSV_NAME)
+    (work / "classification_results.csv").replace(output_csv(folder))
     return int(any(state not in FINISHED for state in states.values()))
 
 
