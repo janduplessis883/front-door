@@ -1,6 +1,7 @@
 """Front-Door dashboard: classifier results and surgery appointment uploads."""
 
 import csv
+import hmac
 from calendar import month_name
 from io import StringIO
 from pathlib import Path
@@ -1081,8 +1082,33 @@ An AUC of 0.80 means that a corrected prediction for the selected field ranks ah
 """)
 
 
+def require_pin():
+    try:
+        pin = st.secrets.get("PIN")
+    except FileNotFoundError:
+        pin = None
+    if type(pin) not in (str, int) or not str(pin).strip():
+        st.error("Access is unavailable. Please contact the administrator.")
+        st.stop()
+
+    if st.session_state.get("pin_verified"):
+        return
+
+    _, middle, _ = st.columns(3)
+    middle.header(":shimmer[Front-Door Project]")
+    with middle.form("access", clear_on_submit=True):
+        entered = st.text_input("Access PIN", type="password")
+        if st.form_submit_button("Unlock", type="primary"):
+            if hmac.compare_digest(entered.encode(), str(pin).encode()):
+                st.session_state.pin_verified = True
+                st.rerun()
+            st.error("Incorrect PIN. Please try again.")
+    st.stop()
+
+
 def main():
     st.set_page_config(page_title="Front-Door Demand Analysis", page_icon=":material/local_hospital:", layout="wide")
+    require_pin()
 
     st.title(":material/local_hospital: Front-Door Demand Analysis ")
     st.logo('images/latent.png', size='large')

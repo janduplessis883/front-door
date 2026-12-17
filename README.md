@@ -29,6 +29,8 @@ The project uses Python 3.12 and `uv`. From the repository root, run `uv sync` t
 
 ### Run the audio pipeline
 
+Set `PIN` at the top of `.streamlit/secrets.toml`, before any table headers. Use a quoted string to preserve leading zeros. Each new browser session requires the PIN.
+
 Start the dashboard locally with `uv run streamlit run app.py --server.address localhost`. In **True Appointments**, select a month to review its six counts, or choose **Create a week**. You can enter the counts or import a CSV in the worksheet layout, then select **Save week**. Each month represents one sampled week. The identifier uses a three-letter month and two-digit year, for example `jan_27`.
 
 In **Pipeline**, enter the week title, such as `jan_27`, and confirm the recordings folder with **Create or open week folders**. The tab creates `../front-door-data/jan_27/` with four folders. Put recordings in `audio/`, or select an existing source folder to copy the selected originals into `audio/` at startup. The file count includes recordings of at least 70,000 bytes. **Start pipeline** deletes smaller recordings from the week’s `audio/` folder before normalization, including files outside the selected batch. If you selected a separate source folder, only eligible recordings are copied from it. The two progress bars track preprocessing and transcription, including progress for individual recordings. Successful runs publish WAVs in `normalized_audio/`, TXT and JSON transcripts in `transcriptions/`, and the output CSV in `csv/jan_27.csv`. Reopen the same week to check a background run. Existing completed batches retain their original paths.
