@@ -37,13 +37,16 @@ def dashboard_sources(root, data_dir):
     sources = {week: path for week, path in (
         ("jun_26", data_dir / "jun_classification_results.csv"),
         ("nov_26", data_dir / "nov_classification_results.csv"),
+        ("dec_26", data_dir / "dec_classification_results.csv"),
     ) if path.is_file()}
     for folder in root.glob("*"):
         week = folder.name
         if folder.is_dir() and WEEK_ID.fullmatch(week):
             candidates = [folder / "csv" / f"{week}_inkling_classifications.csv",
                           folder / "csv" / f"{week}.csv"]
-            sources[week] = next((p for p in candidates if p.is_file()), None)
+            folder_source = next((p for p in candidates if p.is_file()), None)
+            if folder_source:
+                sources[week] = folder_source
     return dict(sorted(sources.items(), key=lambda item: week_order(item[0])))
 
 
@@ -924,7 +927,9 @@ def render_dashboard(show_systemone):
             st.subheader(title)
             st.caption("Paired labels where System One is available. Other months show LLM labels."
                        if show_systemone else "LLM labels, counted per call.")
-            st.echarts_chart(metric_chart(order, counts), height=chart_height(len(order)),
+            minimum_height = {"Clinical urgency": 280, "Intent": 360}.get(title, 0)
+            height = max(chart_height(len(order)), minimum_height)
+            st.echarts_chart(metric_chart(order, counts), height=height,
                              alt=f"{title} for {', '.join(months)}")
             if title == "Presenting complaint":
                 with st.expander("LLM counts by month"):
@@ -966,7 +971,7 @@ def render_dashboard(show_systemone):
                 st.markdown(f"#### {title}")
                 chart = metric_chart(classes, by_month)
                 chart["xAxis"]["name"] = "Calls / appointments"
-                st.echarts_chart(chart, height=max(260, 55 * len(classes)), key=f"demand_{urgency}",
+                st.echarts_chart(chart, height=max(300, 65 * len(classes)), key=f"demand_{urgency}",
                                  alt=f"{title} demand by appointment class and recorded GP appointments used")
             st.markdown("#### All urgencies combined")
             for table in tables.values():
@@ -1110,8 +1115,8 @@ def main():
     st.set_page_config(page_title="Front-Door Demand Analysis", page_icon=":material/local_hospital:", layout="wide")
     require_pin()
 
-    st.title(":material/local_hospital: Front-Door Demand Analysis ")
-    st.logo('images/latent.png', size='large')
+    st.title(":orange[:material/phone_callback:] Front-Door Demand Analysis")
+    st.logo(':material/phone_callback:', size='large')
     st.caption(
         "**Front-Door Surgery Demand Analysis** analyses recorded GP surgery telephone calls to help practices predict incoming demand and identify opportunities to signpost patients."
         " Transcription and model inference run on the practice computer. Recordings, transcripts and call-level results stay on that computer or a locally attached drive."
@@ -1155,7 +1160,7 @@ def main():
 
     with tab_method:
         render_method()
-        st.image("images/latent.png", width=300)
+
 
 
 if __name__ == "__main__":

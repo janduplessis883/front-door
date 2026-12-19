@@ -8,7 +8,7 @@ import shutil
 from pathlib import Path
 import subprocess
 import sys
-from tempfile import NamedTemporaryFile, mkdtemp
+from tempfile import NamedTemporaryFile
 
 from front_door.appointment_weeks import WEEK_ID
 from front_door.transcribe import recordings_in
@@ -157,7 +157,9 @@ def run(source, folder):
         clean_audio(folder)
         if not all((folder / "audio" / name).is_file() for name in names):
             raise ValueError("Selected recordings changed size. Refresh the file count and retry.")
-        staging = Path(mkdtemp(prefix="attempt-", dir=folder))
+        attempts = sorted(folder.glob("attempt-*"))
+        staging = attempts[-1] if attempts else folder / "attempt"
+        staging.mkdir(exist_ok=True)
         script = Path(__file__).with_name("transcribe.py")
         result = subprocess.run(
             ["uv", "run", "--with", "openai-whisper", "python", str(script), str(folder / "audio"),
@@ -166,13 +168,26 @@ def run(source, folder):
         )
         if result.returncode:
             return result.returncode
-        (staging / "csv").mkdir()
+        (staging / "csv").mkdir(exist_ok=True)
         (staging / "transcripts/transcriptions.csv").rename(staging / "csv" / f"{folder.name}.csv")
         staging.rename(pending)
-    # Publish the CSV last. A retry can finish a publication interrupted between directories.
+    # Publish the CSV last so a retry can finish moving the remaining files.
+    (pending / ".DS_Store").unlink(missing_ok=True)
     for src, dest in (("wav", "normalized_audio"), ("transcripts", "transcriptions"), ("csv", "csv")):
-        if (pending / src).exists():
-            (pending / src).replace(folder / dest)
+        staged = pending / src
+        if staged.is_symlink() or (folder / dest).is_symlink():
+            raise ValueError("Publication requires directories inside the week.")
+        if staged.exists():
+            (staged / ".DS_Store").unlink(missing_ok=True)
+            for path in staged.iterdir():
+                target = folder / dest / path.name
+                if target.exists():
+                    if not filecmp.cmp(path, target, shallow=False):
+                        raise FileExistsError(f"A different result already exists at {target}.")
+                    path.unlink()
+                else:
+                    path.rename(target)
+            staged.rmdir()
     pending.rmdir()
     return 0
 

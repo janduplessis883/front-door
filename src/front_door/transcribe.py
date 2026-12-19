@@ -100,6 +100,11 @@ def main() -> int:
 
     preparation_errors = {}
     for i, source in enumerate(recordings):
+        txt = transcript_dir / f"{source.stem}.txt"
+        result_json = transcript_dir / f"{source.stem}.json"
+        if txt.exists() and result_json.exists():
+            progress(i, "prepare", "Done")
+            continue
         progress(i, "prepare", "Decoding")
         try:
             prepare_audio(source, wav_dir / f"{source.stem}.wav",
@@ -110,13 +115,8 @@ def main() -> int:
             progress(i, "prepare", "Failed")
             progress(i, "transcribe", "Skipped")
 
-    if len(preparation_errors) < len(recordings):
-        import whisper
-
-        print(f"Loading Whisper model {args.model}", flush=True)
-        model = whisper.load_model(args.model)
-
     failures = 0
+    model = None
     with (transcript_dir / "transcriptions.csv").open("w", newline="", encoding="utf-8") as file:
         writer = csv.DictWriter(file, fieldnames=FIELDS)
         writer.writeheader()
@@ -126,6 +126,28 @@ def main() -> int:
             try:
                 if i in preparation_errors:
                     raise ValueError(preparation_errors[i])
+                txt = transcript_dir / f"{source.stem}.txt"
+                result_json = transcript_dir / f"{source.stem}.json"
+                if txt.exists() and result_json.exists():
+                    result = json.loads(result_json.read_text(encoding="utf-8"))
+                    text = result.get("text", "").strip()
+                    row = {
+                        "audio": wav.name,
+                        "language": result.get("language"),
+                        "text": text,
+                        "duration": result.get("duration"),
+                        "segments": len(result.get("segments", [])),
+                        "status": "ok",
+                    }
+                    writer.writerow(row)
+                    file.flush()
+                    progress(i, "transcribe", "Done")
+                    continue
+                if model is None:
+                    import whisper
+
+                    print(f"Loading Whisper model {args.model}", flush=True)
+                    model = whisper.load_model(args.model)
                 progress(i, "transcribe", "Transcribing")
                 stream = WhisperProgress(lambda percent: progress(i, "transcribe", percent)) if args.journal else sys.stderr
                 with redirect_stderr(stream):

@@ -19,6 +19,7 @@ dependencies = [
     "st-gsheets-connection>=0.1.0",
     "streamlit>=1.68.0",
     "watchdog>=7.1.1",
+    "pytest>=9.2.0",
 ]
 
 [project.scripts]

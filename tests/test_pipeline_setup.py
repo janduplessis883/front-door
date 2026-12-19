@@ -63,6 +63,28 @@ class PipelineSetupTest(unittest.TestCase):
                     start.assert_called_once_with(week)
                 self.assertFalse(ui.exception)
 
+    def test_resume_publication_into_nonempty_week_folders(self):
+        with tempfile.TemporaryDirectory() as temp:
+            week = local_pipeline.create_week(Path(temp), "jan_27")
+            pending = week / "pending-results"
+            pending.mkdir()
+            (pending / ".DS_Store").touch()
+            (week / "normalized_audio/first.wav").touch()
+            (week / "transcriptions/.DS_Store").touch()
+            (week / "csv/other.csv").write_text("keep")
+            for path in ("wav/second.wav", "transcripts/second.txt", "csv/jan_27.csv"):
+                (pending / path).parent.mkdir()
+                (pending / path).write_text("new")
+            (pending / "transcripts/.DS_Store").write_text("staged metadata")
+            with patch.object(local_pipeline.subprocess, "run") as transcribe:
+                self.assertEqual(local_pipeline.run(week / "audio", week), 0)
+                transcribe.assert_not_called()
+            self.assertFalse(pending.exists())
+            self.assertTrue((week / "normalized_audio/first.wav").exists())
+            self.assertEqual((week / "csv/other.csv").read_text(), "keep")
+            for path in ("normalized_audio/second.wav", "transcriptions/second.txt", "csv/jan_27.csv"):
+                self.assertEqual((week / path).read_text(), "new")
+
     def test_successful_run_publishes_into_week_folders(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
@@ -71,6 +93,8 @@ class PipelineSetupTest(unittest.TestCase):
             (week / "progress.jsonl").write_text('["call.wav"]\n')
             (week / "audio/tiny.MP3").write_bytes(bytes(69_999))
             (week / "audio/notes.txt").touch()
+            (week / "normalized_audio/.DS_Store").touch()
+            (week / "transcriptions/call.txt").write_text("earlier result")
             def transcribe(command, cwd):
                 self.assertFalse((week / "audio/tiny.MP3").exists())
                 self.assertTrue((week / "audio/notes.txt").exists())
@@ -84,7 +108,16 @@ class PipelineSetupTest(unittest.TestCase):
                 from subprocess import CompletedProcess
                 return CompletedProcess(command, 0)
             with patch.object(local_pipeline.subprocess, "run", side_effect=transcribe):
+                with self.assertRaises(FileExistsError):
+                    local_pipeline.run(root, week)
+            self.assertTrue((week / "normalized_audio/.DS_Store").is_file())
+            self.assertEqual((week / "transcriptions/call.txt").read_text(), "earlier result")
+            self.assertFalse(local_pipeline.output_csv(week).exists())
+            (week / "transcriptions/call.txt").write_text("")
+            with patch.object(local_pipeline.subprocess, "run") as retry:
                 self.assertEqual(local_pipeline.run(root, week), 0)
+                retry.assert_not_called()
+            self.assertFalse((week / "pending-results").exists())
             self.assertEqual((week / "audio/call.wav").read_bytes(), bytes(70_000))
             for path in ("normalized_audio/call.wav", "transcriptions/call.txt", "csv/jan_27.csv"):
                 self.assertTrue((week / path).is_file())

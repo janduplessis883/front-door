@@ -10,6 +10,25 @@ import app
 
 
 class DashboardMonthsTest(unittest.TestCase):
+    def test_data_folder_december_classifications_are_discovered(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp) / "data"
+            data.mkdir()
+            december = data / "dec_classification_results.csv"
+            december.touch()
+
+            self.assertEqual(app.dashboard_sources(Path(tmp) / "front-door-data", data)["dec_26"], december)
+
+    def test_empty_month_folder_does_not_hide_data_folder_classifications(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp) / "data"
+            data.mkdir()
+            november = data / "nov_classification_results.csv"
+            november.touch()
+            (Path(tmp) / "front-door-data/nov_26/csv").mkdir(parents=True)
+
+            self.assertEqual(app.dashboard_sources(Path(tmp) / "front-door-data", data)["nov_26"], november)
+
     def test_folder_discovery_and_month_selection(self):
         with tempfile.TemporaryDirectory() as tmp:
             data = Path(tmp) / "repo/data"
