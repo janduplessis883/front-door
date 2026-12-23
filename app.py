@@ -7,6 +7,11 @@ from io import StringIO
 from pathlib import Path
 from threading import Lock
 from urllib.parse import urlsplit
+import seaborn as sns
+import matplotlib.pyplot as plt
+from adtk.data import validate_series
+from adtk.detector import SeasonalAD
+from adtk.visualization import plot
 
 import gspread
 
@@ -1086,6 +1091,164 @@ An AUC of 0.80 means that a corrected prediction for the selected field ranks ah
 - **Data hygiene is only conventional**: recordings, transcripts and outputs stay on the practice computer or a locally attached drive and are kept out of git, but the notebooks themselves are tracked and contain machine-specific absolute paths.
 """)
 
+def render_call_log():
+    st.markdown("Call Log")
+    month = st.selectbox("Month", ["jun_dec26", "nov26", "dec26"], key="call_log_month")
+
+    call3 = pd.read_csv(f"data/cl_{month}.csv")
+    call3['start_time'] = call3['Call Start Date'] + ' ' + call3['Call Start Time']
+    call3['end_time'] = call3['Call End Date'] + ' ' + call3['Call End Time']
+    call3['start_time'] = pd. to_datetime(call3['start_time'], yearfirst=True)
+    call3['end_time'] = pd. to_datetime(call3['end_time'], yearfirst=True)
+    call3['year'] = call3['start_time'].dt.year
+    call3['day_of_year'] = call3['start_time'].dt.dayofyear
+    call3['hour'] = call3['start_time'].dt.hour
+    call3.sort_values(by='start_time', inplace=True, ascending=True)
+    call3 = call3[call3['Call Type'] == 'Inbound']
+    call3 = call3[call3['Queue'] != 'undefined']
+
+    hourly = call3.resample("h", on="start_time").agg(
+        call_count=("Call Length (s)", "size"),
+        mean_call_length=("Call Length (s)", "mean"),
+        mean_queue_time=("Call Queue Time (s)", "mean"),
+        mean_talk_time=("Call Talk Time (s)", "mean"),
+        zero_talk_count=("Call Talk Time (s)", lambda x: (x == 0).sum()),
+    ).round(2).reset_index('start_time')
+
+    daily = call3.resample("D", on="start_time").agg(
+        call_count=("Call Length (s)", "size"),
+        mean_call_length=("Call Length (s)", "mean"),
+        mean_queue_time=("Call Queue Time (s)", "mean"),
+        mean_talk_time=("Call Talk Time (s)", "mean"),
+        zero_talk_count=("Call Talk Time (s)", lambda x: (x == 0).sum()),
+    ).round(2).reset_index('start_time')
+
+    fig, axes = plt.subplots(2, 1, figsize=(18, 6), sharex=True)
+    plot_data = hourly.copy()
+    # Top plot — Call volume
+    sns.lineplot(data=plot_data, x="start_time", y="call_count",
+                label="Call Count", ax=axes[0])
+    sns.lineplot(data=plot_data, x="start_time", y="zero_talk_count",
+                label="Dropped Calls", ax=axes[0])
+
+    axes[0].set_title("Hourly Call Volume")
+    axes[0].set_ylabel("Number of Calls")
+    axes[0].set_xlabel("")
+
+
+    # Bottom plot — Average call times
+    for column, label, color in [
+    # ("mean_call_length", "Call Length"),
+        ("mean_queue_time", "Queue Time", "#cb3f4e"),
+        ("mean_talk_time", "Talk Time", "#749857"),
+    ]:
+        sns.lineplot(data=plot_data, x="start_time", y=column,
+                    label=label, color=color, ax=axes[1])
+
+    axes[1].set_title("Hourly Average Call Times")
+    axes[1].set_ylabel("Seconds")
+    axes[1].set_xlabel("Time")
+
+
+    # Styling
+    for ax in axes:
+        ax.set_axisbelow(True)
+        ax.grid(True, linestyle="--", linewidth=0.7, alpha=0.3)
+        ax.legend()
+        ax.set_facecolor("#fbfbfd")
+        ax.spines["top"].set_visible(False)
+        ax.spines["right"].set_visible(False)
+
+    plt.tight_layout()
+    st.pyplot(fig)
+    st.divider()
+    fig, axes = plt.subplots(2, 1, figsize=(18, 6), sharex=True)
+    plot_data2 = daily.copy()
+    # Top plot — Call volume
+    sns.lineplot(data=plot_data2, x="start_time", y="call_count",
+                label="Call Count", ax=axes[0])
+    sns.lineplot(data=plot_data2, x="start_time", y="zero_talk_count",
+                label="Dropped Calls", ax=axes[0])
+
+    axes[0].set_title("Daily Call Volume")
+    axes[0].set_ylabel("Number of Calls")
+    axes[0].set_xlabel("")
+
+    # Bottom plot — Average call times
+    for column, label, color in [
+    # ("mean_call_length", "Call Length"),
+        ("mean_queue_time", "Queue Time", "#cb3f4e"),
+        ("mean_talk_time", "Talk Time", "#749857"),
+    ]:
+        sns.lineplot(data=plot_data, x="start_time", y=column,
+                    label=label, color=color, ax=axes[1])
+
+    axes[1].set_title("Daily Average Call Times")
+    axes[1].set_ylabel("Seconds")
+    axes[1].set_xlabel("Time")
+
+    # Styling
+    for ax in axes:
+        ax.set_axisbelow(True)
+        ax.grid(True, linestyle="--", linewidth=0.7, alpha=0.3)
+        ax.legend()
+        ax.set_facecolor("#fbfbfd")
+        ax.spines["top"].set_visible(False)
+        ax.spines["right"].set_visible(False)
+
+    plt.tight_layout()
+    st.pyplot(fig)
+    st.divider()
+
+
+    hrly = hourly.fillna(0)
+    hrly["start_time"] = pd.to_datetime(hrly["start_time"])
+    hrly = hrly.set_index("start_time").sort_index()
+    series = validate_series(
+        hrly["zero_talk_count"]
+        .sort_index()
+        .asfreq("h")
+        .fillna(0.0)
+    )
+    detector = SeasonalAD(
+        freq=168,  # Weekly cycle: 24 hours × 7 days
+        c=7.0,
+        side="both",
+    )
+    series = series.astype("float64")
+    anomalies = detector.fit_detect(series)
+
+    detected = series[anomalies.fillna(False).astype(bool)]
+
+    fig, ax = plt.subplots(figsize=(16, 4))
+
+    sns.lineplot(
+        x=series.index,
+        y=series.values,
+        color="#397a86",
+        label="Call volume",
+        ax=ax,
+    )
+
+    ax.scatter(
+        detected.index,
+        detected.values,
+        color="#cb3f4e",
+        s=40,
+        zorder=5,
+        label="Anomalies",
+    )
+
+    ax.set_title("Hourly Call Volume — Anomaly Detection")
+    ax.set_xlabel("Time")
+    ax.set_ylabel("Number of calls")
+    ax.set_axisbelow(True)
+    ax.grid(True, linestyle="--", linewidth=0.7, alpha=0.3)
+
+    sns.despine(ax=ax)
+    ax.legend()
+    plt.tight_layout()
+    st.pyplot(fig)
 
 def require_pin():
     try:
@@ -1134,8 +1297,8 @@ def main():
     if st.session_state.pop("review_reset_complete", False):
         st.toast("All human reviews deleted.")
 
-    tab_dashboard, tab_review, tab_appointments, tab_triage, tab_pipeline, tab_method = st.tabs(
-        ["Dashboard", "Human Review", "True Appointments", TRIAGE_TITLE, "Pipeline", "Method"], on_change="rerun"
+    tab_dashboard, tab_call_log, tab_review, tab_appointments, tab_triage, tab_pipeline, tab_method = st.tabs(
+        ["Dashboard", "Call Log Dashboard", "Human Review", "True Appointments", TRIAGE_TITLE, "Pipeline", "Method"], on_change="rerun"
     )
 
     with tab_pipeline:
@@ -1145,6 +1308,10 @@ def main():
     with tab_dashboard:
         if tab_dashboard.open:
             render_dashboard(show_systemone)
+
+    with tab_call_log:
+        if tab_call_log.open:
+            render_call_log()
 
     with tab_review:
         if tab_review.open:
