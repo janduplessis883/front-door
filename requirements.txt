@@ -10,5 +10,5 @@ st-gsheets-connection>=0.1.0
 streamlit>=1.68.0
 watchdog>=7.1.1
 matplotlib>=3.8.0
-seaborn>=0.12.3
+seaborn
 adtk
