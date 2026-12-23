@@ -1180,7 +1180,7 @@ def render_call_log():
         ("mean_queue_time", "Queue Time", "#cb3f4e"),
         ("mean_talk_time", "Talk Time", "#749857"),
     ]:
-        sns.lineplot(data=plot_data, x="start_time", y=column,
+        sns.lineplot(data=plot_data2, x="start_time", y=column,
                     label=label, color=color, ax=axes[1])
 
     axes[1].set_title("Daily Average Call Times")
